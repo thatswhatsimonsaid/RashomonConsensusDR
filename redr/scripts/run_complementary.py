@@ -38,7 +38,10 @@ from redr.complementary import (  # noqa: E402
 
 def _load(path: Path) -> dict:
     config = yaml.safe_load(path.read_text())
-    config["_path"] = str(path)
+    resolved = path.resolve()
+    config["_path"] = (
+        str(resolved.relative_to(REPO)) if resolved.is_relative_to(REPO) else str(resolved)
+    )
     return config
 
 
@@ -176,7 +179,7 @@ def summarize() -> None:
         print("no sweep files", flush=True)
         return
     sweep = pd.concat(
-        [pd.read_csv(path).assign(path=str(path)) for path in frames],
+        [pd.read_csv(path).assign(path=str(path.relative_to(REPO))) for path in frames],
         ignore_index=True,
     )
     cand = pd.concat(

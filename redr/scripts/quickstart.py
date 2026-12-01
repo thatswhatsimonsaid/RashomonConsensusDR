@@ -1,10 +1,11 @@
 """Smallest end-to-end REDR example that does not train a parametric model.
 
-The membership score is 1 minus trustworthiness. That is a demonstration
-score, not a native training loss. UMAP, PaCMAP, and t-SNE losses are not
-interchangeable, and this script does not pretend that they are. Each
-embedding is its own objective except the jittered PCA copy, which shares
-the PCA objective so the 5% band has something it can drop.
+The 5% band in this script is not the native-loss Rashomon rule used in
+Checkpoints 2-10. Membership here is 1 minus trustworthiness at 10 neighbors.
+That score is comparable across PCA, Isomap, and t-SNE. Native UMAP, PaCMAP,
+InfoNCE, negative t-SNE, and NCVis losses are not, and this script does not
+compute them. Each embedding is its own objective except the jittered PCA
+copy, which shares the PCA objective so the band has something it can drop.
 """
 
 from __future__ import annotations
@@ -95,6 +96,7 @@ def main() -> None:
     plt.close(figure)
 
     dropped = marked.loc[~marked["in_rashomon"], "embedding_id"].tolist()
+    print("membership: 1 - trustworthiness(k=10), not a native training loss")
     print(f"kept {len(kept)} of {len(marked)}: {kept['embedding_id'].tolist()}")
     print(f"dropped: {dropped}")
     print(f"stress {result['stress']:.4f}")

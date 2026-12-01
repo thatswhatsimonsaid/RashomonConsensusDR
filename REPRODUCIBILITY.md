@@ -52,7 +52,7 @@ On this consolidation pass those three commands were run in `.venv`.
 
 - `unittest` reported `Ran 66 tests` and `OK`.
 - `verify_bridge.py` printed `bridge ok` with CoMDS stress 0.320 and LoCoMDS stress 0.303.
-- `quickstart.py` kept 4 of 5 embeddings, dropped the jittered PCA copy, and wrote stress 0.164. The figure is `results/quickstart/comparison.png`.
+- `quickstart.py` kept 4 of 5 embeddings, dropped the jittered PCA copy, and wrote stress 0.164. Its band is \(1 - \text{trustworthiness}\) at 10 neighbors. It is not the native-loss membership used in Checkpoints 2–10. The figure is `results/quickstart/comparison.png`.
 
 `redr/tests/test_bridge.py` is the automated Python-to-R check: uniform weights match an unweighted call, a permutation of weights preserves stress, and splitting one view’s weight across a duplicate view stays close in Procrustes distance.
 
@@ -62,7 +62,7 @@ Study commands, seeds, and sample sizes are in [`experiments/README.md`](experim
 
 The historical study scripts were not re-executed for this consolidation. The committed CSV files and figures are the record of those runs. Re-running a parametric study requires the vendor install above and, for the larger grids, on the order of hours on two CPU cores. Checkpoint 9 recorded 2.76 hours of training and 1.13 hours of consensus fits for 488 candidates, with peak resident memory about 0.85 GB.
 
-Embedding arrays (`*.npy`, `*.npz`) and CoMDS working directories (`results/**/fits/`, `payload.bin`, `rscript.log`) are gitignored. Scores, summaries, and PNG figures are committed. A script that expects an `.npy` file will refit that embedding.
+Scores, summaries, and PNG figures are committed. `payload.bin` and `rscript.log` are gitignored. `results/**/*.npy` and `results/**/*.npz` are gitignored, so a later study refits an embedding when that array is missing. Checkpoint 2 committed its small candidate arrays under `redr/results/checkpoint2/`. CoMDS coordinate files `gspace.csv` and `sps.csv`, and the stress note `meta.txt`, are committed for Checkpoints 2, 6, and 7 because `gspace.csv` is the consensus embedding and Checkpoint 6 reads it when drawing the comparison figure.
 
 ## Seeds
 
@@ -76,7 +76,7 @@ Synthetic data are generated in code. Digits are the scikit-learn digits set, st
 
 ## Caching
 
-A runner that finds `candidates.csv` or an embedding `.npy` reloads it instead of refitting. Delete that file to force a refit. Consensus fits write `gspace.csv` and `meta.txt` under a fit directory. Those directories are gitignored.
+A runner that finds `candidates.csv` or an embedding `.npy` reloads it instead of refitting. Delete that file to force a refit. Consensus fits write `gspace.csv`, `sps.csv`, and `meta.txt`. The first of those is the embedding. `payload.bin` and `rscript.log` in the same directory are gitignored.
 
 ## What this pass did not reproduce
 
