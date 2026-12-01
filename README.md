@@ -72,6 +72,10 @@ R does not search `R_LIBS_USER` unless that variable is set. Export it in the sa
 
 ## Quick start
 
+The quick start checks the pipeline. It does not apply the native-loss Rashomon rule used in the studies.
+
+Membership in `redr/scripts/quickstart.py` is \(1 - \text{trustworthiness}\) at 10 neighbors. That structural score can be compared across PCA, Isomap, and t-SNE. The Checkpoint 2–10 experiments do not use it for membership. Those experiments keep an embedding when its own training loss is within 5% of the best loss of the same objective, and they do not pool UMAP, PaCMAP, t-SNE, InfoNCE, or NCVis losses. A reader who wants the research criterion should start at [`docs/CODE_GUIDE.md`](docs/CODE_GUIDE.md) and [`experiments/README.md`](experiments/README.md), not at this script.
+
 From the repository root, with the classical packages and coMDS installed:
 
 ```bash
@@ -79,15 +83,15 @@ export R_LIBS_USER="${HOME}/R/x86_64-pc-linux-gnu-library/4.3"
 PYTHONPATH=redr python redr/scripts/quickstart.py
 ```
 
-The script draws an 80-point S-curve, fits PCA, Isomap at two neighborhood sizes, and t-SNE, adds one deliberately jittered PCA copy, and keeps an embedding when its structural loss \(1 - \text{trustworthiness}\) is within 5% of the best loss of the same method. Isomap at 8 neighbors and Isomap at 20 neighbors are separate objectives. CoMDS is then fit on the retained embeddings with equal method mass. On the tested run the band kept 4 of 5 embeddings, dropped `pca_jitter`, and returned stress 0.164. Outputs:
+The script draws an 80-point S-curve, fits PCA, Isomap at two neighborhood sizes, and t-SNE, and adds one deliberately jittered PCA copy. It keeps an embedding when \(1 - \text{trustworthiness}\) is within 5% of the best value for that same method. Isomap at 8 neighbors and Isomap at 20 neighbors are separate objectives. CoMDS is then fit on the retained embeddings with equal method mass. On the tested run the structural band kept 4 of 5 embeddings, dropped `pca_jitter`, and returned stress 0.164. Outputs:
 
 - `results/quickstart/candidates.csv`
 - `results/quickstart/consensus.csv`
 - `results/quickstart/comparison.png`
 
-![S-curve quick start. n=80, one seed, colored by arc length. PCA, Isomap with 8 neighbors, t-SNE at perplexity 15, and their CoMDS consensus. This is a pipeline check, not a study result.](results/quickstart/comparison.png)
+![S-curve quick start. n=80, one seed, colored by arc length. PCA, Isomap with 8 neighbors, t-SNE at perplexity 15, and their CoMDS consensus. Membership used 1 minus trustworthiness, not a native loss. One draw, not a study result.](results/quickstart/comparison.png)
 
-This figure is one draw. It is not a replication and it does not use a native training loss.
+This figure is one draw. The colors are arc length. The band that dropped the jittered PCA copy used trustworthiness. It is not a native-loss Rashomon result and it is not a replication.
 
 A smaller check that only calls CoMDS and LoCoMDS on three random point clouds:
 
@@ -111,7 +115,7 @@ Commands, seeds, what was re-run for this consolidation, and what was not are in
 | [`redr/scripts/`](redr/scripts) | Study runners and the quick start |
 | [`redr/tests/`](redr/tests) | Unit tests, including the Python-to-R bridge |
 | [`experiments/`](experiments) | Frozen study configurations |
-| [`results/`](results) | Committed scores and figures. Arrays of embeddings are not committed |
+| [`results/`](results) | Committed scores and figures. See the caching note in [`REPRODUCIBILITY.md`](REPRODUCIBILITY.md) for which coordinate files are stored |
 | [`research/`](research) | Checkpoint reports, the overview, and the findings trace |
 | [`docs/CODE_GUIDE.md`](docs/CODE_GUIDE.md) | Pipeline, data shapes, and where to change a method, a data set, or a metric |
 | [`docs/METRICS.md`](docs/METRICS.md) | Definitions checked against the implementation |
@@ -127,6 +131,13 @@ The candidate sets are finite samples. A 5% band describes those samples. It doe
 On trained UMAP, InfoNCE, negative t-SNE, NCVis, and PaCMAP, seeds of one objective agree, so the band is inactive or drops one or two seeds. Heterogeneous objectives disagree, and that disagreement has not produced a consensus gain over the best single embedding. Planted complementary views do produce a gain, and the same amount of disagreement in a planted bad family produces a loss. No observable in the stored tables separates those two situations without using the latent coordinates.
 
 Trustworthiness selects locally faithful embeddings. On the S-curve and Swiss roll those embeddings preserve the long direction and lose the short one. Consensus of them does not recover the short direction. Details and the unfavorable numbers are in [`research/NEGATIVE_RESULTS.md`](research/NEGATIVE_RESULTS.md).
+
+## License
+
+Original code and text in this repository are under the MIT License in [`LICENSE`](LICENSE), copyright 2026 Simon. That license does not replace the licenses of the two upstream projects. `setup_vendor.sh` clones them and does not modify them:
+
+- coMDS is MIT, copyright 2024 Bingxue-An, at the commit in [`redr/VENDOR.lock`](redr/VENDOR.lock). Its authors have not contributed to this repository.
+- RashomonDR is MIT, copyright 2025 Authors, at the commit in the same lock file.
 
 ## References
 
