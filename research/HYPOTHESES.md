@@ -60,7 +60,7 @@ H9. Adding the non-default objectives lowers the S-curve balanced triplet of CoM
 
 ## Readings after Checkpoint 10
 
-H10. On trained pools, full CoMDS, quality-weighted CoMDS, and LoCoMDS lose to the maximum-trustworthiness embedding. The balanced-triplet difference is negative in 9 of 10 comparisons. The nuisance exception is +0.009 and loses 0.122 trustworthiness.
+H10. On trained pools, full CoMDS, quality-weighted CoMDS, and LoCoMDS do not beat the maximum-trustworthiness embedding. The full-CoMDS balanced-triplet difference is negative in 9 of 10 comparisons. The nuisance exception is +0.009 and loses 0.122 trustworthiness. Quality weights and LoCoMDS tie that nuisance comparison and lose the others.
 
 H11. Pairwise disagreement does not order that difference. In the planted factorial, disagreement 0.42 occurs with a gain of 0.077 and a loss of 0.067. High-quality cells gain. Severe cells lose. The trained seeds match neither a noisy identical copy nor a complementary feature split.
 

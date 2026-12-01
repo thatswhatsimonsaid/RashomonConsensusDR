@@ -45,6 +45,8 @@ The oracle gap says the same thing from the other side. In several replications 
 
 <img src="../results/checkpoint10/diagnostic/trained_disagreement.png" alt="On trained pools, full CoMDS is below the trustworthiness-selected embedding except for a nuisance run whose gain is 0.009." />
 
+Each point is one stored trained replication from Checkpoints 6, 8, and 9. The vertical axis is full CoMDS minus the maximum-trustworthiness embedding, balanced intrinsic triplet accuracy. The nuisance S-curve is the only positive point, +0.009. No error bars. This figure rereads earlier studies. It is not a new sample.
+
 ## Planted pools: the same observables have both signs
 
 Checkpoint 4 is the setting where consensus is useful. Uniform CoMDS of every view beats the minimum-structural-loss view by 0.165, 0.123, 0.019, and 0.172 balanced triplet on the long square, the square, the hidden square, and the stretched square. LoCoMDS is at least as high. Trustworthiness moves the other way, by −0.031 to −0.093. The best single view is the most faithful to ambient neighborhoods and the worst at the missing direction. Between-view neighborhood overlap in those four conditions is 0.065, 0.069, 0.059, and 0.175. Every trained pool except the nuisance collapse has between-configuration overlap of at least 0.40.
@@ -56,6 +58,8 @@ Checkpoint 7 makes the stronger point, because disagreement was measured inside 
 The quality level sorts the sign more cleanly than the diversity label. High-quality cells all gain. Severe cells lose or tie. Complementary is not sufficient, and identical is not necessary. The gain on identical copies is the average of noisy draws of one geometry. Trained seeds are not those draws. Their native spans are a few percent, so the best seed is already as good as their average.
 
 <img src="../results/checkpoint10/diagnostic/planted_disagreement.png" alt="In the planted factorial, consensus-minus-best is positive for high-quality cells and negative for severe cells at the same disagreement." />
+
+Checkpoint 7 planted squares, n = 80, informative selection score. Each point is one quality-by-diversity cell, the mean of four replications. Color is the planted quality level. The vertical axis is consensus minus the score-selected embedding, balanced intrinsic triplet. The points are means. They are not confidence intervals.
 
 When the Checkpoint 7 score is misleading or null, consensus beats the score-selected embedding by 0.3 to 0.4. That happens because the score selected a bad embedding. It is not evidence against trustworthiness selection, and it is not a reason to prefer consensus once a criterion that tracks fidelity is available. Gibbs weights that use the same misleading score fall with it.
 

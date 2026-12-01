@@ -193,7 +193,7 @@ Design. No new fits. `redr/scripts/analyze_consensus_diagnostic.py` rereads the 
 
 Result. Full table in `research/CHECKPOINT_10_REPORT.md`.
 
-On trained pools the difference is negative in 9 of 10 balanced comparisons. The exception is +0.009 on the nuisance S-curve, with trustworthiness down by 0.122. Quality weights and LoCoMDS are negative wherever they were stored. In the planted factorial, the same disagreement occurs with both signs. High-quality cells gain about 0.02 to 0.05. Severe cells lose. Checkpoint 4’s complementary views gain 0.12 to 0.17 and have between-view overlap of 0.06 to 0.18, below the trained pools. That gap is a description of these studies, not a threshold to reuse.
+On trained pools the difference is negative in 9 of 10 balanced comparisons. The exception is +0.009 on the nuisance S-curve, with trustworthiness down by 0.122. Quality weights beat the selected embedding in 0 of 8 stored comparisons, and LoCoMDS in 0 of 10. The nuisance comparisons for those two rules are ties. In the planted factorial, the same disagreement occurs with both signs. High-quality cells gain about 0.02 to 0.05. Severe cells lose. Checkpoint 4’s complementary views gain 0.12 to 0.17 and have between-view overlap of 0.06 to 0.18, below the trained pools. That gap is a description of these studies, not a threshold to reuse.
 
 ## Next
 

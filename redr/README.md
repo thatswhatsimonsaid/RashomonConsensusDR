@@ -1,5 +1,7 @@
 # Rashomon Ensembled Dimension Reduction (REDR)
 
+The repository entry point is the root [`README.md`](../README.md). This file is the command catalog for the `redr/` package. Export `R_LIBS_USER` before any CoMDS call so R can see the library installed by `setup_vendor.sh`. On this Linux layout that path is `$HOME/R/x86_64-pc-linux-gnu-library/4.3`.
+
 Proof of concept that builds method-specific Rashomon sets of dimension-reduction embeddings and combines them with Consensus Multidimensional Scaling.
 
 This directory is the REDR project in [RashomonConsensusDR](https://github.com/thatswhatsimonsaid/RashomonConsensusDR). The upstream checkouts of [RashomonDR](https://github.com/williamsyy/RashomonDR) and [coMDS](https://github.com/tiffanymtang/coMDS) are cloned by `setup_vendor.sh` and are not edited. Pins are in `VENDOR.lock`.

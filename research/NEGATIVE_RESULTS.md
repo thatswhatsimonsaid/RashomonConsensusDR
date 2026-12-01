@@ -128,7 +128,7 @@ The tables are in `research/CHECKPOINT_9_REPORT.md`.
 The tables are in `research/CHECKPOINT_10_REPORT.md`. No new embeddings were fit.
 
 - Full CoMDS minus the trustworthiness-selected embedding is negative on 9 of 10 trained balanced-triplet comparisons. The range is −0.083 to −0.008. The nuisance S-curve is +0.009, and its trustworthiness falls by 0.122.
-- Quality-weighted CoMDS is worse than that embedding in 8 of 8 comparisons. LoCoMDS is worse in 10 of 10.
+- Quality-weighted CoMDS beats that embedding in 0 of 8 comparisons. Seven are worse and the nuisance comparison is a tie. LoCoMDS beats it in 0 of 10. Nine are worse and the nuisance comparison is a tie.
 - Digits trustworthiness of the full pool is 0.044, 0.083, and 0.055 below the selected embedding. Label purity falls by about 0.08.
 - Trust gap, native-loss span, and between-configuration overlap do not mark a trained pool where the sign flips. Checkpoint 8 gaps of 0.02 still lose 0.016. Checkpoint 9 gaps of 0.12 lose more. Pools where 58% to 73% of embeddings are within 0.02 trustworthiness of the best still lose.
 - Where the pool contains a latent-better embedding than the trustworthiness rule selected, by 0.015 to 0.118, full CoMDS moves away from the selected embedding rather than toward the better one. Consensus height is lower than the selected embedding’s height on every clean replication.

@@ -22,7 +22,9 @@ Four replications, same seeds as Checkpoint 4 (`results/checkpoint5/baselines/me
 
 On the square, adding the second axis changes 0.252 of triplet decisions relative to the first axis, so the isometric score is not an arc-length score. On the stretched surface (aspect 5 to 1, scale preserved in the observations) that disagreement is only 0.030. The raw latent embedding then scores 1.000 isometric and 0.782 balanced, and its v triplet is 0.540. Equalizing the axes reverses those two numbers. A method can win the balanced score by undoing the aspect ratio and lose the isometric score. The two scores are both reported below. Neither one is full manifold recovery by itself.
 
-<img src="/opt/cursor/artifacts/stretched_metrics.png" alt="Balanced and isometric triplet accuracy on the stretched product" />
+<img src="../results/checkpoint5/figures/stretched_metrics.png" alt="Balanced and isometric triplet accuracy on the stretched product" />
+
+Stretched complementary product, aspect 5 to 1, four replications, n = 200. Bars are mean balanced and isometric intrinsic triplet accuracy for the raw latent coordinates, the same coordinates with each axis scaled to unit variance, concatenation of one-dimensional Isomap on the known blocks, block-distance CoMDS, averaged-distance MDS, and Isomap on the full matrix. No error bars.
 
 ## Known blocks: concatenation beats CoMDS
 
@@ -63,7 +65,9 @@ Privileged concatenation, block CoMDS, and distance MDS are scored on the same d
 
 Three replications, n = 160. Aligned seeds 6000–6002. Rotated 6100–6102. The contaminated condition reuses the rotated seeds and adds four noise embeddings. Stretched-rotated seeds 6300–6302. Twenty nuisance features, seeds 6400–6402. Noise 0.25, seeds 6500–6502. Hidden-second rotated seeds 6200–6202.
 
-<img src="/opt/cursor/artifacts/discovery_balanced.png" alt="Balanced triplet of automatic rules and privileged concatenation" />
+<img src="../results/checkpoint5/figures/discovery_balanced.png" alt="Balanced triplet of automatic rules and privileged concatenation" />
+
+Balanced intrinsic triplet accuracy, three replications, n = 160. Panels are the aligned square, the rotated square, the rotated square with the second curve hidden, and the stretched rotated product. Bars are means. Whiskers are the sample standard deviation across the three replications, not a confidence interval. Concatenation sees the known blocks. The other rules do not.
 
 Balanced triplet means on the rotated square, the setting where the blocks are not columns:
 
@@ -106,7 +110,9 @@ Diversity before quality filtering hurts in every condition above. Adding a marg
 
 Pearson clustering cannot see a curve. Mutual information can, when the curve is still three columns. The follow-up fixes that measure and also tests two projection rules that had looked plausible after the two-dimensional pool failed. Those projection rules were locked before the multi-seed run: a 5% band on one-dimensional stress of a random 3-d projection, and a two-cluster agreement split of one-dimensional Isomap coordinates. Seeds 8000 and above. They do not overlap the discovery pilot. Three replications, n = 160.
 
-<img src="/opt/cursor/artifacts/dependence_balanced.png" alt="Mutual-information clustering against Isomap, aligned and rotated" />
+<img src="../results/checkpoint5/figures/dependence_balanced.png" alt="Mutual-information clustering against Isomap, aligned and rotated" />
+
+Balanced intrinsic triplet accuracy, three replications, n = 160. Panels are the aligned square and the same square after the blocks are rotated. Bars are means. Whiskers are the sample standard deviation across the three replications, not a confidence interval. Known-block concatenation sees the curves. Mutual-information concatenation does so only before the rotation.
 
 Balanced triplet, mean (sd):
 

@@ -48,7 +48,9 @@ Seeds of one configuration agree. Different configurations do not, and changing 
 
 Overlap is mean pointwise Jaccard of 15-neighborhoods. The nuisance row has no within-config entry because that follow-up has one seed. Global distance disagreement tells the same story: about 0.10 within a configuration and 0.26 to 0.34 between configurations on the clean manifolds.
 
-<img src="/opt/cursor/artifacts/within_between.png" alt="Within-configuration neighborhood overlap is higher than between-configuration overlap on every dataset." />
+<img src="../results/checkpoint9/cross_objective/figures/within_between.png" alt="Within-configuration neighborhood overlap is higher than between-configuration overlap on every dataset." />
+
+S-curve, Swiss roll, and digits, three replications each, plus one nuisance S-curve. Mean pointwise Jaccard of 15-neighborhoods, within a configuration, between configurations, and between algorithms. The bars are those means. They are not confidence intervals.
 
 Each clean replication has nine pairs with 15-neighborhood overlap of at least 0.98. Those are duplicate seeds, not duplicate algorithms.
 
@@ -60,11 +62,15 @@ PCA is the only S-curve view with a clearly higher height triplet, 0.656, and it
 
 On the Swiss roll no configuration mean has both axes above 0.65. PCA again has the highest mean height, 0.634, with arc 0.584 and trustworthiness 0.872. UMAP at 5 neighbors has the highest mean arc, 0.672, with height 0.541. Balanced triplet accuracy of the best configuration mean is 0.631 for PCA and 0.623 for UMAP at 5 neighbors. The individual best embedding in each replication scores 0.697, 0.638, and 0.635. The full consensus scores 0.571, 0.552, and 0.583.
 
-<img src="/opt/cursor/artifacts/axis_recovery.png" alt="Arc versus height triplet accuracy. Nonlinear methods cluster at high arc and low height on the S-curve. No configuration sits in the high-arc, high-height corner." />
+<img src="../results/checkpoint9/cross_objective/figures/axis_recovery.png" alt="Arc versus height triplet accuracy. Nonlinear methods cluster at high arc and low height on the S-curve. No configuration sits in the high-arc, high-height corner." />
+
+S-curve and Swiss roll, three replications. Each point is one configuration’s mean arc-triplet accuracy against its mean height-triplet accuracy, over the trained embeddings of UMAP, InfoNCE, negative t-SNE, NCVis, PaCMAP, t-SNE, Isomap, and PCA. No error bars.
 
 The gallery for S-curve seed 5100 shows the same split. Small-neighborhood UMAP, negative t-SNE at either spectrum, Isomap, and t-SNE order the arc and mix the height. UMAP at 50 neighbors scrambles the arc. PCA shows a height gradient and a weaker arc order.
 
-<img src="/opt/cursor/artifacts/s_curve_gallery.png" alt="S-curve embeddings colored by arc in the top row and by height in the bottom row." />
+<img src="../results/checkpoint9/cross_objective/figures/s_curve_gallery.png" alt="S-curve embeddings colored by arc in the top row and by height in the bottom row." />
+
+One S-curve replication, seed 5100, n = 240. Top row colored by arc length, bottom row by height. The panels are individual trained embeddings, not a consensus and not a mean over replications.
 
 On digits the large-neighborhood configurations are worse at both scales. UMAP at 5 neighbors has trustworthiness 0.936, 5-neighborhood preservation 0.448, and 30-neighborhood preservation 0.551. UMAP at 50 neighbors has 0.864, 0.215, and 0.505. Label purity, which was not used for selection, falls in the same direction. There is no second structure that the large graph is keeping.
 
@@ -72,7 +78,9 @@ On digits the large-neighborhood configurations are worse at both scales. UMAP a
 
 The widest within-configuration relative span is 0.038 on all three digits replications, so the 5% band keeps all 52 embeddings. On the S-curve the widest spans are 0.028, 0.119, and 0.075. The two spans above 0.05 are UMAP at 5 neighbors, and the band keeps 1 of 3 seeds in one replication and 2 of 3 in the other. On the Swiss roll the band drops one embedding in each replication, either one PaCMAP seed at 10 neighbors or one UMAP seed at 5 neighbors. The nuisance follow-up has one seed per configuration, so every configuration is a singleton and the band cannot remove anyone.
 
-<img src="/opt/cursor/artifacts/membership.png" alt="Fraction of candidates kept by the within-configuration band. From epsilon 0.05 onward the fraction is above 0.97." />
+<img src="../results/checkpoint9/cross_objective/figures/membership.png" alt="Fraction of candidates kept by the within-configuration band. From epsilon 0.05 onward the fraction is above 0.97." />
+
+Fraction of stored candidates kept by the within-configuration native-loss band, as epsilon varies. Computed from the stored losses of the three clean replications. This curve is not a set of new CoMDS fits, and it has no error bars.
 
 At epsilon 0 the band keeps one embedding per configuration, except where the native losses tie. t-SNE's KL values tie across seeds, so those seeds all stay. From epsilon 0.05 upward the kept fraction is above 0.97. Hierarchical CoMDS at 0.05 was fit on the five replications where the set differs from the full pool. It keeps 50 or 51 embeddings. On the S-curve its balanced triplet is 0.718 against 0.728 for the full pool. On the Swiss roll it is 0.566 against 0.568. Dropping the one or two seeds outside the band does not improve the consensus, and the dropped UMAP seeds are not the distorted views. Further epsilon values were not fit. They would have removed at most those same one or two seeds, or removed nobody.
 
