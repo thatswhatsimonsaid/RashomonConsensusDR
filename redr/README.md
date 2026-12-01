@@ -193,3 +193,13 @@ PYTHONPATH=redr python redr/scripts/plot_cross_objective.py
 ```
 
 No 25-replication array was prepared. The full heterogeneous pool does not beat a strong single embedding, and the 5% band does not improve the consensus.
+
+## Checkpoint 10 consensus diagnostic
+
+Stored pools from Checkpoints 4 through 9 are reread in `research/CHECKPOINT_10_REPORT.md`. The script fits nothing.
+
+```bash
+PYTHONPATH=redr python redr/scripts/analyze_consensus_diagnostic.py
+```
+
+No further simulation was prepared. Disagreement, loss span, and trustworthiness spread do not predict a consensus gain on the trained pools.

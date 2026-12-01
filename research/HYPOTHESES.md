@@ -57,3 +57,11 @@ H7. Changing the neighbor graph, the negative-t-SNE spectrum, or the t-SNE perpl
 H8. A within-configuration 5% band on these objectives is inactive or drops one or two seeds. Hierarchical CoMDS does not beat the full pool. The seeds it drops are not the configurations that give up the arc.
 
 H9. Adding the non-default objectives lowers the S-curve balanced triplet of CoMDS from 0.763 to 0.728. Configuration balance and native Gibbs do not recover that gap. Quality weights recover part of it and still lose to the best single embedding.
+
+## Readings after Checkpoint 10
+
+H10. On trained pools, full CoMDS, quality-weighted CoMDS, and LoCoMDS lose to the maximum-trustworthiness embedding. The balanced-triplet difference is negative in 9 of 10 comparisons. The nuisance exception is +0.009 and loses 0.122 trustworthiness.
+
+H11. Pairwise disagreement does not order that difference. In the planted factorial, disagreement 0.42 occurs with a gain of 0.077 and a loss of 0.067. High-quality cells gain. Severe cells lose. The trained seeds match neither a noisy identical copy nor a complementary feature split.
+
+H12. Between-view overlap below 0.18 marks the Checkpoint 4 gains and is absent from the trained pools, except the nuisance collapse at 0.21, which does not gain. The gap is a description of these studies. It is not a threshold.

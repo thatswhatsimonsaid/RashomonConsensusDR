@@ -122,3 +122,15 @@ The tables are in `research/CHECKPOINT_9_REPORT.md`.
 - The 5% within-configuration band is inactive on all three digits replications (widest span 0.038). On the S-curve and the Swiss roll it drops one or two seeds of UMAP at 5 neighbors or PaCMAP at 10 neighbors. Hierarchical CoMDS scores 0.718 against 0.728 for the full S-curve pool, and 0.566 against 0.568 on the Swiss roll. The dropped seeds are not the geometrically weak views.
 - The trust trim drops PCA, the view with the highest height triplet (0.656 on the S-curve, 0.634 on the Swiss roll), because its trustworthiness is about 0.87. The balanced score does not rise.
 - Ten Gaussian nuisance coordinates collapse the S-curve arc for every method, from about 0.87 to between 0.52 and 0.60. The full pool scores 0.590 and the best single embedding 0.603. The Rashomon comparison is vacant because that follow-up has one seed per configuration.
+
+## Checkpoint 10, predicting when consensus helps
+
+The tables are in `research/CHECKPOINT_10_REPORT.md`. No new embeddings were fit.
+
+- Full CoMDS minus the trustworthiness-selected embedding is negative on 9 of 10 trained balanced-triplet comparisons. The range is −0.083 to −0.008. The nuisance S-curve is +0.009, and its trustworthiness falls by 0.122.
+- Quality-weighted CoMDS is worse than that embedding in 8 of 8 comparisons. LoCoMDS is worse in 10 of 10.
+- Digits trustworthiness of the full pool is 0.044, 0.083, and 0.055 below the selected embedding. Label purity falls by about 0.08.
+- Trust gap, native-loss span, and between-configuration overlap do not mark a trained pool where the sign flips. Checkpoint 8 gaps of 0.02 still lose 0.016. Checkpoint 9 gaps of 0.12 lose more. Pools where 58% to 73% of embeddings are within 0.02 trustworthiness of the best still lose.
+- Where the pool contains a latent-better embedding than the trustworthiness rule selected, by 0.015 to 0.118, full CoMDS moves away from the selected embedding rather than toward the better one. Consensus height is lower than the selected embedding’s height on every clean replication.
+- In Checkpoint 7, with an informative score, disagreement 0.42 gives +0.077 on shared complementary copies and −0.067 on shared harmful copies. High-quality identical copies gain 0.053 at disagreement 0.14. Severe complementary copies lose 0.009 at disagreement 0.64. Disagreement does not order the sign.
+- A gain of 0.3 to 0.4 when the Checkpoint 7 score is misleading or null means the score selected a bad embedding. It is not a gain over trustworthiness.

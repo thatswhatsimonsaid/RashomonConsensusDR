@@ -182,3 +182,19 @@ Seeds of one configuration have 15-neighborhood overlap near 0.82. Different con
 ## Next
 
 Do not add an aggregator and do not submit a 25-replication array. A later pool is worth this comparison only if a trained objective preserves an intrinsic direction the others lose and an unsupervised score still ranks that view above the locally faithful ones. Trustworthiness does the opposite on these manifolds.
+
+## 2026-12-01 — Checkpoint 10, when consensus helps
+
+Experiment ID: `S13-DIAGNOSTIC`.
+
+Question. Can disagreement, structural quality, loss variation, or redundancy, all computed without latent labels, predict when CoMDS beats the embedding an unsupervised rule would select?
+
+Design. No new fits. `redr/scripts/analyze_consensus_diagnostic.py` rereads the Checkpoint 4, 6, 7, 8, and 9 tables. The reference embedding is minimum structural loss, minimum selection score, or maximum trustworthiness, matching the study that produced the pool. The outcome is balanced triplet of full CoMDS minus that embedding.
+
+Result. Full table in `research/CHECKPOINT_10_REPORT.md`.
+
+On trained pools the difference is negative in 9 of 10 balanced comparisons. The exception is +0.009 on the nuisance S-curve, with trustworthiness down by 0.122. Quality weights and LoCoMDS are negative wherever they were stored. In the planted factorial, the same disagreement occurs with both signs. High-quality cells gain about 0.02 to 0.05. Severe cells lose. Checkpoint 4’s complementary views gain 0.12 to 0.17 and have between-view overlap of 0.06 to 0.18, below the trained pools. That gap is a description of these studies, not a threshold to reuse.
+
+## Next
+
+No-go for another simulation and for a diagnostic selector. The stored sign is already repeated. Another manifold would re-estimate it.
