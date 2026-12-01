@@ -1,4 +1,5 @@
 external/
+.venv/
 .redr-venv/
 redr/vendor/
 **/__pycache__/
@@ -12,3 +13,4 @@ results/**/fits/
 results/**/*.npy
 results/**/*.npz
 results/**/*.log
+results/**/consensus/
