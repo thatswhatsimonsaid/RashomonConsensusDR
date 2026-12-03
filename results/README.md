@@ -25,6 +25,7 @@ No files were moved for the consolidation. `summary/` is not a second copy of th
 | Stored tables from Checkpoints 4–9 | S13-DIAGNOSTIC | reread | balanced triplet | [`checkpoint10/diagnostic`](checkpoint10/diagnostic) | `analyze_consensus_diagnostic.py` | [`research/CHECKPOINT_10_REPORT.md`](../research/CHECKPOINT_10_REPORT.md) |
 | S-curve, paired noise, seeds 11000–11004 | S14-OBS-NOISE | 5 | balanced triplet | [`checkpoint11/observation_noise`](checkpoint11/observation_noise) | `run_observation_noise.py` | [`research/CHECKPOINT_11_REPORT.md`](../research/CHECKPOINT_11_REPORT.md) |
 | Stored Checkpoint 11 UMAP embeddings | S15-GRAPH-SUPPORT | 5, reread | latent 15-NN precision | [`checkpoint12/graph_support`](checkpoint12/graph_support) | `analyze_graph_support.py` | [`research/CHECKPOINT_12_REPORT.md`](../research/CHECKPOINT_12_REPORT.md) |
+| Stored Checkpoint 11 distances; one 5×4 grid | S16-THEORY | 5, reread; 1 deterministic grid | squared distance error | [`checkpoint13`](checkpoint13) | `analyze_distance_ambiguity.py`; `check_indscal_projections.py` | [`research/CHECKPOINT_13_REPORT.md`](../research/CHECKPOINT_13_REPORT.md) |
 | S-curve, \(n = 80\), seed 0 | quick start | 1 demonstration | pipeline only | [`quickstart`](quickstart) | `quickstart.py` | root [README](../README.md) |
 
 The quick start is a pipeline check. It is not one of the studies.

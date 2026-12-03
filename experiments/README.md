@@ -145,3 +145,15 @@ Data. Checkpoint 11 S-curve embeddings already on disk. No retraining. Latent co
 Command. `PYTHONPATH=redr python redr/scripts/analyze_graph_support.py`
 
 Output. `results/checkpoint12/graph_support/`. The script prints whether the margin was met. It does not call CoMDS.
+
+### Distance-average identity, Checkpoint 13
+
+Hypothesis. On the stored Checkpoint 11 UMAP restarts, the average of normalized pairwise distances stays near the best member's error rather than near that error divided by the number of restarts. A separate deterministic grid checks whether CoMDS recovers two axial projections and whether it recovers a missing axis from two copies of one projection.
+
+Data. Checkpoint 11 embeddings already on disk, plus a 5 by 4 grid generated in the script. No retraining.
+
+Command. `PYTHONPATH=redr python redr/scripts/analyze_distance_ambiguity.py`
+
+The grid check needs the coMDS library: `R_LIBS_USER=$HOME/R/x86_64-pc-linux-gnu-library/4.3 PYTHONPATH=redr python redr/scripts/check_indscal_projections.py`
+
+Output. `results/checkpoint13/`. Neither script trains a dimension-reduction model.
