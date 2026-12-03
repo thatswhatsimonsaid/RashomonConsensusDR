@@ -102,6 +102,14 @@ Figures.
 
 Limitation. The diagnostic rereads earlier studies. It is not a new sample. Checkpoint 6 and Checkpoint 8 do not store every column the Checkpoint 9 tables do, so some cells in `trained_pools.csv` are blank.
 
+## Observation noise scatters UMAP without adding recoverable geometry
+
+Finding. On the S-curve, raising observation noise from 0 to 0.40 times the clean RMS increases the mean Procrustes distance among 25 parametric UMAP restarts in all five paired replications, and it lowers balanced triplet accuracy in all five. The 5% reference-loss band still keeps at least 93% of the restarts. The farthest pair inside that band does not preserve different latent neighborhoods. Consensus was not fit.
+
+Evidence. [`research/CHECKPOINT_11_REPORT.md`](CHECKPOINT_11_REPORT.md). Paired changes and membership tables are in that report. Figures: [`results/checkpoint11/observation_noise/figures/fidelity_vs_noise.png`](../results/checkpoint11/observation_noise/figures/fidelity_vs_noise.png), [`results/checkpoint11/observation_noise/figures/variation_vs_noise.png`](../results/checkpoint11/observation_noise/figures/variation_vs_noise.png).
+
+Limitation. One objective and one manifold, n = 300. Twenty-five seeds are optimizer outputs, not a continuous Rashomon set. ε ≤ 0.005 is inside the reference-loss standard error.
+
 ## What is not claimed
 
 Continuous Rashomon sets were not enumerated. The project does not establish a superior dimension-reduction algorithm. A gain over a weak or planted baseline is recorded and is not presented as a method. Tiffany Tang and the RashomonDR authors have not contributed to this repository.

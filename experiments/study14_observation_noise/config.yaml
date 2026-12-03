@@ -1,0 +1,60 @@
+# Observation noise and within-objective Rashomon diversity.
+# Frozen before any loss, diversity, or consensus number from this study.
+# One manifold and one objective. The lambda comparison is a matched-budget
+# check against the RashomonDR alignment sweep, not a second primary pool.
+# Latent coordinates are evaluation only.
+
+manifold: s_curve
+n: 300
+replications: 5
+data_seed0: 11000
+noise_seed0: 21000
+sigmas: [0.0, 0.05, 0.10, 0.20, 0.40]
+# sigma multiplies the RMS of the centered clean coordinates. See observation_noise.py.
+method: umap
+loss_mode: umap
+k: 15
+lambda: 0.0
+cne_epochs: 200
+early_exaggeration: false
+n_seeds: 25
+negative_samples: 5
+# One smoke fit had a per-draw reference-loss sd of about 0.005. Thirty-two
+# draws put the standard error near 0.001. Epsilon values whose absolute
+# band is smaller than that noise are reported and marked unresolved.
+# This count was set from that one fit, before the 625-fit pilot.
+reference_draws: 32
+reference_seed: 1000
+selection_k: 10
+trim_fraction: 0.25
+gibbs_beta: 1.0
+size_matched_seed0: 31000
+epsilons: [0.0, 0.001, 0.005, 0.01, 0.02, 0.05, 0.10, 0.25, .inf]
+# Two embeddings are the same solution when Procrustes RMSE, after centering,
+# RMS scaling, and orthogonal alignment (reflections allowed), is below this value.
+distinct_procrustes: 0.05
+redundancy_overlap: 0.98
+n_triplets: 2000
+triplet_seed0: 8000
+triplet_repeat_seed0: 9000
+eval_neighborhoods: [5, 15, 30]
+# A point is an exclusive neighborhood when one embedding preserves at least
+# this much more of its latent 15-neighborhood than the other.
+point_margin: 0.20
+# Consensus is allowed only if some noise level meets all three, on the mean
+# across the five replications, inside the epsilon = 0.05 set.
+gate_epsilon: 0.05
+gate_min_distinct: 2
+gate_min_procrustes: 0.05
+gate_min_exclusive_share: 0.10
+# Appendix E lists lambda in {0, 0.001, ..., 100}. experiment_1_metrics.py
+# multiplies every non-PaCMAP value by 10,000 before looking up the saved
+# file, and the paper says that factor is applied at training time. These
+# five implemented weights are {0, 0.001, 0.01, 0.1, 1} times 10,000.
+# Five weights times five seeds matches the 25-restart budget. One replication
+# and two noise levels. Not revised after seeing the seed pilot.
+lambda_grid: [0.0, 10.0, 100.0, 1000.0, 10000.0]
+lambda_seeds: 5
+lambda_replication: 0
+lambda_sigmas: [0.0, 0.20]
+out: results/checkpoint11/observation_noise

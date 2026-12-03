@@ -104,6 +104,44 @@ def contrastive_reference_loss(
     return float(array.mean()), float(array.std())
 
 
+def contrastive_draw_statistics(
+    embedding: np.ndarray,
+    neighbor_index: np.ndarray,
+    loss_mode: str,
+    negative_samples: int = 5,
+    n_draws: int = 4,
+    base_seed: int = 1000,
+    spec_param: float = 1.0,
+) -> tuple[float, float]:
+    """Mean and standard deviation of the full reference loss across negative draws.
+
+    Each draw averages ContrastiveLoss over the frozen neighbor columns, then
+    the draws are summarized. The standard deviation is evaluation noise.
+    It is not the spread of the per-neighbor terms.
+    """
+    embedding = np.asarray(embedding, dtype=np.float64)
+    neighbor_index = np.asarray(neighbor_index)
+    draw_means = []
+    for draw in range(n_draws):
+        negatives = frozen_negative_indices(
+            embedding.shape[0], negative_samples, base_seed + draw
+        )
+        columns = [
+            _contrastive_once(
+                embedding,
+                neighbor_index[:, column],
+                loss_mode,
+                negatives,
+                negative_samples,
+                spec_param,
+            )
+            for column in range(neighbor_index.shape[1])
+        ]
+        draw_means.append(float(np.mean(columns)))
+    array = np.asarray(draw_means, dtype=float)
+    return float(array.mean()), float(array.std(ddof=0))
+
+
 def pacmap_component_losses(
     embedding: np.ndarray,
     pair_neighbors: np.ndarray,

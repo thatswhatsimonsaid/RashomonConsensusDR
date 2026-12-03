@@ -14,6 +14,7 @@ Set `PYTHONPATH=redr` and `R_LIBS_USER` as in the root [README](../README.md). H
 | [Quality by diversity](study10_quality_diversity/README.md) | When does a within-method band help or hurt? | `study10_quality_diversity/config.yaml` | `run_quality_diversity.py` | `results/checkpoint7/quality_diversity` |
 | [Trained pools](study11_natural_diversity/README.md) | Do those regimes occur in trained DR? | `study11_natural_diversity/config.yaml` | `run_natural_diversity.py` | `results/checkpoint8/natural_diversity` |
 | [Cross-objective pools](study12_cross_objective/README.md) | Do different objectives add recoverable geometry? | `study12_cross_objective/config.yaml` | `run_cross_objective.py` | `results/checkpoint9/cross_objective` |
+| [Observation noise](study14_observation_noise/README.md) | Does observation noise create useful within-objective Rashomon diversity? | `study14_observation_noise/config.yaml` | `run_observation_noise.py` | `results/checkpoint11/observation_noise` |
 
 ## Studies without a config directory
 
