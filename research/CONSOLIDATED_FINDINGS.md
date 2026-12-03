@@ -118,6 +118,14 @@ Evidence. [`research/CHECKPOINT_12_REPORT.md`](CHECKPOINT_12_REPORT.md). Table a
 
 Limitation. Support was scored, not passed through CoMDS. The stopping rule in `analyze_graph_support.py` required a 0.05 precision margin at zero noise over both the observation graph and the trustworthiness-selected embedding. That margin was not met, so no consensus fit was run. The useful case, independent noise around the true embedding, is a synthetic construction and is not these UMAP restarts.
 
+## Aggregation beats the best member only when errors bracket the target
+
+Finding. The squared error of an average equals the mean member error minus the members' disagreement. The average beats the best member only when that disagreement exceeds the best member's advantage. The same two embeddings can satisfy the inequality at one target and fail it at another, so disagreement among embeddings does not identify a gain. A 5% loss band changes the average only when the losses spread by more than the tolerance. On the stored Checkpoint 11 UMAP distances the average is worse than the best member in 24 of 25 noise-by-replication cells.
+
+Evidence. [`research/CHECKPOINT_13_REPORT.md`](CHECKPOINT_13_REPORT.md). Propositions 1 and 11 are algebraic. The stored-distance ratios are in [`results/checkpoint13/distance_ambiguity/distance_ambiguity_means.csv`](../results/checkpoint13/distance_ambiguity/distance_ambiguity_means.csv). One deterministic CoMDS run on complementary axis projections recovers the grid; two copies of one axis do not.
+
+Limitation. The distance average is not the CoMDS estimator. The CoMDS check is one deterministic grid, not a sample of manifolds. No new trained embeddings were fit.
+
 ## What is not claimed
 
 Continuous Rashomon sets were not enumerated. The project does not establish a superior dimension-reduction algorithm. A gain over a weak or planted baseline is recorded and is not presented as a method. Tiffany Tang and the RashomonDR authors have not contributed to this repository.
