@@ -1,0 +1,52 @@
+{
+  "run_consensus": false,
+  "by_sigma": [
+    {
+      "sigma": 0.0,
+      "mean_distinct": 10.4,
+      "mean_procrustes": 0.23246873210568184,
+      "mean_min_exclusive_share": 0.008666666666666666,
+      "split": true,
+      "complementary": false
+    },
+    {
+      "sigma": 0.05,
+      "mean_distinct": 13.0,
+      "mean_procrustes": 0.24729058352755962,
+      "mean_min_exclusive_share": 0.006666666666666666,
+      "split": true,
+      "complementary": false
+    },
+    {
+      "sigma": 0.1,
+      "mean_distinct": 13.4,
+      "mean_procrustes": 0.2802427217830781,
+      "mean_min_exclusive_share": 0.01,
+      "split": true,
+      "complementary": false
+    },
+    {
+      "sigma": 0.2,
+      "mean_distinct": 14.0,
+      "mean_procrustes": 0.330993425798515,
+      "mean_min_exclusive_share": 0.004666666666666667,
+      "split": true,
+      "complementary": false
+    },
+    {
+      "sigma": 0.4,
+      "mean_distinct": 18.8,
+      "mean_procrustes": 0.40102584338214625,
+      "mean_min_exclusive_share": 0.011333333333333332,
+      "split": true,
+      "complementary": false
+    }
+  ],
+  "reasons": [
+    "sigma 0.00 splits geometrically but the exclusive neighborhood share stays below the gate",
+    "sigma 0.05 splits geometrically but the exclusive neighborhood share stays below the gate",
+    "sigma 0.10 splits geometrically but the exclusive neighborhood share stays below the gate",
+    "sigma 0.20 splits geometrically but the exclusive neighborhood share stays below the gate",
+    "sigma 0.40 splits geometrically but the exclusive neighborhood share stays below the gate"
+  ]
+}

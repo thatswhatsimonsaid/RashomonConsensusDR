@@ -23,6 +23,7 @@ No files were moved for the consolidation. `summary/` is not a second copy of th
 | Swiss roll, S-curve, digits | S11-NATURAL | 1 each | balanced triplet | [`checkpoint8/natural_diversity`](checkpoint8/natural_diversity) | `run_natural_diversity.py` | [`research/CHECKPOINT_8_REPORT.md`](../research/CHECKPOINT_8_REPORT.md) |
 | S-curve, Swiss roll, digits, nuisance S-curve | S12-CROSS | 3, and 1 nuisance | balanced triplet | [`checkpoint9/cross_objective`](checkpoint9/cross_objective) | `run_cross_objective.py` | [`research/CHECKPOINT_9_REPORT.md`](../research/CHECKPOINT_9_REPORT.md) |
 | Stored tables from Checkpoints 4–9 | S13-DIAGNOSTIC | reread | balanced triplet | [`checkpoint10/diagnostic`](checkpoint10/diagnostic) | `analyze_consensus_diagnostic.py` | [`research/CHECKPOINT_10_REPORT.md`](../research/CHECKPOINT_10_REPORT.md) |
+| S-curve, paired noise, seeds 11000–11004 | S14-OBS-NOISE | 5 | balanced triplet | [`checkpoint11/observation_noise`](checkpoint11/observation_noise) | `run_observation_noise.py` | [`research/CHECKPOINT_11_REPORT.md`](../research/CHECKPOINT_11_REPORT.md) |
 | S-curve, \(n = 80\), seed 0 | quick start | 1 demonstration | pipeline only | [`quickstart`](quickstart) | `quickstart.py` | root [README](../README.md) |
 
 The quick start is a pipeline check. It is not one of the studies.
