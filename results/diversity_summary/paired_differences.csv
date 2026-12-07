@@ -1,0 +1,19 @@
+study,dataset,replication,full_minus_selected,locomds_minus_selected,rashomon_minus_full,n_full,n_rashomon,rashomon_note,selection,planted_specialist_minus_best
+checkpoint9,digits,5300,,,,52.0,,no hierarchical CoMDS row in the committed table,maximum trustworthiness,
+checkpoint9,digits,5301,,,,52.0,,no hierarchical CoMDS row in the committed table,maximum trustworthiness,
+checkpoint9,digits,5302,,,,52.0,,no hierarchical CoMDS row in the committed table,maximum trustworthiness,
+checkpoint9,s_curve,5100,-0.03799999999999992,-0.030000000000000027,,52.0,,no hierarchical CoMDS row in the committed table,maximum trustworthiness,
+checkpoint9,s_curve,5101,-0.08250000000000002,-0.10999999999999999,0.0014999999999999458,52.0,50.0,"within-configuration 5% band, then CoMDS",maximum trustworthiness,
+checkpoint9,s_curve,5102,-0.011499999999999955,-0.025000000000000022,-0.0010000000000000009,52.0,51.0,"within-configuration 5% band, then CoMDS",maximum trustworthiness,
+checkpoint9,s_curve_nuisance,5400,0.009000000000000008,0.0,,20.0,,no hierarchical CoMDS row in the committed table,maximum trustworthiness,
+checkpoint9,swiss,5200,-0.008000000000000007,-0.009499999999999953,-0.0004999999999999449,52.0,51.0,"within-configuration 5% band, then CoMDS",maximum trustworthiness,
+checkpoint9,swiss,5201,-0.015499999999999958,-0.01200000000000001,-0.010000000000000009,52.0,51.0,"within-configuration 5% band, then CoMDS",maximum trustworthiness,
+checkpoint9,swiss,5202,-0.02200000000000002,-0.018000000000000016,0.0020000000000000018,52.0,51.0,"within-configuration 5% band, then CoMDS",maximum trustworthiness,
+checkpoint8,s_curve,0,-0.016000000000000014,-0.026000000000000023,0.0,15.0,15.0,5% band kept the same members as the unrestricted pool,maximum trustworthiness,
+checkpoint8,swiss,0,-0.01649999999999996,-0.010000000000000009,0.0,15.0,15.0,5% band kept the same members as the unrestricted pool,maximum trustworthiness,
+checkpoint8,digits,0,,,,15.0,15.0,5% band kept the same members as the unrestricted pool,maximum trustworthiness,
+checkpoint6,swiss,0,,,0.002666666666666706,30.0,26.0,uniform CoMDS on the 5% band; paper Swiss roll; no trustworthiness-selected score was stored,not stored,
+checkpoint4_planted,square,0,,,,,,"planted control; best is the lowest structural-loss view, not a trustworthiness pick",minimum structural loss,0.10599999999999998
+checkpoint4_planted,square,1,,,,,,"planted control; best is the lowest structural-loss view, not a trustworthiness pick",minimum structural loss,0.15833333333333344
+checkpoint4_planted,square,2,,,,,,"planted control; best is the lowest structural-loss view, not a trustworthiness pick",minimum structural loss,0.14833333333333332
+checkpoint4_planted,square,3,,,,,,"planted control; best is the lowest structural-loss view, not a trustworthiness pick",minimum structural loss,0.11599999999999999
