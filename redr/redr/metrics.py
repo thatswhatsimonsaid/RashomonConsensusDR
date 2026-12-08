@@ -15,9 +15,30 @@ from sklearn.neighbors import NearestNeighbors
 
 
 def knn_indices(x: np.ndarray, k: int) -> np.ndarray:
-    nn = NearestNeighbors(n_neighbors=k + 1, metric="euclidean")
-    nn.fit(x)
-    return nn.kneighbors(return_distance=False)[:, 1:]
+    """Return the k nearest other rows of ``x``.
+
+    Self is removed by index: the diagonal of the distance matrix is set to
+    infinity before ranking. A duplicate of row ``i`` can still be a neighbor
+    of ``i``. Ties keep the smaller index, because ``mergesort`` is stable
+    and columns are already in index order.
+
+    This does not call ``NearestNeighbors.kneighbors`` without a query. On
+    scikit-learn 1.9.1 that call already omits self, and discarding its first
+    column then discards the true nearest neighbor. Passing the training
+    matrix as the query includes a distance-zero match, but that match is not
+    always the first column when another row is an exact duplicate.
+    """
+    coordinates = np.asarray(x, dtype=float)
+    if coordinates.ndim != 2:
+        raise ValueError("knn_indices expects a two-dimensional array")
+    n = coordinates.shape[0]
+    if not isinstance(k, (int, np.integer)) or isinstance(k, bool) or k < 1 or k >= n:
+        raise ValueError(f"k must be an integer in 1..{n - 1}, got {k}")
+    difference = coordinates[:, None, :] - coordinates[None, :, :]
+    distance = np.linalg.norm(difference, axis=2)
+    np.fill_diagonal(distance, np.inf)
+    order = np.argsort(distance, axis=1, kind="mergesort")
+    return order[:, : int(k)]
 
 
 def neighborhood_preservation(x: np.ndarray, z: np.ndarray, k: int) -> float:

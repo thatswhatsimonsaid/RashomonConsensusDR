@@ -1,8 +1,8 @@
 """Mean-score common-neighbor extraction, following RashomonDR experiment_2.
 
 The scoring arithmetic matches code/scripts/experiment_2.py. Candidate edges
-are Euclidean kNN edges from scikit-learn. The original script builds that
-graph with pacmap.PaCMAP(n_neighbors=50, save_pairs=True). This function
+are the k nearest other rows from ``knn_indices``. The original script builds
+that graph with pacmap.PaCMAP(n_neighbors=50, save_pairs=True). This function
 reimplements the score; it does not launch experiment_2.py.
 """
 
@@ -11,13 +11,11 @@ from __future__ import annotations
 import numpy as np
 import pandas as pd
 from scipy.sparse import csr_matrix
-from sklearn.neighbors import NearestNeighbors
+from redr.metrics import knn_indices
 
 
 def candidate_edges(x: np.ndarray, k: int) -> np.ndarray:
-    nn = NearestNeighbors(n_neighbors=k + 1, metric="euclidean")
-    nn.fit(x)
-    idx = nn.kneighbors(return_distance=False)[:, 1:]
+    idx = knn_indices(x, k)
     sources = np.repeat(np.arange(x.shape[0]), k)
     return np.column_stack([sources, idx.ravel()]).astype(np.int64)
 

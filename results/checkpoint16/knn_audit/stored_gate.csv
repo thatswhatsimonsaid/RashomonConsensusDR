@@ -1,0 +1,17 @@
+family,statistic,passes,replications,mean_ap_restricted,mean_fraction_retained
+stress_penalty_0,neg_appendix,0,5,0.6810184292350646,1.0
+stress_penalty_0,neg_distance_variance,0,5,0.4878532361017857,1.0
+stress_penalty_0,neg_equation5,0,5,0.6815980561603624,1.0
+stress_penalty_0,neg_iqr,0,5,0.4526611933394852,1.0
+stress_penalty_0,neg_mad,0,5,0.45170030204095235,1.0
+stress_penalty_0,neg_published_code,0,5,0.6703787554564692,1.0
+stress_penalty_0,neg_squared_variance,0,5,0.6287726478536253,1.0
+stress_penalty_0,support,0,5,0.5777774897587935,1.0
+tsne,neg_appendix,0,5,0.792947359081222,0.5
+tsne,neg_distance_variance,0,5,0.670750223264061,0.5
+tsne,neg_equation5,0,5,0.7944470360195798,0.5
+tsne,neg_iqr,0,5,0.6669778398346342,0.5
+tsne,neg_mad,0,5,0.6414946395043505,0.5
+tsne,neg_published_code,0,5,0.7882540942373027,0.5
+tsne,neg_squared_variance,0,5,0.746735615915759,0.5
+tsne,support,0,5,0.6200093636776054,0.5

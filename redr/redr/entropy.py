@@ -6,14 +6,14 @@ The decomposition
 
     H(vote) = E[H(vote | method)] + I(vote; method)
 
-is computed for each ordered pair. Self-neighbors are excluded. Ties in
-distance use the stable order returned by scikit-learn.
+is computed for each ordered pair. Self-neighbors are excluded. Ties keep
+the smaller index, the same rule as ``knn_indices``.
 """
 
 from __future__ import annotations
 
 import numpy as np
-from sklearn.neighbors import NearestNeighbors
+from redr.metrics import knn_indices
 
 
 def binary_entropy(probability: np.ndarray) -> np.ndarray:
@@ -31,9 +31,7 @@ def knn_adjacency(embedding: np.ndarray, k: int) -> np.ndarray:
     n = embedding.shape[0]
     if k >= n:
         raise ValueError(f"k={k} is not smaller than n={n}")
-    nn = NearestNeighbors(n_neighbors=k + 1, metric="euclidean")
-    nn.fit(embedding)
-    idx = nn.kneighbors(return_distance=False)[:, 1:]
+    idx = knn_indices(embedding, k)
     adjacency = np.zeros((n, n), dtype=float)
     rows = np.repeat(np.arange(n), k)
     adjacency[rows, idx.reshape(-1)] = 1.0

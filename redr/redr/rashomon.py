@@ -8,7 +8,7 @@ from __future__ import annotations
 
 import numpy as np
 import pandas as pd
-from sklearn.neighbors import NearestNeighbors
+from redr.metrics import knn_indices
 
 
 TIE_ATOL = 1e-8
@@ -125,10 +125,8 @@ def vote_weights(members: pd.DataFrame, embeddings: list[np.ndarray], k: int = 1
     n = embeddings[0].shape[0]
     votes = np.zeros((n, n), dtype=float)
     neighborhoods = []
-    nn = NearestNeighbors(n_neighbors=k + 1, metric="euclidean")
     for embedding in embeddings:
-        nn.fit(embedding)
-        idx = nn.kneighbors(return_distance=False)[:, 1:]
+        idx = knn_indices(embedding, k)
         neighborhoods.append(idx)
         for i in range(n):
             votes[i, idx[i]] += 1.0
@@ -146,10 +144,8 @@ def edge_weight_matrix(embeddings: list[np.ndarray], k: int = 10) -> np.ndarray:
     """Pair weight = fraction of Rashomon views in which the pair is a kNN edge."""
     n = embeddings[0].shape[0]
     votes = np.zeros((n, n), dtype=float)
-    nn = NearestNeighbors(n_neighbors=k + 1, metric="euclidean")
     for embedding in embeddings:
-        nn.fit(embedding)
-        idx = nn.kneighbors(return_distance=False)[:, 1:]
+        idx = knn_indices(embedding, k)
         for i in range(n):
             votes[i, idx[i]] += 1.0
     frequency = votes / max(len(embeddings), 1)
@@ -161,10 +157,8 @@ def edge_weight_matrix(embeddings: list[np.ndarray], k: int = 10) -> np.ndarray:
 def mean_vote_entropy(embeddings: list[np.ndarray], k: int = 10) -> float:
     n = embeddings[0].shape[0]
     votes = np.zeros((n, n), dtype=float)
-    nn = NearestNeighbors(n_neighbors=k + 1, metric="euclidean")
     for embedding in embeddings:
-        nn.fit(embedding)
-        idx = nn.kneighbors(return_distance=False)[:, 1:]
+        idx = knn_indices(embedding, k)
         for i in range(n):
             votes[i, idx[i]] += 1.0
     entropies = []

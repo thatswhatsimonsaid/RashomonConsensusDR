@@ -23,11 +23,9 @@ def set_seed(seed: int) -> None:
 
 
 def high_d_neighbors(x: np.ndarray, k: int) -> np.ndarray:
-    from sklearn.neighbors import NearestNeighbors
+    from redr.metrics import knn_indices
 
-    nn = NearestNeighbors(n_neighbors=k + 1, metric="euclidean")
-    nn.fit(x)
-    return nn.kneighbors(return_distance=False)[:, 1:]
+    return knn_indices(x, k)
 
 
 def pacmap_pairs(x: np.ndarray, seed: int = 0, n_neighbors: int = 10, n_mn: int = 5, n_fp: int = 20):
