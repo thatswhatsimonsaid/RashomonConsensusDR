@@ -1,0 +1,110 @@
+{
+  "decision": "REFORMULATE",
+  "exploratory_gate_hit": false,
+  "confirmation": "not run",
+  "n_fits": 110,
+  "fit_budget": 150,
+  "eligible_families": [
+    "tsne",
+    "stress_penalty_0"
+  ],
+  "gate_epsilon": 0.05,
+  "gate_table": [
+    {
+      "statistic": "neg_appendix",
+      "passes": 0,
+      "replications": 5,
+      "family": "tsne"
+    },
+    {
+      "statistic": "neg_distance_variance",
+      "passes": 0,
+      "replications": 5,
+      "family": "tsne"
+    },
+    {
+      "statistic": "neg_equation5",
+      "passes": 0,
+      "replications": 5,
+      "family": "tsne"
+    },
+    {
+      "statistic": "neg_iqr",
+      "passes": 0,
+      "replications": 5,
+      "family": "tsne"
+    },
+    {
+      "statistic": "neg_mad",
+      "passes": 0,
+      "replications": 5,
+      "family": "tsne"
+    },
+    {
+      "statistic": "neg_published_code",
+      "passes": 0,
+      "replications": 5,
+      "family": "tsne"
+    },
+    {
+      "statistic": "neg_squared_variance",
+      "passes": 0,
+      "replications": 5,
+      "family": "tsne"
+    },
+    {
+      "statistic": "support",
+      "passes": 0,
+      "replications": 5,
+      "family": "tsne"
+    },
+    {
+      "statistic": "neg_appendix",
+      "passes": 0,
+      "replications": 5,
+      "family": "stress_penalty_0"
+    },
+    {
+      "statistic": "neg_distance_variance",
+      "passes": 0,
+      "replications": 5,
+      "family": "stress_penalty_0"
+    },
+    {
+      "statistic": "neg_equation5",
+      "passes": 0,
+      "replications": 5,
+      "family": "stress_penalty_0"
+    },
+    {
+      "statistic": "neg_iqr",
+      "passes": 0,
+      "replications": 5,
+      "family": "stress_penalty_0"
+    },
+    {
+      "statistic": "neg_mad",
+      "passes": 0,
+      "replications": 5,
+      "family": "stress_penalty_0"
+    },
+    {
+      "statistic": "neg_published_code",
+      "passes": 0,
+      "replications": 5,
+      "family": "stress_penalty_0"
+    },
+    {
+      "statistic": "neg_squared_variance",
+      "passes": 0,
+      "replications": 5,
+      "family": "stress_penalty_0"
+    },
+    {
+      "statistic": "support",
+      "passes": 0,
+      "replications": 5,
+      "family": "stress_penalty_0"
+    }
+  ]
+}
