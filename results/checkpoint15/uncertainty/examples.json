@@ -1,0 +1,53 @@
+{
+  "epsilon_chain": [
+    {
+      "epsilon": 0.0,
+      "n_retained": 1,
+      "n_necessary_directed": 4,
+      "n_possible_directed": 4
+    },
+    {
+      "epsilon": 0.02,
+      "n_retained": 2,
+      "n_necessary_directed": 4,
+      "n_possible_directed": 4
+    },
+    {
+      "epsilon": 0.08,
+      "n_retained": 3,
+      "n_necessary_directed": 0,
+      "n_possible_directed": 8
+    },
+    {
+      "epsilon": 0.25,
+      "n_retained": 4,
+      "n_necessary_directed": 0,
+      "n_possible_directed": 9
+    },
+    {
+      "epsilon": null,
+      "n_retained": 4,
+      "n_necessary_directed": 0,
+      "n_possible_directed": 9
+    }
+  ],
+  "equation5": [
+    0.95,
+    2.2,
+    2.75
+  ],
+  "appendix_algorithm2": [
+    3.3499999999999996,
+    3.3000000000000003,
+    5.5
+  ],
+  "published_code": [
+    0.9999999999655173,
+    0.9999999999100679,
+    0.9183908045179764
+  ],
+  "equation5_argmin": 0,
+  "appendix_argmin": 1,
+  "published_argmin": 2,
+  "lipschitz_width_at_radius_0.05": 0.14142135623730953
+}
