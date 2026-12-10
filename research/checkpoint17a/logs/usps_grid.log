@@ -1,0 +1,235 @@
+GRID_START 2026-12-10T22:37:44Z
+pandas 2.2.3
+FIT lw=0 2026-12-10T22:37:44Z
+Warning: random state is set to 1.
+Pair neighbors generated for dataset:  USPS with random seed:  1
+FIT_EXIT 0 lw=0 2026-12-10T22:46:03Z
+FIT lw=0.001 2026-12-10T22:46:03Z
+FIT_EXIT 0 lw=0.001 2026-12-10T22:50:22Z
+FIT lw=0.01 2026-12-10T22:50:22Z
+FIT_EXIT 0 lw=0.01 2026-12-10T22:54:56Z
+FIT lw=0.1 2026-12-10T22:54:56Z
+FIT_EXIT 0 lw=0.1 2026-12-10T22:59:24Z
+LOSS 2026-12-10T22:59:24Z
+  0%|          | 0/47 [00:00<?, ?it/s]Loading the embedding for dataset:  USPS with label weight:  0.0 and random seed:  0
+Loading the embedding for dataset:  USPS with label weight:  0.0 and random seed:  1
+Loading the embedding for dataset:  USPS with label weight:  0.001 and random seed:  0
+Loading the embedding for dataset:  USPS with label weight:  0.001 and random seed:  1
+Skipping the embedding for dataset:  USPS with label weight:  0.002 and random seed:  0
+Skipping the embedding for dataset:  USPS with label weight:  0.002 and random seed:  1
+Skipping the embedding for dataset:  USPS with label weight:  0.003 and random seed:  0
+Skipping the embedding for dataset:  USPS with label weight:  0.003 and random seed:  1
+Skipping the embedding for dataset:  USPS with label weight:  0.004 and random seed:  0
+Skipping the embedding for dataset:  USPS with label weight:  0.004 and random seed:  1
+Skipping the embedding for dataset:  USPS with label weight:  0.005 and random seed:  0
+Skipping the embedding for dataset:  USPS with label weight:  0.005 and random seed:  1
+Skipping the embedding for dataset:  USPS with label weight:  0.006 and random seed:  0
+Skipping the embedding for dataset:  USPS with label weight:  0.006 and random seed:  1
+Skipping the embedding for dataset:  USPS with label weight:  0.007 and random seed:  0
+Skipping the embedding for dataset:  USPS with label weight:  0.007 and random seed:  1
+Skipping the embedding for dataset:  USPS with label weight:  0.008 and random seed:  0
+Skipping the embedding for dataset:  USPS with label weight:  0.008 and random seed:  1
+Skipping the embedding for dataset:  USPS with label weight:  0.009 and random seed:  0
+Skipping the embedding for dataset:  USPS with label weight:  0.009 and random seed:  1
+Loading the embedding for dataset:  USPS with label weight:  0.01 and random seed:  0
+Loading the embedding for dataset:  USPS with label weight:  0.01 and random seed:  1
+Skipping the embedding for dataset:  USPS with label weight:  0.02 and random seed:  0
+Skipping the embedding for dataset:  USPS with label weight:  0.02 and random seed:  1
+Skipping the embedding for dataset:  USPS with label weight:  0.03 and random seed:  0
+Skipping the embedding for dataset:  USPS with label weight:  0.03 and random seed:  1
+Skipping the embedding for dataset:  USPS with label weight:  0.04 and random seed:  0
+Skipping the embedding for dataset:  USPS with label weight:  0.04 and random seed:  1
+Skipping the embedding for dataset:  USPS with label weight:  0.05 and random seed:  0
+Skipping the embedding for dataset:  USPS with label weight:  0.05 and random seed:  1
+Skipping the embedding for dataset:  USPS with label weight:  0.06 and random seed:  0
+Skipping the embedding for dataset:  USPS with label weight:  0.06 and random seed:  1
+Skipping the embedding for dataset:  USPS with label weight:  0.07 and random seed:  0
+Skipping the embedding for dataset:  USPS with label weight:  0.07 and random seed:  1
+Skipping the embedding for dataset:  USPS with label weight:  0.08 and random seed:  0
+Skipping the embedding for dataset:  USPS with label weight:  0.08 and random seed:  1
+Skipping the embedding for dataset:  USPS with label weight:  0.09 and random seed:  0
+Skipping the embedding for dataset:  USPS with label weight:  0.09 and random seed:  1
+Loading the embedding for dataset:  USPS with label weight:  0.1 and random seed:  0
+Loading the embedding for dataset:  USPS with label weight:  0.1 and random seed:  1
+ 43%|████▎     | 20/47 [00:00<00:00, 176.17it/s]Skipping the embedding for dataset:  USPS with label weight:  0.2 and random seed:  0
+Skipping the embedding for dataset:  USPS with label weight:  0.2 and random seed:  1
+Skipping the embedding for dataset:  USPS with label weight:  0.3 and random seed:  0
+Skipping the embedding for dataset:  USPS with label weight:  0.3 and random seed:  1
+Skipping the embedding for dataset:  USPS with label weight:  0.4 and random seed:  0
+Skipping the embedding for dataset:  USPS with label weight:  0.4 and random seed:  1
+Skipping the embedding for dataset:  USPS with label weight:  0.5 and random seed:  0
+Skipping the embedding for dataset:  USPS with label weight:  0.5 and random seed:  1
+Skipping the embedding for dataset:  USPS with label weight:  0.6 and random seed:  0
+Skipping the embedding for dataset:  USPS with label weight:  0.6 and random seed:  1
+Skipping the embedding for dataset:  USPS with label weight:  0.7 and random seed:  0
+Skipping the embedding for dataset:  USPS with label weight:  0.7 and random seed:  1
+Skipping the embedding for dataset:  USPS with label weight:  0.8 and random seed:  0
+Skipping the embedding for dataset:  USPS with label weight:  0.8 and random seed:  1
+Skipping the embedding for dataset:  USPS with label weight:  0.9 and random seed:  0
+Skipping the embedding for dataset:  USPS with label weight:  0.9 and random seed:  1
+Skipping the embedding for dataset:  USPS with label weight:  1.0 and random seed:  0
+Skipping the embedding for dataset:  USPS with label weight:  1.0 and random seed:  1
+Skipping the embedding for dataset:  USPS with label weight:  2.0 and random seed:  0
+Skipping the embedding for dataset:  USPS with label weight:  2.0 and random seed:  1
+Skipping the embedding for dataset:  USPS with label weight:  3.0 and random seed:  0
+Skipping the embedding for dataset:  USPS with label weight:  3.0 and random seed:  1
+Skipping the embedding for dataset:  USPS with label weight:  4.0 and random seed:  0
+Skipping the embedding for dataset:  USPS with label weight:  4.0 and random seed:  1
+Skipping the embedding for dataset:  USPS with label weight:  5.0 and random seed:  0
+Skipping the embedding for dataset:  USPS with label weight:  5.0 and random seed:  1
+Skipping the embedding for dataset:  USPS with label weight:  6.0 and random seed:  0
+Skipping the embedding for dataset:  USPS with label weight:  6.0 and random seed:  1
+Skipping the embedding for dataset:  USPS with label weight:  7.0 and random seed:  0
+Skipping the embedding for dataset:  USPS with label weight:  7.0 and random seed:  1
+Skipping the embedding for dataset:  USPS with label weight:  8.0 and random seed:  0
+Skipping the embedding for dataset:  USPS with label weight:  8.0 and random seed:  1
+Skipping the embedding for dataset:  USPS with label weight:  9.0 and random seed:  0
+Skipping the embedding for dataset:  USPS with label weight:  9.0 and random seed:  1
+Skipping the embedding for dataset:  USPS with label weight:  10.0 and random seed:  0
+Skipping the embedding for dataset:  USPS with label weight:  10.0 and random seed:  1
+Skipping the embedding for dataset:  USPS with label weight:  20.0 and random seed:  0
+Skipping the embedding for dataset:  USPS with label weight:  20.0 and random seed:  1
+Skipping the embedding for dataset:  USPS with label weight:  30.0 and random seed:  0
+Skipping the embedding for dataset:  USPS with label weight:  30.0 and random seed:  1
+Skipping the embedding for dataset:  USPS with label weight:  40.0 and random seed:  0
+Skipping the embedding for dataset:  USPS with label weight:  40.0 and random seed:  1
+Skipping the embedding for dataset:  USPS with label weight:  50.0 and random seed:  0
+Skipping the embedding for dataset:  USPS with label weight:  50.0 and random seed:  1
+Skipping the embedding for dataset:  USPS with label weight:  60.0 and random seed:  0
+Skipping the embedding for dataset:  USPS with label weight:  60.0 and random seed:  1
+Skipping the embedding for dataset:  USPS with label weight:  70.0 and random seed:  0
+Skipping the embedding for dataset:  USPS with label weight:  70.0 and random seed:  1
+Skipping the embedding for dataset:  USPS with label weight:  80.0 and random seed:  0
+Skipping the embedding for dataset:  USPS with label weight:  80.0 and random seed:  1
+Skipping the embedding for dataset:  USPS with label weight:  90.0 and random seed:  0
+Skipping the embedding for dataset:  USPS with label weight:  90.0 and random seed:  1
+Skipping the embedding for dataset:  USPS with label weight:  100.0 and random seed:  0
+Skipping the embedding for dataset:  USPS with label weight:  100.0 and random seed:  1
+100%|██████████| 47/47 [00:00<00:00, 409.77it/s]
+LOSS_EXIT 0
+TRIPLET 2026-12-10T22:59:26Z
+  0%|          | 0/47 [00:00<?, ?it/s]Loading the embedding for dataset:  USPS with label weight:  0.0 and random seed:  0
+Loading the embedding for dataset:  USPS with label weight:  0.0 and random seed:  1
+Loading the embedding for dataset:  USPS with label weight:  0.001 and random seed:  0
+Loading the embedding for dataset:  USPS with label weight:  0.001 and random seed:  1
+  4%|▍         | 2/47 [00:00<00:03, 11.63it/s]Skipping the embedding for dataset:  USPS with label weight:  0.002 and random seed:  0
+Skipping the embedding for dataset:  USPS with label weight:  0.002 and random seed:  1
+Skipping the embedding for dataset:  USPS with label weight:  0.003 and random seed:  0
+Skipping the embedding for dataset:  USPS with label weight:  0.003 and random seed:  1
+Skipping the embedding for dataset:  USPS with label weight:  0.004 and random seed:  0
+Skipping the embedding for dataset:  USPS with label weight:  0.004 and random seed:  1
+Skipping the embedding for dataset:  USPS with label weight:  0.005 and random seed:  0
+Skipping the embedding for dataset:  USPS with label weight:  0.005 and random seed:  1
+Skipping the embedding for dataset:  USPS with label weight:  0.006 and random seed:  0
+Skipping the embedding for dataset:  USPS with label weight:  0.006 and random seed:  1
+Skipping the embedding for dataset:  USPS with label weight:  0.007 and random seed:  0
+Skipping the embedding for dataset:  USPS with label weight:  0.007 and random seed:  1
+Skipping the embedding for dataset:  USPS with label weight:  0.008 and random seed:  0
+Skipping the embedding for dataset:  USPS with label weight:  0.008 and random seed:  1
+Skipping the embedding for dataset:  USPS with label weight:  0.009 and random seed:  0
+Skipping the embedding for dataset:  USPS with label weight:  0.009 and random seed:  1
+Loading the embedding for dataset:  USPS with label weight:  0.01 and random seed:  0
+Loading the embedding for dataset:  USPS with label weight:  0.01 and random seed:  1
+Skipping the embedding for dataset:  USPS with label weight:  0.02 and random seed:  0
+Skipping the embedding for dataset:  USPS with label weight:  0.02 and random seed:  1
+Skipping the embedding for dataset:  USPS with label weight:  0.03 and random seed:  0
+Skipping the embedding for dataset:  USPS with label weight:  0.03 and random seed:  1
+Skipping the embedding for dataset:  USPS with label weight:  0.04 and random seed:  0
+Skipping the embedding for dataset:  USPS with label weight:  0.04 and random seed:  1
+Skipping the embedding for dataset:  USPS with label weight:  0.05 and random seed:  0
+Skipping the embedding for dataset:  USPS with label weight:  0.05 and random seed:  1
+Skipping the embedding for dataset:  USPS with label weight:  0.06 and random seed:  0
+Skipping the embedding for dataset:  USPS with label weight:  0.06 and random seed:  1
+Skipping the embedding for dataset:  USPS with label weight:  0.07 and random seed:  0
+Skipping the embedding for dataset:  USPS with label weight:  0.07 and random seed:  1
+Skipping the embedding for dataset:  USPS with label weight:  0.08 and random seed:  0
+Skipping the embedding for dataset:  USPS with label weight:  0.08 and random seed:  1
+Skipping the embedding for dataset:  USPS with label weight:  0.09 and random seed:  0
+Skipping the embedding for dataset:  USPS with label weight:  0.09 and random seed:  1
+Loading the embedding for dataset:  USPS with label weight:  0.1 and random seed:  0
+Loading the embedding for dataset:  USPS with label weight:  0.1 and random seed:  1
+ 43%|████▎     | 20/47 [00:00<00:00, 68.21it/s]Skipping the embedding for dataset:  USPS with label weight:  0.2 and random seed:  0
+Skipping the embedding for dataset:  USPS with label weight:  0.2 and random seed:  1
+Skipping the embedding for dataset:  USPS with label weight:  0.3 and random seed:  0
+Skipping the embedding for dataset:  USPS with label weight:  0.3 and random seed:  1
+Skipping the embedding for dataset:  USPS with label weight:  0.4 and random seed:  0
+Skipping the embedding for dataset:  USPS with label weight:  0.4 and random seed:  1
+Skipping the embedding for dataset:  USPS with label weight:  0.5 and random seed:  0
+Skipping the embedding for dataset:  USPS with label weight:  0.5 and random seed:  1
+Skipping the embedding for dataset:  USPS with label weight:  0.6 and random seed:  0
+Skipping the embedding for dataset:  USPS with label weight:  0.6 and random seed:  1
+Skipping the embedding for dataset:  USPS with label weight:  0.7 and random seed:  0
+Skipping the embedding for dataset:  USPS with label weight:  0.7 and random seed:  1
+Skipping the embedding for dataset:  USPS with label weight:  0.8 and random seed:  0
+Skipping the embedding for dataset:  USPS with label weight:  0.8 and random seed:  1
+Skipping the embedding for dataset:  USPS with label weight:  0.9 and random seed:  0
+Skipping the embedding for dataset:  USPS with label weight:  0.9 and random seed:  1
+Skipping the embedding for dataset:  USPS with label weight:  1.0 and random seed:  0
+Skipping the embedding for dataset:  USPS with label weight:  1.0 and random seed:  1
+Skipping the embedding for dataset:  USPS with label weight:  2.0 and random seed:  0
+Skipping the embedding for dataset:  USPS with label weight:  2.0 and random seed:  1
+Skipping the embedding for dataset:  USPS with label weight:  3.0 and random seed:  0
+Skipping the embedding for dataset:  USPS with label weight:  3.0 and random seed:  1
+Skipping the embedding for dataset:  USPS with label weight:  4.0 and random seed:  0
+Skipping the embedding for dataset:  USPS with label weight:  4.0 and random seed:  1
+Skipping the embedding for dataset:  USPS with label weight:  5.0 and random seed:  0
+Skipping the embedding for dataset:  USPS with label weight:  5.0 and random seed:  1
+Skipping the embedding for dataset:  USPS with label weight:  6.0 and random seed:  0
+Skipping the embedding for dataset:  USPS with label weight:  6.0 and random seed:  1
+Skipping the embedding for dataset:  USPS with label weight:  7.0 and random seed:  0
+Skipping the embedding for dataset:  USPS with label weight:  7.0 and random seed:  1
+Skipping the embedding for dataset:  USPS with label weight:  8.0 and random seed:  0
+Skipping the embedding for dataset:  USPS with label weight:  8.0 and random seed:  1
+Skipping the embedding for dataset:  USPS with label weight:  9.0 and random seed:  0
+Skipping the embedding for dataset:  USPS with label weight:  9.0 and random seed:  1
+Skipping the embedding for dataset:  USPS with label weight:  10.0 and random seed:  0
+Skipping the embedding for dataset:  USPS with label weight:  10.0 and random seed:  1
+Skipping the embedding for dataset:  USPS with label weight:  20.0 and random seed:  0
+Skipping the embedding for dataset:  USPS with label weight:  20.0 and random seed:  1
+Skipping the embedding for dataset:  USPS with label weight:  30.0 and random seed:  0
+Skipping the embedding for dataset:  USPS with label weight:  30.0 and random seed:  1
+Skipping the embedding for dataset:  USPS with label weight:  40.0 and random seed:  0
+Skipping the embedding for dataset:  USPS with label weight:  40.0 and random seed:  1
+Skipping the embedding for dataset:  USPS with label weight:  50.0 and random seed:  0
+Skipping the embedding for dataset:  USPS with label weight:  50.0 and random seed:  1
+Skipping the embedding for dataset:  USPS with label weight:  60.0 and random seed:  0
+Skipping the embedding for dataset:  USPS with label weight:  60.0 and random seed:  1
+Skipping the embedding for dataset:  USPS with label weight:  70.0 and random seed:  0
+Skipping the embedding for dataset:  USPS with label weight:  70.0 and random seed:  1
+Skipping the embedding for dataset:  USPS with label weight:  80.0 and random seed:  0
+Skipping the embedding for dataset:  USPS with label weight:  80.0 and random seed:  1
+Skipping the embedding for dataset:  USPS with label weight:  90.0 and random seed:  0
+Skipping the embedding for dataset:  USPS with label weight:  90.0 and random seed:  1
+Skipping the embedding for dataset:  USPS with label weight:  100.0 and random seed:  0
+Skipping the embedding for dataset:  USPS with label weight:  100.0 and random seed:  1
+100%|██████████| 47/47 [00:00<00:00, 139.43it/s]
+TRIPLET_EXIT 0
+EXP2 2026-12-10T22:59:28Z
+Warning: random state is set to 0.
+Warning: random state is set to 1.
+/home/ubuntu/RashomonDR/code/scripts/experiment_2.py:94: DeprecationWarning: DataFrameGroupBy.apply operated on the grouping columns. This behavior is deprecated, and in a future version of pandas the grouping columns will be excluded from the operation. Either pass `include_groups=False` to exclude the groupings or explicitly select the grouping columns after groupby to silence this warning.
+  df_top = distance_score_NN.groupby('x', group_keys=False).apply(lambda g: g.nsmallest(10, 'score'))
+Found nearest neighbor
+Calculated sigma
+Found scaled dist
+/home/ubuntu/rashomon-venv/lib/python3.12/site-packages/torch/utils/data/dataloader.py:431: UserWarning: This DataLoader will create 12 worker processes in total. Our suggested max number of worker in current system is 4, which is smaller than what this DataLoader is going to create. Please be aware that excessive worker creation might get DataLoader running slow or even freeze, lower the worker number to avoid potential slowness/freeze if necessary.
+  self.check_worker_number_rationality()
+/home/ubuntu/rashomon-venv/lib/python3.12/site-packages/torch/utils/data/dataloader.py:437: UserWarning: This DataLoader will create 12 worker processes in total. Our suggested max number of worker in current system is 4, which is smaller than what this DataLoader is going to create. Please be aware that excessive worker creation might get DataLoader running slow or even freeze, lower the worker number to avoid potential slowness/freeze if necessary.
+  self.check_worker_number_rationality()
+/home/ubuntu/rashomon-venv/lib/python3.12/site-packages/torch/utils/data/dataloader.py:1102: UserWarning: 'pin_memory' argument is set as true but no accelerator is found, then device pinned memory won't be used.
+  super().__init__(loader)
+/home/ubuntu/RashomonDR/code/scripts/experiment_2.py:94: DeprecationWarning: DataFrameGroupBy.apply operated on the grouping columns. This behavior is deprecated, and in a future version of pandas the grouping columns will be excluded from the operation. Either pass `include_groups=False` to exclude the groupings or explicitly select the grouping columns after groupby to silence this warning.
+  df_top = distance_score_NN.groupby('x', group_keys=False).apply(lambda g: g.nsmallest(10, 'score'))
+Found nearest neighbor
+Calculated sigma
+Found scaled dist
+/home/ubuntu/rashomon-venv/lib/python3.12/site-packages/torch/utils/data/dataloader.py:431: UserWarning: This DataLoader will create 12 worker processes in total. Our suggested max number of worker in current system is 4, which is smaller than what this DataLoader is going to create. Please be aware that excessive worker creation might get DataLoader running slow or even freeze, lower the worker number to avoid potential slowness/freeze if necessary.
+  self.check_worker_number_rationality()
+/home/ubuntu/rashomon-venv/lib/python3.12/site-packages/torch/utils/data/dataloader.py:437: UserWarning: This DataLoader will create 12 worker processes in total. Our suggested max number of worker in current system is 4, which is smaller than what this DataLoader is going to create. Please be aware that excessive worker creation might get DataLoader running slow or even freeze, lower the worker number to avoid potential slowness/freeze if necessary.
+  self.check_worker_number_rationality()
+/home/ubuntu/rashomon-venv/lib/python3.12/site-packages/torch/utils/data/dataloader.py:1102: UserWarning: 'pin_memory' argument is set as true but no accelerator is found, then device pinned memory won't be used.
+  super().__init__(loader)
+EXP2_EXIT 0 2026-12-10T23:08:43Z
+REFINED_TRIPLET_EXIT 0
+REFINED_KNN_EXIT 0
+GRID_END 2026-12-10T23:08:46Z

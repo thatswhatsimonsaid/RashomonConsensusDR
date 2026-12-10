@@ -1,0 +1,14 @@
+{
+  "name": "openml-usps-v2",
+  "is_published_usps_size": true,
+  "source": "sklearn.datasets.fetch_openml('usps', version=2)",
+  "n": 9298,
+  "d": 256,
+  "feature_range": [
+    -1.0,
+    1.0
+  ],
+  "labels_as_stored": "1 through 10. OpenML says the class is represented as 1-10. Counts match Hull train+test, with label 1 equal to digit 0 and label 10 equal to digit 9.",
+  "loader": "saved as USPS.npy and USPS_labels.npy because data.py does not remap USPS",
+  "not_in_upstream_repo": true
+}
