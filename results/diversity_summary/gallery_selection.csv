@@ -1,0 +1,4 @@
+role,embedding_id,native_loss,trustworthiness,overlap_k15_to_lowest,n_retained_same_objective
+lowest_umap_loss,umap_s1_l0_e200,0.19230453396836916,0.9972665799739922,1.0,3
+most_different_retained,umap_s0_l0_e200,0.19630089675386747,0.9954161248374512,0.7711134067245905,3
+highest_trustworthiness,umap_s1_l1_e200,0.18881413638591765,0.9981066319895969,,3
