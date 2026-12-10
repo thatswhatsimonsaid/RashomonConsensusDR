@@ -135,3 +135,13 @@ Data. The committed Checkpoint 4–9 tables. No new sample.
 Command. `PYTHONPATH=redr python redr/scripts/analyze_consensus_diagnostic.py`
 
 Output. `results/checkpoint10/diagnostic/`.
+
+### Neighborhood support, Checkpoint 12
+
+Hypothesis. The fraction of retained embeddings in which a pair is a 15-nearest neighbor identifies latent neighbors better than the observation graph and better than the trustworthiness-selected embedding, by a margin of 0.05 fixed in the script.
+
+Data. Checkpoint 11 S-curve embeddings already on disk. No retraining. Latent coordinates are used only to score precision.
+
+Command. `PYTHONPATH=redr python redr/scripts/analyze_graph_support.py`
+
+Output. `results/checkpoint12/graph_support/`. The script prints whether the margin was met. It does not call CoMDS.

@@ -110,6 +110,14 @@ Evidence. [`research/CHECKPOINT_11_REPORT.md`](CHECKPOINT_11_REPORT.md). Paired 
 
 Limitation. One objective and one manifold, n = 300. Twenty-five seeds are optimizer outputs, not a continuous Rashomon set. ε ≤ 0.005 is inside the reference-loss standard error.
 
+## Neighborhood agreement restates the observation graph
+
+Finding. On the Checkpoint 11 UMAP restarts, the fraction of retained embeddings in which a pair is a 15-nearest neighbor does not identify latent neighbors better than the noisy observation graph. At zero noise it is less precise than that graph in all five replications. At noise 0.40 times the clean RMS it is more precise by 0.017 to 0.044, and 80% of the agreed edges are still noisy-observation neighbors. Precision there is 0.347. Requiring agreement also deletes complementary edges: on a planted arc-only view and a planted height-only view, unanimous support recovers 2.7% of the latent 8-nearest neighbors.
+
+Evidence. [`research/CHECKPOINT_12_REPORT.md`](CHECKPOINT_12_REPORT.md). Table and figure: [`results/checkpoint12/graph_support/support_precision.csv`](../results/checkpoint12/graph_support/support_precision.csv), [`results/checkpoint12/graph_support/figures/support_precision.png`](../results/checkpoint12/graph_support/figures/support_precision.png). The three constructions are `redr/tests/test_graph_support.py`.
+
+Limitation. Support was scored, not passed through CoMDS. The stopping rule in `analyze_graph_support.py` required a 0.05 precision margin at zero noise over both the observation graph and the trustworthiness-selected embedding. That margin was not met, so no consensus fit was run. The useful case, independent noise around the true embedding, is a synthetic construction and is not these UMAP restarts.
+
 ## What is not claimed
 
 Continuous Rashomon sets were not enumerated. The project does not establish a superior dimension-reduction algorithm. A gain over a weak or planted baseline is recorded and is not presented as a method. Tiffany Tang and the RashomonDR authors have not contributed to this repository.

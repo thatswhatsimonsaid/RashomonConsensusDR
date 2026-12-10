@@ -1,0 +1,10 @@
+{
+  "support_threshold": 0.8,
+  "precision_margin": 0.05,
+  "observation_overlap_cap": 0.9,
+  "sigma0_precision_0.8": 0.6295776360198541,
+  "sigma0_observation_precision": 0.6491555555555555,
+  "sigma0_best_precision": 0.6132888888888889,
+  "sigma0_observation_overlap_0.8": 0.8846053474112437,
+  "run_comds": false
+}
