@@ -168,3 +168,13 @@ Data. Five independent S-curve draws, seeds 14000–14004, n = 150. One hundred 
 Command. `PYTHONPATH=redr python redr/scripts/run_checkpoint14.py`
 
 Output. `results/checkpoint14/reliability/`. The script prints the frozen decision. It does not call CoMDS unless the exploratory gate hits. The gate did not hit.
+
+### Geometric uncertainty, Checkpoint 15
+
+Hypothesis. The ε-Rashomon set determines necessary and possible neighborhoods, and a loss gap bounds pairwise distances, in a way a single embedding does not. The constructions are small enough to enumerate.
+
+Data. Four hand-built lines and four hand-built planar embeddings. No trained dimension-reduction model. No latent coordinates.
+
+Command. `PYTHONPATH=redr python redr/scripts/check_geometric_uncertainty.py`
+
+Output. `results/checkpoint15/uncertainty/`. The tests are `tests.test_geometric_uncertainty`.
