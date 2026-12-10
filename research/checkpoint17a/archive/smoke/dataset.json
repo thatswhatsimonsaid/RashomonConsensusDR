@@ -1,0 +1,18 @@
+{
+  "name": "smoke-stand-in",
+  "is_published_usps": false,
+  "n": 400,
+  "d": 32,
+  "classes": [
+    0,
+    1,
+    2,
+    3
+  ],
+  "generator": "four isotropic Gaussians, numpy Generator seed 17, scale 0.6, means N(0, 3^2)",
+  "loader_filenames": [
+    "USPS.npy",
+    "USPS_labels.npy"
+  ],
+  "why_those_names": "data_prep('USPS') loads these names and does not reshape to a fixed n"
+}

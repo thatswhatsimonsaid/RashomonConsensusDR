@@ -1,0 +1,8 @@
+{
+  "graphs_equal": false,
+  "identical_row_fraction": 0.9907055280705528,
+  "selected_edge_count": 92980,
+  "selected_intersection": 92959,
+  "selected_jaccard": 0.9995483919527747,
+  "note": "Both selections use the cutoff embeddings. experiment_2.py uses only the last seed's graph."
+}

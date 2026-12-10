@@ -1,0 +1,24 @@
+{
+  "files": {
+    "USPS_large_NN_graph_0.npy": {
+      "shape": [
+        464900,
+        2
+      ],
+      "seed_in_name": "USPS_large_NN_graph_0.npy"
+    },
+    "USPS_large_NN_graph_1.npy": {
+      "shape": [
+        464900,
+        2
+      ],
+      "seed_in_name": "USPS_large_NN_graph_1.npy"
+    }
+  },
+  "pairwise": {
+    "left": "USPS_large_NN_graph_0.npy",
+    "right": "USPS_large_NN_graph_1.npy",
+    "equal": false,
+    "fraction_identical_rows": 0.9907055280705528
+  }
+}

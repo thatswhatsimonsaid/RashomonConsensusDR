@@ -1,0 +1,3 @@
+file,task,seed,missing_ratio,triplet_pca,fast_knn_k15
+USPS_pacmap_pca_0.9_0.npy,pca,0,0.9,0.7898989898989899,0.9682727468272747
+USPS_pacmap_pca_0.9_1.npy,pca,1,0.9,0.7696969696969697,0.9683802968380297
