@@ -15,6 +15,7 @@ Set `PYTHONPATH=redr` and `R_LIBS_USER` as in the root [README](../README.md). H
 | [Trained pools](study11_natural_diversity/README.md) | Do those regimes occur in trained DR? | `study11_natural_diversity/config.yaml` | `run_natural_diversity.py` | `results/checkpoint8/natural_diversity` |
 | [Cross-objective pools](study12_cross_objective/README.md) | Do different objectives add recoverable geometry? | `study12_cross_objective/config.yaml` | `run_cross_objective.py` | `results/checkpoint9/cross_objective` |
 | [Observation noise](study14_observation_noise/README.md) | Does observation noise create useful within-objective Rashomon diversity? | `study14_observation_noise/config.yaml` | `run_observation_noise.py` | `results/checkpoint11/observation_noise` |
+| [Geometric reliability](study17_reliability/README.md) | Does a loss band improve pairwise reliability scores over the full pool and the observation graph? | `study17_reliability/config.yaml` | `run_checkpoint14.py` | `results/checkpoint14/reliability` |
 
 ## Studies without a config directory
 
@@ -157,3 +158,13 @@ Command. `PYTHONPATH=redr python redr/scripts/analyze_distance_ambiguity.py`
 The grid check needs the coMDS library: `R_LIBS_USER=$HOME/R/x86_64-pc-linux-gnu-library/4.3 PYTHONPATH=redr python redr/scripts/check_indscal_projections.py`
 
 Output. `results/checkpoint13/`. Neither script trains a dimension-reduction model.
+
+### Geometric reliability, Checkpoint 14
+
+Hypothesis. At ε = 0.05, a Rashomon-derived reliability score predicts latent 15-nearest neighbors better than the observation distances and better than a trustworthiness-selected embedding, and better than the same score on the unrestricted pool.
+
+Data. Five independent S-curve draws, seeds 14000–14004, n = 150. One hundred ten new fits. Latent coordinates are evaluation only.
+
+Command. `PYTHONPATH=redr python redr/scripts/run_checkpoint14.py`
+
+Output. `results/checkpoint14/reliability/`. The script prints the frozen decision. It does not call CoMDS unless the exploratory gate hits. The gate did not hit.

@@ -1,0 +1,17 @@
+statistic,passes,replications,family
+neg_appendix,0,5,tsne
+neg_distance_variance,0,5,tsne
+neg_equation5,0,5,tsne
+neg_iqr,0,5,tsne
+neg_mad,0,5,tsne
+neg_published_code,0,5,tsne
+neg_squared_variance,0,5,tsne
+support,0,5,tsne
+neg_appendix,0,5,stress_penalty_0
+neg_distance_variance,0,5,stress_penalty_0
+neg_equation5,0,5,stress_penalty_0
+neg_iqr,0,5,stress_penalty_0
+neg_mad,0,5,stress_penalty_0
+neg_published_code,0,5,stress_penalty_0
+neg_squared_variance,0,5,stress_penalty_0
+support,0,5,stress_penalty_0
