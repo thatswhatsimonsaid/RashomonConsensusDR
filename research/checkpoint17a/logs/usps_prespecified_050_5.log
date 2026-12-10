@@ -1,0 +1,13 @@
+Prespecified before the run, 10 Dec 2026: alignment weights 0.5 and 5.0, seed 0, task pca, method pacmap.
+Purpose: locate the native-loss rise already visible between archived weights 0.1, 1, and 10.
+Not selected by proximity to the published triplet score 0.87.
+Thu Dec 10 11:31:45 PM UTC 2026
+BEGIN weight 0.5
+Thu Dec 10 11:31:45 PM UTC 2026
+END weight 0.5 exit 0
+Thu Dec 10 11:34:29 PM UTC 2026
+BEGIN weight 5.0
+Thu Dec 10 11:34:29 PM UTC 2026
+END weight 5.0 exit 0
+Thu Dec 10 11:37:12 PM UTC 2026
+DONE

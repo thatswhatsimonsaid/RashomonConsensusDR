@@ -67,3 +67,16 @@ $PY research/checkpoint17a/analyze_pool.py \
   --dataset USPS --method pacmap --cutoff 0.01 \
   --out research/checkpoint17a/archive/smoke
 ```
+
+## Checkpoint 17A.2
+
+`evaluate_native_objective.py` does not train. It applies the terminal trainer formulas to the archived USPS embeddings. `rashomon_paper.py` is the manuscript's additive membership test and the Section 4.1 penalty. Neither file edits `/home/ubuntu/RashomonDR`.
+
+```bash
+$PY research/checkpoint17a/evaluate_native_objective.py \
+  --archive research/checkpoint17a/archive/usps/results \
+  --usps /home/ubuntu/rashomon-usps/data/USPS.npy \
+  --out research/checkpoint17a/native
+```
+
+After that curve, weights 0.5 and 5.0 were specified for seed 0, task pca, to locate the rise between the archived weights 0.1, 1, and 10. Both calls of unmodified `experiment_1.py` exited 0. The log is `logs/usps_prespecified_050_5.log`. Wall time was 3:31 PM to 3:37 PM Pacific on 10 December 2026, 164 seconds and 163 seconds, pairs already cached. The new embeddings were copied into the archive and the evaluator was run again.
