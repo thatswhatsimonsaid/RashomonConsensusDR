@@ -10,6 +10,7 @@ from __future__ import annotations
 
 import numpy as np
 
+from redr.metrics import knn_indices
 from redr.rashomon import membership_mask
 
 
@@ -28,17 +29,8 @@ def euclidean_distances(embedding: np.ndarray) -> np.ndarray:
 
 
 def neighbor_indices(embedding: np.ndarray, k: int) -> np.ndarray:
-    """The k nearest other points, nearest first.
-
-    Ties keep the smaller index. The ranking is computed from the distance
-    matrix. It does not use ``knn_indices``: on scikit-learn 1.9.1,
-    ``NearestNeighbors.kneighbors`` with no query already omits self, and
-    ``knn_indices`` then discards the first of those columns.
-    """
-    distance = euclidean_distances(embedding)
-    np.fill_diagonal(distance, np.inf)
-    order = np.argsort(distance, axis=1, kind="mergesort")
-    return order[:, :k]
+    """The k nearest other points, nearest first. Same rule as ``knn_indices``."""
+    return knn_indices(embedding, k)
 
 
 def directed_edges(embedding: np.ndarray, k: int) -> set[tuple[int, int]]:

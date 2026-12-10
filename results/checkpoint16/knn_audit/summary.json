@@ -1,0 +1,39 @@
+{
+  "stored_gate_passes": 0,
+  "stress_refit_gate_passes": 0,
+  "stored_eligible_gate_pass_rows": 0,
+  "old_eligible_gate_pass_rows": 0,
+  "mean_graph_shift": [
+    {
+      "source": "ambient",
+      "k": 15,
+      "mean_shared_fraction": 0.9333333333333336,
+      "mean_pointwise_jaccard": 0.875
+    },
+    {
+      "source": "ambient",
+      "k": 40,
+      "mean_shared_fraction": 0.9749999999999996,
+      "mean_pointwise_jaccard": 0.9512195121951221
+    },
+    {
+      "source": "intrinsic",
+      "k": 15,
+      "mean_shared_fraction": 0.9333333333333336,
+      "mean_pointwise_jaccard": 0.875
+    },
+    {
+      "source": "intrinsic",
+      "k": 40,
+      "mean_shared_fraction": 0.9749999999999996,
+      "mean_pointwise_jaccard": 0.9512195121951221
+    },
+    {
+      "source": "tsne_init0",
+      "k": 15,
+      "mean_shared_fraction": 0.9333333333333336,
+      "mean_pointwise_jaccard": 0.875
+    }
+  ],
+  "any_restriction_helps_on_stored_grid": false
+}

@@ -29,6 +29,7 @@ No files were moved for the consolidation. `summary/` is not a second copy of th
 | Stored Checkpoints 2 and 4 and 6–11 | diversity summary | reread | 15-neighborhood Jaccard; balanced triplet | [`diversity_summary`](diversity_summary) | `plot_diversity_summary.py` | [`research/REDR_DIVERSITY_VISUAL_SUMMARY.md`](../research/REDR_DIVERSITY_VISUAL_SUMMARY.md) |
 | S-curve, seeds 14000–14004 | S17-RELIABILITY | 5 | latent 15-NN average precision | [`checkpoint14/reliability`](checkpoint14/reliability) | `run_checkpoint14.py` | [`research/CHECKPOINT_14_REPORT.md`](../research/CHECKPOINT_14_REPORT.md) |
 | Four hand-built lines | S18-UNCERTAINTY | exact | necessary and possible 1-NN edges | [`checkpoint15/uncertainty`](checkpoint15/uncertainty) | `check_geometric_uncertainty.py` | [`research/CHECKPOINT_15_REPORT.md`](../research/CHECKPOINT_15_REPORT.md) |
+| Stored Checkpoint 14 embeddings; stress refit | S19-KNN-AUDIT | 5, rescore and one refit | latent 15-NN average precision | [`checkpoint16/knn_audit`](checkpoint16/knn_audit) | `reanalyze_checkpoint14_knn.py` | [`research/CHECKPOINT_16_BUG_AUDIT.md`](../research/CHECKPOINT_16_BUG_AUDIT.md) |
 | S-curve, \(n = 80\), seed 0 | quick start | 1 demonstration | pipeline only | [`quickstart`](quickstart) | `quickstart.py` | root [README](../README.md) |
 
 The quick start is a pipeline check. It is not one of the studies.

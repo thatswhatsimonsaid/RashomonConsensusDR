@@ -178,3 +178,13 @@ Data. Four hand-built lines and four hand-built planar embeddings. No trained di
 Command. `PYTHONPATH=redr python redr/scripts/check_geometric_uncertainty.py`
 
 Output. `results/checkpoint15/uncertainty/`. The tests are `tests.test_geometric_uncertainty`.
+
+### Nearest-neighbor audit, Checkpoint 16
+
+Hypothesis. The helper that discarded the first column of a no-query `kneighbors` call returned neighbors 2 through \(k+1\). Correcting it changes a scientific conclusion from Checkpoints 1–15.
+
+Data. The stored Checkpoint 14 embeddings, the same five S-curve seeds, and the original ε grid. No new t-SNE fits. Neighbor-stress is refit with the corrected training graph. Checkpoints 9, 11, and 12 are not rerun, because their embeddings are not in the clone.
+
+Command. `PYTHONPATH=redr python redr/scripts/reanalyze_checkpoint14_knn.py`
+
+Output. `results/checkpoint16/knn_audit/`. The tests are `tests.test_knn_indices`. The audit is [`research/CHECKPOINT_16_BUG_AUDIT.md`](../research/CHECKPOINT_16_BUG_AUDIT.md). The frozen gate still records 0 passes.

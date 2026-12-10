@@ -23,7 +23,6 @@ import pandas as pd
 from matplotlib.lines import Line2D
 from scipy.linalg import orthogonal_procrustes
 from sklearn.datasets import make_s_curve
-from sklearn.neighbors import NearestNeighbors
 from sklearn.preprocessing import StandardScaler
 
 ROOT = Path(__file__).resolve().parents[2]
@@ -558,10 +557,9 @@ def _pointwise_jaccard(left: np.ndarray, right: np.ndarray) -> float:
 
 
 def _knn(embedding: np.ndarray) -> np.ndarray:
-    model = NearestNeighbors(n_neighbors=K + 1, metric="euclidean")
-    model.fit(np.asarray(embedding, dtype=float))
-    indices = model.kneighbors(return_distance=False)[:, 1:]
-    return indices
+    from redr.metrics import knn_indices
+
+    return knn_indices(np.asarray(embedding, dtype=float), K)
 
 
 def _display_align(embedding: np.ndarray, target: np.ndarray) -> np.ndarray:

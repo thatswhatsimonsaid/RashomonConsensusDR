@@ -123,11 +123,14 @@ def equation5_psi(
     edges: np.ndarray,
     penalty: float = 1.0,
 ) -> np.ndarray:
-    """Mean Equation-5 score on the test embeddings. Lower is more stable.
+    """Mean score using the Equation 5 branch and a mean-centered standard deviation.
 
-    The case split uses the test embedding's distance and a global median of
-    the calibration distances, matching the formula in Section 5 rather than
-    the condition written in Appendix B.
+    The case split compares the test embedding's RMS-normalized distance with
+    the median of the calibration distances. The penalty uses the calibration
+    sample standard deviation about the mean, not the root-mean-square
+    deviation about the median displayed in Section 5. ``literal_equation5``
+    is that displayed formula, on raw distances. This function is not
+    Appendix B and it is not ``experiment_2.py``.
     """
     if len(calibration) < 2 or len(test) < 1:
         return np.full(len(edges), np.nan)

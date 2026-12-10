@@ -135,10 +135,10 @@ class SetOperations(unittest.TestCase):
             copies.append(base @ rotation + np.array([angle, 0.0]))
         self.assertEqual(necessary_directed(copies, k=1), possible_directed(copies, k=1))
 
-    def test_repository_knn_helper_drops_the_nearest_neighbor_on_sklearn_1_9(self) -> None:
+    def test_knn_helper_returns_the_true_nearest_neighbor(self) -> None:
         embedding = np.array([[0.0, 0.0], [1.0, 0.0], [1.2, 0.0]])
         self.assertEqual(int(neighbor_indices(embedding, k=1)[0, 0]), 1)
-        self.assertEqual(int(knn_indices(embedding, k=1)[0, 0]), 2)
+        self.assertEqual(int(knn_indices(embedding, k=1)[0, 0]), 1)
 
     def test_directed_and_mutual_graphs_differ(self) -> None:
         # Point 0's nearest neighbor is 1. Point 1's nearest neighbor is 2.
