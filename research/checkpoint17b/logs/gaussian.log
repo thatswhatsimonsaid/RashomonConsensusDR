@@ -1,0 +1,62 @@
+BEGIN gaussian Thu Dec 10 11:59:35 PM UTC 2026
+Loading required package: RANN
+Loading required package: igraph
+
+Attaching package: ‘igraph’
+
+The following objects are masked from ‘package:future’:
+
+    %->%, %<-%
+
+The following objects are masked from ‘package:stats’:
+
+    decompose, spectrum
+
+The following object is masked from ‘package:base’:
+
+    union
+
+Loading required package: loe
+Loading required package: MASS
+Loading required package: Rtsne
+Warning message:
+In checkNumberOfLocalWorkers(workers) :
+  Careful, you are setting up 5 localhost parallel workers with only 4 CPU cores available for this R process (per ‘system’), which could result in a 125% load. The soft limit is set to 100%. Overusing the CPUs has negative impact on the current R process, but also on all other processes of yours and others running on the same machine. See help("parallelly.maxWorkers.localhost", package = "parallelly") for further explanations and how to override the soft limit that triggered this warning
+Using 5 cores
+List of 5
+ $ eps        : num 1e-06
+ $ itmax      : int 300
+ $ results_dir: chr "/home/ubuntu/comds-results"
+ $ verbose    : logi TRUE
+ $ help       : logi FALSE
+Error in `purrr::map()`:
+ℹ In index: 10.
+ℹ With name: LEIM.
+Caused by error in `match.arg()`:
+! 'arg' should be one of “DiffusionMaps”, “DRR”, “FastICA”, “KamadaKawai”, “DrL”, “FruchtermanReingold”, “HLLE”, “Isomap”, “kPCA”, “PCA_L1”, “MDS”, “nMDS”, “NNMF”, “PCA”, “tSNE”, “UMAP”
+Backtrace:
+     ▆
+  1. ├─global fit_dimension_reduction_methods(data = dgp_out$X, methods_list = dr_methods_list)
+  2. │ └─purrr::map(...)
+  3. │   └─purrr:::map_("list", .x, .f, ..., .progress = .progress)
+  4. │     ├─purrr:::with_indexed_errors(...)
+  5. │     │ └─base::withCallingHandlers(...)
+  6. │     ├─purrr:::call_with_cleanup(...)
+  7. │     └─.f(.x[[i]], ...)
+  8. │       └─global f(data = data, dist_data = dist_data)
+  9. │         ├─dimRed::embed(data, "LaplacianEigenmaps", ndim = ndim, .mute = .mute)
+ 10. │         └─dimRed::embed(data, "LaplacianEigenmaps", ndim = ndim, .mute = .mute)
+ 11. │           └─dimRed (local) .local(.data, ...)
+ 12. │             ├─dimRed::embed(...)
+ 13. │             └─dimRed::embed(...)
+ 14. │               └─dimRed (local) .local(.data, ...)
+ 15. │                 └─base::match.arg(.method)
+ 16. │                   └─base::stop(...)
+ 17. └─base::.handleSimpleError(...)
+ 18.   └─purrr (local) h(simpleError(msg, call))
+ 19.     └─cli::cli_abort(...)
+ 20.       └─rlang::abort(...)
+Execution halted
+END gaussian exit 1 Thu Dec 10 11:59:42 PM UTC 2026
+DONE
+DONE

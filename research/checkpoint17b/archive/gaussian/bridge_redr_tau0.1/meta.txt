@@ -1,0 +1,6 @@
+stress=2.018063094761381e-01
+rss=1.190059878052796e+05
+niter=224
+seconds=1.98155e+02
+nobj=600
+model=Local Consensus MDS
