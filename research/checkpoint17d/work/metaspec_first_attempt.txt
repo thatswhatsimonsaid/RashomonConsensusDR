@@ -1,0 +1,4 @@
+The first Meta-Spec attempts failed before any embedding was written.
+methods.R calls ensemble_metaspec, which is defined in methods-utils.R.
+The manuscript sources every file in its R directory. The driver had sourced only methods.R.
+No Meta-Spec embedding from that attempt is used. The rerun sources methods-utils.R and then methods.R.

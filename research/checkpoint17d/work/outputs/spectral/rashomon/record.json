@@ -1,0 +1,27 @@
+{
+  "method": "spectral",
+  "subset": "rashomon",
+  "status": "ok",
+  "seconds": 0.09808836199954385,
+  "peak_memory_kb": 256792,
+  "info": {
+    "k": 10,
+    "sigma_median_per_view": [
+      0.9731762136875803,
+      0.9613031346690035,
+      0.9763912895830364,
+      0.9615435495530634,
+      0.9512997434432588,
+      0.973001030600032
+    ],
+    "symmetrization": "arithmetic mean of the directed affinity and its transpose",
+    "normalization": "symmetric normalized Laplacian",
+    "components": 1,
+    "isolated_points": 0,
+    "null_eigenvalues": 1,
+    "eigenvalues": [
+      0.0007827179096552844,
+      0.004497813736013589
+    ]
+  }
+}

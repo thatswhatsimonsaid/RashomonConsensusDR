@@ -1,0 +1,13 @@
+{
+  "method": "procrustes_oneshot",
+  "subset": "random_01",
+  "status": "ok",
+  "seconds": 0.0007026670027698856,
+  "peak_memory_kb": 256792,
+  "info": {
+    "iterations": 1,
+    "reference": "first view, because uniform weights leave argmax at index 0",
+    "reflections": true,
+    "scale": "display_align centers each view and divides by its root-mean-square norm"
+  }
+}

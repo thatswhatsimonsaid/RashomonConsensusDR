@@ -1,0 +1,7 @@
+{
+  "status": "reused",
+  "source": "/agent/repos/RashomonConsensusDR/research/checkpoint17c/work/consensus/locomds_tuned.csv",
+  "seconds": 1176.752,
+  "runtime_included": false,
+  "note": "On this subset the pilot cell is the tuned cell, so the embedding is the same file. The seconds field is the shared 81-cell grid, already counted under locomds_tuned."
+}

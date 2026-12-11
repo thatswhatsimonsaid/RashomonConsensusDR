@@ -1,0 +1,16 @@
+{
+  "method": "procrustes_gpa",
+  "subset": "random_00",
+  "status": "ok",
+  "seconds": 0.0022764460009057075,
+  "peak_memory_kb": 256792,
+  "info": {
+    "iterations": 10,
+    "delta": 1.9257287428425908e-09,
+    "tolerance": 1e-08,
+    "max_iter": 100,
+    "converged": true,
+    "reflections": true,
+    "scale": "each view and the mean have root-mean-square norm 1"
+  }
+}

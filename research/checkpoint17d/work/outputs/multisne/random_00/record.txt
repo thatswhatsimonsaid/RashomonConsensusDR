@@ -1,0 +1,9 @@
+seconds 38.343
+peak VmHWM:	  205704 kB
+warnings 0
+perplexity
+30
+max_iter
+300
+seed
+331

@@ -1,0 +1,13 @@
+method,seconds
+procrustes_oneshot,0.011002033999830019
+procrustes_gpa,0.03362759499941603
+concat_pca,0.09017623699401156
+distance_mds,0.9023683030027314
+spectral,1.4986889780011552
+metaspec,37.898
+locomds_fixed,247.785
+comds,315.776
+sun_refit,357.3179464130153
+locomds_pilot_cell,598.819
+multisne,648.722
+locomds_tuned,9970.264
