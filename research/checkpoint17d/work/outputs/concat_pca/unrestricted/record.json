@@ -1,0 +1,15 @@
+{
+  "method": "concat_pca",
+  "subset": "unrestricted",
+  "status": "ok",
+  "seconds": 0.07805921100225532,
+  "peak_memory_kb": 256792,
+  "info": {
+    "view_scale": "centered, root-mean-square norm 1",
+    "pca": "sklearn PCA, full SVD, centers the concatenated matrix again",
+    "explained_variance_ratio": [
+      0.7045958955678182,
+      0.18716730083044048
+    ]
+  }
+}

@@ -1,0 +1,426 @@
+START locomds_tuned unrestricted 08:40:46
+numeric(0)
+done locomds_tuned unrestricted 
+END locomds_tuned unrestricted 09:10:44
+START locomds_tuned cutoff 09:10:44
+numeric(0)
+done locomds_tuned cutoff 
+Error: unexpected ')' in "tisne(data_list = embed_list, perplexity_vec = 30, max_iter = 300))"
+Execution halted
+FAIL locomds_tuned cutoff exit 1
+END locomds_tuned cutoff 09:39:23
+START locomds_tuned random_00 09:39:23
+done locomds_tuned random_00 
+END locomds_tuned random_00 10:14:41
+START locomds_tuned random_01 10:14:41
+done locomds_tuned random_01 
+END locomds_tuned random_01 10:34:32
+START locomds_tuned random_02 10:34:32
+done locomds_tuned random_02 
+END locomds_tuned random_02 11:07:25
+START comds unrestricted 11:07:25
+done comds unrestricted 
+END comds unrestricted 11:08:25
+START locomds_fixed unrestricted 11:08:25
+done locomds_fixed unrestricted 
+END locomds_fixed unrestricted 11:08:50
+START locomds_pilot_cell unrestricted 11:08:50
+done locomds_pilot_cell unrestricted 
+END locomds_pilot_cell unrestricted 11:09:14
+START comds cutoff 11:09:14
+done comds cutoff 
+END comds cutoff 11:09:25
+START locomds_fixed cutoff 11:09:25
+done locomds_fixed cutoff 
+END locomds_fixed cutoff 11:10:07
+START locomds_pilot_cell cutoff 11:10:07
+done locomds_pilot_cell cutoff 
+END locomds_pilot_cell cutoff 11:10:44
+START comds random_00 11:10:44
+done comds random_00 
+END comds random_00 11:10:57
+START locomds_fixed random_00 11:10:57
+done locomds_fixed random_00 
+END locomds_fixed random_00 11:11:21
+START locomds_pilot_cell random_00 11:11:21
+done locomds_pilot_cell random_00 
+END locomds_pilot_cell random_00 11:11:56
+START comds random_01 11:11:56
+done comds random_01 
+END comds random_01 11:12:45
+START locomds_fixed random_01 11:12:45
+done locomds_fixed random_01 
+END locomds_fixed random_01 11:12:53
+START locomds_pilot_cell random_01 11:12:53
+done locomds_pilot_cell random_01 
+END locomds_pilot_cell random_01 11:13:11
+START comds random_02 11:13:11
+done comds random_02 
+END comds random_02 11:13:53
+START locomds_fixed random_02 11:13:53
+done locomds_fixed random_02 
+END locomds_fixed random_02 11:14:02
+START locomds_pilot_cell random_02 11:14:02
+done locomds_pilot_cell random_02 
+END locomds_pilot_cell random_02 11:14:12
+START comds random_03 11:14:12
+done comds random_03 
+END comds random_03 11:14:36
+START locomds_fixed random_03 11:14:36
+done locomds_fixed random_03 
+END locomds_fixed random_03 11:14:45
+START locomds_pilot_cell random_03 11:14:45
+done locomds_pilot_cell random_03 
+END locomds_pilot_cell random_03 11:14:53
+START comds random_04 11:14:53
+done comds random_04 
+END comds random_04 11:15:06
+START locomds_fixed random_04 11:15:06
+done locomds_fixed random_04 
+END locomds_fixed random_04 11:15:39
+START locomds_pilot_cell random_04 11:15:39
+done locomds_pilot_cell random_04 
+END locomds_pilot_cell random_04 11:21:39
+START comds random_05 11:21:39
+done comds random_05 
+END comds random_05 11:21:44
+START locomds_fixed random_05 11:21:44
+done locomds_fixed random_05 
+END locomds_fixed random_05 11:21:51
+START locomds_pilot_cell random_05 11:21:51
+done locomds_pilot_cell random_05 
+END locomds_pilot_cell random_05 11:21:59
+START comds random_06 11:21:59
+done comds random_06 
+END comds random_06 11:22:05
+START locomds_fixed random_06 11:22:05
+done locomds_fixed random_06 
+END locomds_fixed random_06 11:22:14
+START locomds_pilot_cell random_06 11:22:14
+done locomds_pilot_cell random_06 
+END locomds_pilot_cell random_06 11:22:22
+START comds random_07 11:22:22
+done comds random_07 
+END comds random_07 11:22:56
+START locomds_fixed random_07 11:22:56
+done locomds_fixed random_07 
+END locomds_fixed random_07 11:23:04
+START locomds_pilot_cell random_07 11:23:04
+done locomds_pilot_cell random_07 
+END locomds_pilot_cell random_07 11:23:39
+START comds random_08 11:23:39
+done comds random_08 
+END comds random_08 11:23:55
+START locomds_fixed random_08 11:23:55
+done locomds_fixed random_08 
+END locomds_fixed random_08 11:24:49
+START locomds_pilot_cell random_08 11:24:49
+done locomds_pilot_cell random_08 
+END locomds_pilot_cell random_08 11:25:40
+START comds random_09 11:25:40
+done comds random_09 
+END comds random_09 11:25:55
+START locomds_fixed random_09 11:25:55
+done locomds_fixed random_09 
+END locomds_fixed random_09 11:26:14
+START locomds_pilot_cell random_09 11:26:14
+done locomds_pilot_cell random_09 
+END locomds_pilot_cell random_09 11:26:31
+START metaspec rashomon 11:26:31
+Error in ensemble_metaspec(data_list) : 
+  could not find function "ensemble_metaspec"
+Calls: run ... withCallingHandlers -> eval -> eval -> fit_metaspec
+Execution halted
+FAIL metaspec rashomon exit 1
+END metaspec rashomon 11:26:31
+START multisne rashomon 11:26:31
+sigma summary: Min. : 0.116880209976216 |1st Qu. : 0.151078077410247 |Median : 0.16122697081043 |Mean : 0.15995543395863 |3rd Qu. : 0.168363059120622 |Max. : 0.206948584741331 |
+sigma summary: Min. : 0.10754920365978 |1st Qu. : 0.140087172975421 |Median : 0.14904289985461 |Mean : 0.149124977841687 |3rd Qu. : 0.157438836869572 |Max. : 0.184604461597618 |
+sigma summary: Min. : 0.128627171571423 |1st Qu. : 0.163685825135897 |Median : 0.173604372606511 |Mean : 0.17285201021021 |3rd Qu. : 0.182980832425405 |Max. : 0.222849114819748 |
+sigma summary: Min. : 0.119513691010389 |1st Qu. : 0.152768360675298 |Median : 0.1624637639824 |Mean : 0.16084434266319 |3rd Qu. : 0.16943346390164 |Max. : 0.187188924359009 |
+sigma summary: Min. : 0.136167747097976 |1st Qu. : 0.179998576555061 |Median : 0.191891478851051 |Mean : 0.190301546287679 |3rd Qu. : 0.20263468937624 |Max. : 0.219000927066678 |
+sigma summary: Min. : 0.123758927125749 |1st Qu. : 0.160429977150172 |Median : 0.170553912374979 |Mean : 0.169707679019094 |3rd Qu. : 0.179494471613772 |Max. : 0.202799904905879 |
+Epoch: Iteration #100, data-view #1, error is: 10.181061831142
+Epoch: Iteration #100, data-view #2, error is: 10.1687845326797
+Epoch: Iteration #100, data-view #3, error is: 10.2190008537149
+Epoch: Iteration #100, data-view #4, error is: 10.1358538877341
+Epoch: Iteration #100, data-view #5, error is: 10.1762189219299
+Epoch: Iteration #100, data-view #6, error is: 10.1373342130181
+Epoch: Iteration #100, total error is: 61.0182542402187
+Epoch: Iteration #200, data-view #1, error is: 0.237504675705234
+Epoch: Iteration #200, data-view #2, error is: 0.263596710875287
+Epoch: Iteration #200, data-view #3, error is: 0.295564061677843
+Epoch: Iteration #200, data-view #4, error is: 0.227877027910567
+Epoch: Iteration #200, data-view #5, error is: 0.266376739322049
+Epoch: Iteration #200, data-view #6, error is: 0.228926582024733
+Epoch: Iteration #200, total error is: 1.51984579751571
+Epoch: Iteration #300, data-view #1, error is: 0.22804121977979
+Epoch: Iteration #300, data-view #2, error is: 0.249354974823526
+Epoch: Iteration #300, data-view #3, error is: 0.287958606321595
+Epoch: Iteration #300, data-view #4, error is: 0.215231864771418
+Epoch: Iteration #300, data-view #5, error is: 0.254771854084747
+Epoch: Iteration #300, data-view #6, error is: 0.21635415994954
+Epoch: Iteration #300, total error is: 1.45171267973062
+done multisne rashomon 
+END multisne rashomon 11:27:18
+START metaspec unrestricted 11:27:18
+Error in ensemble_metaspec(data_list) : 
+  could not find function "ensemble_metaspec"
+Calls: run ... withCallingHandlers -> eval -> eval -> fit_metaspec
+Execution halted
+FAIL metaspec unrestricted exit 1
+END metaspec unrestricted 11:27:19
+START multisne unrestricted 11:27:19
+sigma summary: Min. : 0.125595506744126 |1st Qu. : 0.172462263640035 |Median : 0.182634408224441 |Mean : 0.184275467291041 |3rd Qu. : 0.195571938351635 |Max. : 0.248398097510732 |
+sigma summary: Min. : 0.116880209976216 |1st Qu. : 0.151078077410247 |Median : 0.16122697081043 |Mean : 0.15995543395863 |3rd Qu. : 0.168363059120622 |Max. : 0.206948584741331 |
+sigma summary: Min. : 0.10754920365978 |1st Qu. : 0.140087172975421 |Median : 0.14904289985461 |Mean : 0.149124977841687 |3rd Qu. : 0.157438836869572 |Max. : 0.184604461597618 |
+sigma summary: Min. : 0.146864723375256 |1st Qu. : 0.174541528362971 |Median : 0.185201358545675 |Mean : 0.185604626273885 |3rd Qu. : 0.198654257199499 |Max. : 0.221462567919797 |
+sigma summary: Min. : 0.128627171571423 |1st Qu. : 0.163685825135897 |Median : 0.173604372606511 |Mean : 0.17285201021021 |3rd Qu. : 0.182980832425405 |Max. : 0.222849114819748 |
+sigma summary: Min. : 0.145202758969383 |1st Qu. : 0.176089853403572 |Median : 0.188309544541535 |Mean : 0.187548582215053 |3rd Qu. : 0.201075012015765 |Max. : 0.219008620532896 |
+sigma summary: Min. : 0.139156742891907 |1st Qu. : 0.173690664747744 |Median : 0.186345554789579 |Mean : 0.185429460036204 |3rd Qu. : 0.19838978714758 |Max. : 0.218803738481844 |
+sigma summary: Min. : 0.134771790236429 |1st Qu. : 0.17148786452649 |Median : 0.183749006952797 |Mean : 0.182241169231063 |3rd Qu. : 0.194379080596249 |Max. : 0.212686802847499 |
+sigma summary: Min. : 0.119513691010389 |1st Qu. : 0.152768360675298 |Median : 0.1624637639824 |Mean : 0.16084434266319 |3rd Qu. : 0.16943346390164 |Max. : 0.187188924359009 |
+sigma summary: Min. : 0.137992578786178 |1st Qu. : 0.171930034922272 |Median : 0.184368002974959 |Mean : 0.183128178119953 |3rd Qu. : 0.195384564251502 |Max. : 0.217611559833096 |
+sigma summary: Min. : 0.136167747097976 |1st Qu. : 0.179998576555061 |Median : 0.191891478851051 |Mean : 0.190301546287679 |3rd Qu. : 0.20263468937624 |Max. : 0.219000927066678 |
+sigma summary: Min. : 0.123758927125749 |1st Qu. : 0.160429977150172 |Median : 0.170553912374979 |Mean : 0.169707679019094 |3rd Qu. : 0.179494471613772 |Max. : 0.202799904905879 |
+sigma summary: Min. : 0.136892210677835 |1st Qu. : 0.166273888902428 |Median : 0.177355092773487 |Mean : 0.177131195910354 |3rd Qu. : 0.188148246386507 |Max. : 0.208317705429567 |
+sigma summary: Min. : 0.138408874153188 |1st Qu. : 0.166723552489575 |Median : 0.177444756486278 |Mean : 0.176947415293471 |3rd Qu. : 0.186836434446372 |Max. : 0.209287831937895 |
+sigma summary: Min. : 0.139823338853599 |1st Qu. : 0.166559394896933 |Median : 0.175938410721034 |Mean : 0.175721568422679 |3rd Qu. : 0.185999756740752 |Max. : 0.204417557259701 |
+sigma summary: Min. : 0.138569694113685 |1st Qu. : 0.168313560423323 |Median : 0.178361583359305 |Mean : 0.178449968955903 |3rd Qu. : 0.190167799515153 |Max. : 0.21221857666568 |
+sigma summary: Min. : 0.135374642886228 |1st Qu. : 0.165584114798539 |Median : 0.174451378738995 |Mean : 0.175196627801338 |3rd Qu. : 0.185238626254966 |Max. : 0.20859635594516 |
+sigma summary: Min. : 0.138970277788848 |1st Qu. : 0.166117660142248 |Median : 0.176649385083458 |Mean : 0.175816467681889 |3rd Qu. : 0.185544244966818 |Max. : 0.206783248456748 |
+sigma summary: Min. : 0.143455935010029 |1st Qu. : 0.171699522878097 |Median : 0.180212349942394 |Mean : 0.181330190788155 |3rd Qu. : 0.190400312630549 |Max. : 0.226121589385442 |
+sigma summary: Min. : 0.141238031286541 |1st Qu. : 0.171958104659045 |Median : 0.181363588905977 |Mean : 0.181858021265722 |3rd Qu. : 0.190773863670369 |Max. : 0.23119763910485 |
+sigma summary: Min. : 0.140654245198738 |1st Qu. : 0.169543116631302 |Median : 0.179501428465775 |Mean : 0.180065391289416 |3rd Qu. : 0.188914923158871 |Max. : 0.235815832965896 |
+sigma summary: Min. : 0.1454470328886 |1st Qu. : 0.169337069799037 |Median : 0.179501602810759 |Mean : 0.180533755995627 |3rd Qu. : 0.189929635905937 |Max. : 0.237134643397788 |
+sigma summary: Min. : 0.143584404114495 |1st Qu. : 0.172870405752851 |Median : 0.182931861240818 |Mean : 0.184836788327016 |3rd Qu. : 0.194295037060245 |Max. : 0.24489815839938 |
+sigma summary: Min. : 0.143122663542026 |1st Qu. : 0.170943469898346 |Median : 0.180705956388715 |Mean : 0.18252466566263 |3rd Qu. : 0.191571283187194 |Max. : 0.247356965641243 |
+Epoch: Iteration #100, data-view #1, error is: 11.4105365938946
+Epoch: Iteration #100, data-view #2, error is: 11.2575894720153
+Epoch: Iteration #100, data-view #3, error is: 11.4790568840947
+Epoch: Iteration #100, data-view #4, error is: 11.209176103636
+Epoch: Iteration #100, data-view #5, error is: 11.4475189037858
+Epoch: Iteration #100, data-view #6, error is: 11.366261334298
+Epoch: Iteration #100, data-view #7, error is: 11.1616284827728
+Epoch: Iteration #100, data-view #8, error is: 11.1899777578686
+Epoch: Iteration #100, data-view #9, error is: 11.2643462767852
+Epoch: Iteration #100, data-view #10, error is: 11.1220825071171
+Epoch: Iteration #100, data-view #11, error is: 11.1995251424995
+Epoch: Iteration #100, data-view #12, error is: 11.2223621891263
+Epoch: Iteration #100, data-view #13, error is: 11.0464193544029
+Epoch: Iteration #100, data-view #14, error is: 11.0143125520501
+Epoch: Iteration #100, data-view #15, error is: 11.0378593457458
+Epoch: Iteration #100, data-view #16, error is: 11.0959406509972
+Epoch: Iteration #100, data-view #17, error is: 11.0712727766592
+Epoch: Iteration #100, data-view #18, error is: 11.0698216846826
+Epoch: Iteration #100, data-view #19, error is: 11.3357859644852
+Epoch: Iteration #100, data-view #20, error is: 11.2618873055907
+Epoch: Iteration #100, data-view #21, error is: 11.2631417536164
+Epoch: Iteration #100, data-view #22, error is: 11.5544991939243
+Epoch: Iteration #100, data-view #23, error is: 11.4907718546478
+Epoch: Iteration #100, data-view #24, error is: 11.5639288452576
+Epoch: Iteration #100, total error is: 270.135702929954
+Epoch: Iteration #200, data-view #1, error is: 0.47206313040309
+Epoch: Iteration #200, data-view #2, error is: 0.418764462376039
+Epoch: Iteration #200, data-view #3, error is: 0.541946164270958
+Epoch: Iteration #200, data-view #4, error is: 0.381474940146787
+Epoch: Iteration #200, data-view #5, error is: 0.523388977164059
+Epoch: Iteration #200, data-view #6, error is: 0.46498553329799
+Epoch: Iteration #200, data-view #7, error is: 0.351171265703361
+Epoch: Iteration #200, data-view #8, error is: 0.39087119372443
+Epoch: Iteration #200, data-view #9, error is: 0.416286314397421
+Epoch: Iteration #200, data-view #10, error is: 0.334701614117772
+Epoch: Iteration #200, data-view #11, error is: 0.368799183754554
+Epoch: Iteration #200, data-view #12, error is: 0.402929503138839
+Epoch: Iteration #200, data-view #13, error is: 0.288324572884395
+Epoch: Iteration #200, data-view #14, error is: 0.284646443361239
+Epoch: Iteration #200, data-view #15, error is: 0.275457618543954
+Epoch: Iteration #200, data-view #16, error is: 0.304680464970803
+Epoch: Iteration #200, data-view #17, error is: 0.303217429772145
+Epoch: Iteration #200, data-view #18, error is: 0.307795567567783
+Epoch: Iteration #200, data-view #19, error is: 0.469450152809014
+Epoch: Iteration #200, data-view #20, error is: 0.434917493778512
+Epoch: Iteration #200, data-view #21, error is: 0.449732405520713
+Epoch: Iteration #200, data-view #22, error is: 0.584427102929095
+Epoch: Iteration #200, data-view #23, error is: 0.556209655406403
+Epoch: Iteration #200, data-view #24, error is: 0.585942056362867
+Epoch: Iteration #200, total error is: 9.91218324640222
+Epoch: Iteration #300, data-view #1, error is: 0.458088310138458
+Epoch: Iteration #300, data-view #2, error is: 0.405166834367938
+Epoch: Iteration #300, data-view #3, error is: 0.519600399748623
+Epoch: Iteration #300, data-view #4, error is: 0.359416458763933
+Epoch: Iteration #300, data-view #5, error is: 0.510701340874977
+Epoch: Iteration #300, data-view #6, error is: 0.446894142061507
+Epoch: Iteration #300, data-view #7, error is: 0.328658539333383
+Epoch: Iteration #300, data-view #8, error is: 0.37399247892099
+Epoch: Iteration #300, data-view #9, error is: 0.413866908614402
+Epoch: Iteration #300, data-view #10, error is: 0.314641380153943
+Epoch: Iteration #300, data-view #11, error is: 0.360416236300136
+Epoch: Iteration #300, data-view #12, error is: 0.398688702806854
+Epoch: Iteration #300, data-view #13, error is: 0.271888680302713
+Epoch: Iteration #300, data-view #14, error is: 0.278376086555438
+Epoch: Iteration #300, data-view #15, error is: 0.269843507361662
+Epoch: Iteration #300, data-view #16, error is: 0.287345637202666
+Epoch: Iteration #300, data-view #17, error is: 0.288154537007889
+Epoch: Iteration #300, data-view #18, error is: 0.299205383092036
+Epoch: Iteration #300, data-view #19, error is: 0.454635708210558
+Epoch: Iteration #300, data-view #20, error is: 0.418301562201
+Epoch: Iteration #300, data-view #21, error is: 0.435473081967558
+Epoch: Iteration #300, data-view #22, error is: 0.572645597270029
+Epoch: Iteration #300, data-view #23, error is: 0.542641692415902
+Epoch: Iteration #300, data-view #24, error is: 0.575752991537199
+Epoch: Iteration #300, total error is: 9.58439619720979
+done multisne unrestricted 
+END multisne unrestricted 11:29:59
+START metaspec cutoff 11:29:59
+Error in ensemble_metaspec(data_list) : 
+  could not find function "ensemble_metaspec"
+Calls: run ... withCallingHandlers -> eval -> eval -> fit_metaspec
+Execution halted
+FAIL metaspec cutoff exit 1
+END metaspec cutoff 11:29:59
+START multisne cutoff 11:29:59
+sigma summary: Min. : 0.125595506744126 |1st Qu. : 0.172462263640035 |Median : 0.182634408224441 |Mean : 0.184275467291041 |3rd Qu. : 0.195571938351635 |Max. : 0.248398097510732 |
+sigma summary: Min. : 0.116880209976216 |1st Qu. : 0.151078077410247 |Median : 0.16122697081043 |Mean : 0.15995543395863 |3rd Qu. : 0.168363059120622 |Max. : 0.206948584741331 |
+sigma summary: Min. : 0.10754920365978 |1st Qu. : 0.140087172975421 |Median : 0.14904289985461 |Mean : 0.149124977841687 |3rd Qu. : 0.157438836869572 |Max. : 0.184604461597618 |
+sigma summary: Min. : 0.146864723375256 |1st Qu. : 0.174541528362971 |Median : 0.185201358545675 |Mean : 0.185604626273885 |3rd Qu. : 0.198654257199499 |Max. : 0.221462567919797 |
+sigma summary: Min. : 0.128627171571423 |1st Qu. : 0.163685825135897 |Median : 0.173604372606511 |Mean : 0.17285201021021 |3rd Qu. : 0.182980832425405 |Max. : 0.222849114819748 |
+sigma summary: Min. : 0.145202758969383 |1st Qu. : 0.176089853403572 |Median : 0.188309544541535 |Mean : 0.187548582215053 |3rd Qu. : 0.201075012015765 |Max. : 0.219008620532896 |
+Epoch: Iteration #100, data-view #1, error is: 11.0414163984047
+Epoch: Iteration #100, data-view #2, error is: 11.2029279717265
+Epoch: Iteration #100, data-view #3, error is: 11.2916545281592
+Epoch: Iteration #100, data-view #4, error is: 11.0986256291761
+Epoch: Iteration #100, data-view #5, error is: 11.2218601647629
+Epoch: Iteration #100, data-view #6, error is: 11.2103923818129
+Epoch: Iteration #100, total error is: 67.0668770740424
+Epoch: Iteration #200, data-view #1, error is: 0.296996174315112
+Epoch: Iteration #200, data-view #2, error is: 0.307082444202299
+Epoch: Iteration #200, data-view #3, error is: 0.37926231163028
+Epoch: Iteration #200, data-view #4, error is: 0.313864671229078
+Epoch: Iteration #200, data-view #5, error is: 0.352904459992283
+Epoch: Iteration #200, data-view #6, error is: 0.351446683874169
+Epoch: Iteration #200, total error is: 2.00155674524322
+Epoch: Iteration #300, data-view #1, error is: 0.285652872076413
+Epoch: Iteration #300, data-view #2, error is: 0.300738116926133
+Epoch: Iteration #300, data-view #3, error is: 0.370474080974426
+Epoch: Iteration #300, data-view #4, error is: 0.287547394212784
+Epoch: Iteration #300, data-view #5, error is: 0.343886375406406
+Epoch: Iteration #300, data-view #6, error is: 0.330957367465101
+Epoch: Iteration #300, total error is: 1.91925620706126
+done multisne cutoff 
+END multisne cutoff 11:30:40
+START metaspec random_00 11:30:40
+Error in ensemble_metaspec(data_list) : 
+  could not find function "ensemble_metaspec"
+Calls: run ... withCallingHandlers -> eval -> eval -> fit_metaspec
+Execution halted
+FAIL metaspec random_00 exit 1
+END metaspec random_00 11:30:41
+START multisne random_00 11:30:41
+sigma summary: Min. : 0.125595506744126 |1st Qu. : 0.172462263640035 |Median : 0.182634408224441 |Mean : 0.184275467291041 |3rd Qu. : 0.195571938351635 |Max. : 0.248398097510732 |
+sigma summary: Min. : 0.10754920365978 |1st Qu. : 0.140087172975421 |Median : 0.14904289985461 |Mean : 0.149124977841687 |3rd Qu. : 0.157438836869572 |Max. : 0.184604461597618 |
+sigma summary: Min. : 0.134771790236429 |1st Qu. : 0.17148786452649 |Median : 0.183749006952797 |Mean : 0.182241169231063 |3rd Qu. : 0.194379080596249 |Max. : 0.212686802847499 |
+sigma summary: Min. : 0.136167747097976 |1st Qu. : 0.179998576555061 |Median : 0.191891478851051 |Mean : 0.190301546287679 |3rd Qu. : 0.20263468937624 |Max. : 0.219000927066678 |
+sigma summary: Min. : 0.123758927125749 |1st Qu. : 0.160429977150172 |Median : 0.170553912374979 |Mean : 0.169707679019094 |3rd Qu. : 0.179494471613772 |Max. : 0.202799904905879 |
+sigma summary: Min. : 0.136892210677835 |1st Qu. : 0.166273888902428 |Median : 0.177355092773487 |Mean : 0.177131195910354 |3rd Qu. : 0.188148246386507 |Max. : 0.208317705429567 |
+Epoch: Iteration #100, data-view #1, error is: 10.996137402951
+Epoch: Iteration #100, data-view #2, error is: 11.2349040801057
+Epoch: Iteration #100, data-view #3, error is: 10.8572381655153
+Epoch: Iteration #100, data-view #4, error is: 10.9595501790308
+Epoch: Iteration #100, data-view #5, error is: 10.9480725793735
+Epoch: Iteration #100, data-view #6, error is: 10.9669301417942
+Epoch: Iteration #100, total error is: 65.9628325487705
+Epoch: Iteration #200, data-view #1, error is: 0.36670001389522
+Epoch: Iteration #200, data-view #2, error is: 0.4194326621893
+Epoch: Iteration #200, data-view #3, error is: 0.272524800087793
+Epoch: Iteration #200, data-view #4, error is: 0.273214950771398
+Epoch: Iteration #200, data-view #5, error is: 0.288661206740314
+Epoch: Iteration #200, data-view #6, error is: 0.326332669275548
+Epoch: Iteration #200, total error is: 1.94686630295957
+Epoch: Iteration #300, data-view #1, error is: 0.35059921282392
+Epoch: Iteration #300, data-view #2, error is: 0.409464080615906
+Epoch: Iteration #300, data-view #3, error is: 0.260131057162741
+Epoch: Iteration #300, data-view #4, error is: 0.257768566460482
+Epoch: Iteration #300, data-view #5, error is: 0.273312642926684
+Epoch: Iteration #300, data-view #6, error is: 0.313948705255487
+Epoch: Iteration #300, total error is: 1.86522426524522
+done multisne random_00 
+END multisne random_00 11:31:20
+START metaspec random_01 11:31:20
+Error in ensemble_metaspec(data_list) : 
+  could not find function "ensemble_metaspec"
+Calls: run ... withCallingHandlers -> eval -> eval -> fit_metaspec
+Execution halted
+FAIL metaspec random_01 exit 1
+END metaspec random_01 11:31:21
+START multisne random_01 11:31:21
+sigma summary: Min. : 0.125595506744126 |1st Qu. : 0.172462263640035 |Median : 0.182634408224441 |Mean : 0.184275467291041 |3rd Qu. : 0.195571938351635 |Max. : 0.248398097510732 |
+sigma summary: Min. : 0.134771790236429 |1st Qu. : 0.17148786452649 |Median : 0.183749006952797 |Mean : 0.182241169231063 |3rd Qu. : 0.194379080596249 |Max. : 0.212686802847499 |
+sigma summary: Min. : 0.119513691010389 |1st Qu. : 0.152768360675298 |Median : 0.1624637639824 |Mean : 0.16084434266319 |3rd Qu. : 0.16943346390164 |Max. : 0.187188924359009 |
+sigma summary: Min. : 0.136892210677835 |1st Qu. : 0.166273888902428 |Median : 0.177355092773487 |Mean : 0.177131195910354 |3rd Qu. : 0.188148246386507 |Max. : 0.208317705429567 |
+sigma summary: Min. : 0.139823338853599 |1st Qu. : 0.166559394896933 |Median : 0.175938410721034 |Mean : 0.175721568422679 |3rd Qu. : 0.185999756740752 |Max. : 0.204417557259701 |
+sigma summary: Min. : 0.143584404114495 |1st Qu. : 0.172870405752851 |Median : 0.182931861240818 |Mean : 0.184836788327016 |3rd Qu. : 0.194295037060245 |Max. : 0.24489815839938 |
+Epoch: Iteration #100, data-view #1, error is: 10.9875355014878
+Epoch: Iteration #100, data-view #2, error is: 10.7928487034585
+Epoch: Iteration #100, data-view #3, error is: 10.8982168172404
+Epoch: Iteration #100, data-view #4, error is: 10.758224322563
+Epoch: Iteration #100, data-view #5, error is: 10.7410219793156
+Epoch: Iteration #100, data-view #6, error is: 11.2901803682298
+Epoch: Iteration #100, total error is: 65.4680276922953
+Epoch: Iteration #200, data-view #1, error is: 0.399143741121607
+Epoch: Iteration #200, data-view #2, error is: 0.319321128711224
+Epoch: Iteration #200, data-view #3, error is: 0.352112795556512
+Epoch: Iteration #200, data-view #4, error is: 0.250826182152713
+Epoch: Iteration #200, data-view #5, error is: 0.242207470299344
+Epoch: Iteration #200, data-view #6, error is: 0.614455842681663
+Epoch: Iteration #200, total error is: 2.17806716052306
+Epoch: Iteration #300, data-view #1, error is: 0.387682404249937
+Epoch: Iteration #300, data-view #2, error is: 0.299257293503416
+Epoch: Iteration #300, data-view #3, error is: 0.340680728628013
+Epoch: Iteration #300, data-view #4, error is: 0.232946023697004
+Epoch: Iteration #300, data-view #5, error is: 0.224789600476283
+Epoch: Iteration #300, data-view #6, error is: 0.61421308072796
+Epoch: Iteration #300, total error is: 2.09956913128261
+done multisne random_01 
+END multisne random_01 11:32:00
+START metaspec random_02 11:32:00
+Error in ensemble_metaspec(data_list) : 
+  could not find function "ensemble_metaspec"
+Calls: run ... withCallingHandlers -> eval -> eval -> fit_metaspec
+Execution halted
+FAIL metaspec random_02 exit 1
+END metaspec random_02 11:32:01
+START multisne random_02 11:32:01
+sigma summary: Min. : 0.146864723375256 |1st Qu. : 0.174541528362971 |Median : 0.185201358545675 |Mean : 0.185604626273885 |3rd Qu. : 0.198654257199499 |Max. : 0.221462567919797 |
+sigma summary: Min. : 0.139156742891907 |1st Qu. : 0.173690664747744 |Median : 0.186345554789579 |Mean : 0.185429460036204 |3rd Qu. : 0.19838978714758 |Max. : 0.218803738481844 |
+sigma summary: Min. : 0.119513691010389 |1st Qu. : 0.152768360675298 |Median : 0.1624637639824 |Mean : 0.16084434266319 |3rd Qu. : 0.16943346390164 |Max. : 0.187188924359009 |
+sigma summary: Min. : 0.137992578786178 |1st Qu. : 0.171930034922272 |Median : 0.184368002974959 |Mean : 0.183128178119953 |3rd Qu. : 0.195384564251502 |Max. : 0.217611559833096 |
+sigma summary: Min. : 0.143455935010029 |1st Qu. : 0.171699522878097 |Median : 0.180212349942394 |Mean : 0.181330190788155 |3rd Qu. : 0.190400312630549 |Max. : 0.226121589385442 |
+sigma summary: Min. : 0.141238031286541 |1st Qu. : 0.171958104659045 |Median : 0.181363588905977 |Mean : 0.181858021265722 |3rd Qu. : 0.190773863670369 |Max. : 0.23119763910485 |
+Epoch: Iteration #100, data-view #1, error is: 10.8025572688914
+Epoch: Iteration #100, data-view #2, error is: 10.7965041890496
+Epoch: Iteration #100, data-view #3, error is: 10.9897320221881
+Epoch: Iteration #100, data-view #4, error is: 10.7899631444855
+Epoch: Iteration #100, data-view #5, error is: 11.0081317813688
+Epoch: Iteration #100, data-view #6, error is: 10.9409864461286
+Epoch: Iteration #100, total error is: 65.3278748521119
+Epoch: Iteration #200, data-view #1, error is: 0.29251737184669
+Epoch: Iteration #200, data-view #2, error is: 0.255507256986762
+Epoch: Iteration #200, data-view #3, error is: 0.422169813754279
+Epoch: Iteration #200, data-view #4, error is: 0.252395584698498
+Epoch: Iteration #200, data-view #5, error is: 0.458462587031116
+Epoch: Iteration #200, data-view #6, error is: 0.429185551229385
+Epoch: Iteration #200, total error is: 2.11023816554673
+Epoch: Iteration #300, data-view #1, error is: 0.278353260204422
+Epoch: Iteration #300, data-view #2, error is: 0.237892570856301
+Epoch: Iteration #300, data-view #3, error is: 0.413276295414516
+Epoch: Iteration #300, data-view #4, error is: 0.235437690663999
+Epoch: Iteration #300, data-view #5, error is: 0.443765759945276
+Epoch: Iteration #300, data-view #6, error is: 0.415627697421948
+Epoch: Iteration #300, total error is: 2.02435327450646
+done multisne random_02 
+Error: unexpected symbol in "nown method"
+Execution halted
+FAIL multisne random_02 exit 1
+END multisne random_02 11:32:38
+QUEUE_DONE

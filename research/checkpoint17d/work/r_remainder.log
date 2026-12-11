@@ -1,0 +1,250 @@
+START metaspec random_00 11:41:14
+done metaspec random_00 
+END metaspec random_00 11:41:18
+START metaspec rashomon 11:41:18
+done metaspec rashomon 
+END metaspec rashomon 11:41:22
+START metaspec unrestricted 11:41:22
+done metaspec unrestricted 
+END metaspec unrestricted 11:41:28
+START metaspec cutoff 11:41:28
+done metaspec cutoff 
+END metaspec cutoff 11:41:31
+START metaspec random_01 11:41:31
+done metaspec random_01 
+END metaspec random_01 11:41:35
+START metaspec random_02 11:41:35
+done metaspec random_02 
+END metaspec random_02 11:41:39
+START metaspec random_03 11:41:39
+done metaspec random_03 
+END metaspec random_03 11:41:42
+START metaspec random_04 11:41:42
+done metaspec random_04 
+END metaspec random_04 11:41:46
+START metaspec random_05 11:41:46
+done metaspec random_05 
+END metaspec random_05 11:41:49
+START metaspec random_06 11:41:49
+done metaspec random_06 
+END metaspec random_06 11:41:53
+START metaspec random_07 11:41:53
+done metaspec random_07 
+END metaspec random_07 11:41:56
+START metaspec random_08 11:41:56
+done metaspec random_08 
+END metaspec random_08 11:42:00
+START metaspec random_09 11:42:00
+done metaspec random_09 
+END metaspec random_09 11:42:04
+START multisne random_03 11:42:04
+sigma summary: Min. : 0.136167747097976 |1st Qu. : 0.179998576555061 |Median : 0.191891478851051 |Mean : 0.190301546287679 |3rd Qu. : 0.20263468937624 |Max. : 0.219000927066678 |
+sigma summary: Min. : 0.138408874153188 |1st Qu. : 0.166723552489575 |Median : 0.177444756486278 |Mean : 0.176947415293471 |3rd Qu. : 0.186836434446372 |Max. : 0.209287831937895 |
+sigma summary: Min. : 0.139823338853599 |1st Qu. : 0.166559394896933 |Median : 0.175938410721034 |Mean : 0.175721568422679 |3rd Qu. : 0.185999756740752 |Max. : 0.204417557259701 |
+sigma summary: Min. : 0.138569694113685 |1st Qu. : 0.168313560423323 |Median : 0.178361583359305 |Mean : 0.178449968955903 |3rd Qu. : 0.190167799515153 |Max. : 0.21221857666568 |
+sigma summary: Min. : 0.135374642886228 |1st Qu. : 0.165584114798539 |Median : 0.174451378738995 |Mean : 0.175196627801338 |3rd Qu. : 0.185238626254966 |Max. : 0.20859635594516 |
+sigma summary: Min. : 0.138970277788848 |1st Qu. : 0.166117660142248 |Median : 0.176649385083458 |Mean : 0.175816467681889 |3rd Qu. : 0.185544244966818 |Max. : 0.206783248456748 |
+Epoch: Iteration #100, data-view #1, error is: 10.3498599180282
+Epoch: Iteration #100, data-view #2, error is: 10.1427312565578
+Epoch: Iteration #100, data-view #3, error is: 10.1173052142403
+Epoch: Iteration #100, data-view #4, error is: 10.1980624955459
+Epoch: Iteration #100, data-view #5, error is: 10.1510865887061
+Epoch: Iteration #100, data-view #6, error is: 10.159801843995
+Epoch: Iteration #100, total error is: 61.1188473170732
+Epoch: Iteration #200, data-view #1, error is: 0.338111334218531
+Epoch: Iteration #200, data-view #2, error is: 0.239221801967602
+Epoch: Iteration #200, data-view #3, error is: 0.20573050601261
+Epoch: Iteration #200, data-view #4, error is: 0.235119447975264
+Epoch: Iteration #200, data-view #5, error is: 0.215719737801779
+Epoch: Iteration #200, data-view #6, error is: 0.234425328188307
+Epoch: Iteration #200, total error is: 1.46832815616409
+Epoch: Iteration #300, data-view #1, error is: 0.329748328409862
+Epoch: Iteration #300, data-view #2, error is: 0.222177700311039
+Epoch: Iteration #300, data-view #3, error is: 0.188861934243917
+Epoch: Iteration #300, data-view #4, error is: 0.221469844210376
+Epoch: Iteration #300, data-view #5, error is: 0.201903785230122
+Epoch: Iteration #300, data-view #6, error is: 0.219017595004787
+Epoch: Iteration #300, total error is: 1.3831791874101
+done multisne random_03 
+END multisne random_03 11:42:48
+START multisne random_04 11:42:48
+sigma summary: Min. : 0.10754920365978 |1st Qu. : 0.140087172975421 |Median : 0.14904289985461 |Mean : 0.149124977841687 |3rd Qu. : 0.157438836869572 |Max. : 0.184604461597618 |
+sigma summary: Min. : 0.136167747097976 |1st Qu. : 0.179998576555061 |Median : 0.191891478851051 |Mean : 0.190301546287679 |3rd Qu. : 0.20263468937624 |Max. : 0.219000927066678 |
+sigma summary: Min. : 0.123758927125749 |1st Qu. : 0.160429977150172 |Median : 0.170553912374979 |Mean : 0.169707679019094 |3rd Qu. : 0.179494471613772 |Max. : 0.202799904905879 |
+sigma summary: Min. : 0.138970277788848 |1st Qu. : 0.166117660142248 |Median : 0.176649385083458 |Mean : 0.175816467681889 |3rd Qu. : 0.185544244966818 |Max. : 0.206783248456748 |
+sigma summary: Min. : 0.140654245198738 |1st Qu. : 0.169543116631302 |Median : 0.179501428465775 |Mean : 0.180065391289416 |3rd Qu. : 0.188914923158871 |Max. : 0.235815832965896 |
+sigma summary: Min. : 0.1454470328886 |1st Qu. : 0.169337069799037 |Median : 0.179501602810759 |Mean : 0.180533755995627 |3rd Qu. : 0.189929635905937 |Max. : 0.237134643397788 |
+Epoch: Iteration #100, data-view #1, error is: 11.2743248506268
+Epoch: Iteration #100, data-view #2, error is: 11.0567990842685
+Epoch: Iteration #100, data-view #3, error is: 11.0857445981623
+Epoch: Iteration #100, data-view #4, error is: 10.9406908243771
+Epoch: Iteration #100, data-view #5, error is: 11.0794601888382
+Epoch: Iteration #100, data-view #6, error is: 11.3017536477058
+Epoch: Iteration #100, total error is: 66.7387731939788
+Epoch: Iteration #200, data-view #1, error is: 0.483993572771114
+Epoch: Iteration #200, data-view #2, error is: 0.34506687938308
+Epoch: Iteration #200, data-view #3, error is: 0.37519611875184
+Epoch: Iteration #200, data-view #4, error is: 0.290766716229853
+Epoch: Iteration #200, data-view #5, error is: 0.391978248987747
+Epoch: Iteration #200, data-view #6, error is: 0.510896673951875
+Epoch: Iteration #200, total error is: 2.39789821007551
+Epoch: Iteration #300, data-view #1, error is: 0.467931719572437
+Epoch: Iteration #300, data-view #2, error is: 0.332977734478427
+Epoch: Iteration #300, data-view #3, error is: 0.362996332126449
+Epoch: Iteration #300, data-view #4, error is: 0.274964578555191
+Epoch: Iteration #300, data-view #5, error is: 0.376592309589378
+Epoch: Iteration #300, data-view #6, error is: 0.499719975575344
+Epoch: Iteration #300, total error is: 2.31518264989723
+done multisne random_04 
+END multisne random_04 11:43:29
+START multisne random_05 11:43:29
+sigma summary: Min. : 0.145202758969383 |1st Qu. : 0.176089853403572 |Median : 0.188309544541535 |Mean : 0.187548582215053 |3rd Qu. : 0.201075012015765 |Max. : 0.219008620532896 |
+sigma summary: Min. : 0.139156742891907 |1st Qu. : 0.173690664747744 |Median : 0.186345554789579 |Mean : 0.185429460036204 |3rd Qu. : 0.19838978714758 |Max. : 0.218803738481844 |
+sigma summary: Min. : 0.134771790236429 |1st Qu. : 0.17148786452649 |Median : 0.183749006952797 |Mean : 0.182241169231063 |3rd Qu. : 0.194379080596249 |Max. : 0.212686802847499 |
+sigma summary: Min. : 0.137992578786178 |1st Qu. : 0.171930034922272 |Median : 0.184368002974959 |Mean : 0.183128178119953 |3rd Qu. : 0.195384564251502 |Max. : 0.217611559833096 |
+sigma summary: Min. : 0.139823338853599 |1st Qu. : 0.166559394896933 |Median : 0.175938410721034 |Mean : 0.175721568422679 |3rd Qu. : 0.185999756740752 |Max. : 0.204417557259701 |
+sigma summary: Min. : 0.143455935010029 |1st Qu. : 0.171699522878097 |Median : 0.180212349942394 |Mean : 0.181330190788155 |3rd Qu. : 0.190400312630549 |Max. : 0.226121589385442 |
+Epoch: Iteration #100, data-view #1, error is: 10.8452662519071
+Epoch: Iteration #100, data-view #2, error is: 10.6491053283781
+Epoch: Iteration #100, data-view #3, error is: 10.6537768827142
+Epoch: Iteration #100, data-view #4, error is: 10.6355572911446
+Epoch: Iteration #100, data-view #5, error is: 10.6528529607337
+Epoch: Iteration #100, data-view #6, error is: 11.0673588712406
+Epoch: Iteration #100, total error is: 64.5039175861183
+Epoch: Iteration #200, data-view #1, error is: 0.337812795465739
+Epoch: Iteration #200, data-view #2, error is: 0.220478049681293
+Epoch: Iteration #200, data-view #3, error is: 0.249133156067717
+Epoch: Iteration #200, data-view #4, error is: 0.212281718917404
+Epoch: Iteration #200, data-view #5, error is: 0.30500385148167
+Epoch: Iteration #200, data-view #6, error is: 0.583156270229927
+Epoch: Iteration #200, total error is: 1.90786584184375
+Epoch: Iteration #300, data-view #1, error is: 0.322839462428034
+Epoch: Iteration #300, data-view #2, error is: 0.204428649445026
+Epoch: Iteration #300, data-view #3, error is: 0.232732012422968
+Epoch: Iteration #300, data-view #4, error is: 0.196572383661944
+Epoch: Iteration #300, data-view #5, error is: 0.288344175610284
+Epoch: Iteration #300, data-view #6, error is: 0.585235018682236
+Epoch: Iteration #300, total error is: 1.83015170225049
+done multisne random_05 
+END multisne random_05 11:44:11
+START multisne random_06 11:44:11
+sigma summary: Min. : 0.134771790236429 |1st Qu. : 0.17148786452649 |Median : 0.183749006952797 |Mean : 0.182241169231063 |3rd Qu. : 0.194379080596249 |Max. : 0.212686802847499 |
+sigma summary: Min. : 0.123758927125749 |1st Qu. : 0.160429977150172 |Median : 0.170553912374979 |Mean : 0.169707679019094 |3rd Qu. : 0.179494471613772 |Max. : 0.202799904905879 |
+sigma summary: Min. : 0.135374642886228 |1st Qu. : 0.165584114798539 |Median : 0.174451378738995 |Mean : 0.175196627801338 |3rd Qu. : 0.185238626254966 |Max. : 0.20859635594516 |
+sigma summary: Min. : 0.143455935010029 |1st Qu. : 0.171699522878097 |Median : 0.180212349942394 |Mean : 0.181330190788155 |3rd Qu. : 0.190400312630549 |Max. : 0.226121589385442 |
+sigma summary: Min. : 0.140654245198738 |1st Qu. : 0.169543116631302 |Median : 0.179501428465775 |Mean : 0.180065391289416 |3rd Qu. : 0.188914923158871 |Max. : 0.235815832965896 |
+sigma summary: Min. : 0.143122663542026 |1st Qu. : 0.170943469898346 |Median : 0.180705956388715 |Mean : 0.18252466566263 |3rd Qu. : 0.191571283187194 |Max. : 0.247356965641243 |
+Epoch: Iteration #100, data-view #1, error is: 11.2015499654375
+Epoch: Iteration #100, data-view #2, error is: 11.2046647499989
+Epoch: Iteration #100, data-view #3, error is: 11.0314107224575
+Epoch: Iteration #100, data-view #4, error is: 10.9840832203367
+Epoch: Iteration #100, data-view #5, error is: 10.9546737574235
+Epoch: Iteration #100, data-view #6, error is: 11.1008343370802
+Epoch: Iteration #100, total error is: 66.4772167527343
+Epoch: Iteration #200, data-view #1, error is: 0.503865238687165
+Epoch: Iteration #200, data-view #2, error is: 0.502096118860444
+Epoch: Iteration #200, data-view #3, error is: 0.339900224517229
+Epoch: Iteration #200, data-view #4, error is: 0.292841058643552
+Epoch: Iteration #200, data-view #5, error is: 0.288448922907698
+Epoch: Iteration #200, data-view #6, error is: 0.369787517155624
+Epoch: Iteration #200, total error is: 2.29693908077171
+Epoch: Iteration #300, data-view #1, error is: 0.498244815577426
+Epoch: Iteration #300, data-view #2, error is: 0.495927917041914
+Epoch: Iteration #300, data-view #3, error is: 0.328002711743807
+Epoch: Iteration #300, data-view #4, error is: 0.281693256299741
+Epoch: Iteration #300, data-view #5, error is: 0.276120476636107
+Epoch: Iteration #300, data-view #6, error is: 0.361603138859217
+Epoch: Iteration #300, total error is: 2.24159231615821
+done multisne random_06 
+END multisne random_06 11:44:53
+START multisne random_07 11:44:53
+sigma summary: Min. : 0.125595506744126 |1st Qu. : 0.172462263640035 |Median : 0.182634408224441 |Mean : 0.184275467291041 |3rd Qu. : 0.195571938351635 |Max. : 0.248398097510732 |
+sigma summary: Min. : 0.116880209976216 |1st Qu. : 0.151078077410247 |Median : 0.16122697081043 |Mean : 0.15995543395863 |3rd Qu. : 0.168363059120622 |Max. : 0.206948584741331 |
+sigma summary: Min. : 0.134771790236429 |1st Qu. : 0.17148786452649 |Median : 0.183749006952797 |Mean : 0.182241169231063 |3rd Qu. : 0.194379080596249 |Max. : 0.212686802847499 |
+sigma summary: Min. : 0.136892210677835 |1st Qu. : 0.166273888902428 |Median : 0.177355092773487 |Mean : 0.177131195910354 |3rd Qu. : 0.188148246386507 |Max. : 0.208317705429567 |
+sigma summary: Min. : 0.135374642886228 |1st Qu. : 0.165584114798539 |Median : 0.174451378738995 |Mean : 0.175196627801338 |3rd Qu. : 0.185238626254966 |Max. : 0.20859635594516 |
+sigma summary: Min. : 0.143584404114495 |1st Qu. : 0.172870405752851 |Median : 0.182931861240818 |Mean : 0.184836788327016 |3rd Qu. : 0.194295037060245 |Max. : 0.24489815839938 |
+Epoch: Iteration #100, data-view #1, error is: 11.6212774805261
+Epoch: Iteration #100, data-view #2, error is: 11.564957003785
+Epoch: Iteration #100, data-view #3, error is: 11.466215535688
+Epoch: Iteration #100, data-view #4, error is: 11.329625834252
+Epoch: Iteration #100, data-view #5, error is: 11.3852572193459
+Epoch: Iteration #100, data-view #6, error is: 11.7986332841869
+Epoch: Iteration #100, total error is: 69.1659663577839
+Epoch: Iteration #200, data-view #1, error is: 0.410629749769363
+Epoch: Iteration #200, data-view #2, error is: 0.376194362122802
+Epoch: Iteration #200, data-view #3, error is: 0.336294108782885
+Epoch: Iteration #200, data-view #4, error is: 0.25656601156134
+Epoch: Iteration #200, data-view #5, error is: 0.27524563177486
+Epoch: Iteration #200, data-view #6, error is: 0.594819012692616
+Epoch: Iteration #200, total error is: 2.24974887670387
+Epoch: Iteration #300, data-view #1, error is: 0.400360229424757
+Epoch: Iteration #300, data-view #2, error is: 0.366377294522184
+Epoch: Iteration #300, data-view #3, error is: 0.317731056215752
+Epoch: Iteration #300, data-view #4, error is: 0.238872585407389
+Epoch: Iteration #300, data-view #5, error is: 0.260694979592133
+Epoch: Iteration #300, data-view #6, error is: 0.59652218155053
+Epoch: Iteration #300, total error is: 2.18055832671274
+done multisne random_07 
+END multisne random_07 11:45:33
+START multisne random_08 11:45:33
+sigma summary: Min. : 0.10754920365978 |1st Qu. : 0.140087172975421 |Median : 0.14904289985461 |Mean : 0.149124977841687 |3rd Qu. : 0.157438836869572 |Max. : 0.184604461597618 |
+sigma summary: Min. : 0.145202758969383 |1st Qu. : 0.176089853403572 |Median : 0.188309544541535 |Mean : 0.187548582215053 |3rd Qu. : 0.201075012015765 |Max. : 0.219008620532896 |
+sigma summary: Min. : 0.119513691010389 |1st Qu. : 0.152768360675298 |Median : 0.1624637639824 |Mean : 0.16084434266319 |3rd Qu. : 0.16943346390164 |Max. : 0.187188924359009 |
+sigma summary: Min. : 0.143455935010029 |1st Qu. : 0.171699522878097 |Median : 0.180212349942394 |Mean : 0.181330190788155 |3rd Qu. : 0.190400312630549 |Max. : 0.226121589385442 |
+sigma summary: Min. : 0.1454470328886 |1st Qu. : 0.169337069799037 |Median : 0.179501602810759 |Mean : 0.180533755995627 |3rd Qu. : 0.189929635905937 |Max. : 0.237134643397788 |
+sigma summary: Min. : 0.143584404114495 |1st Qu. : 0.172870405752851 |Median : 0.182931861240818 |Mean : 0.184836788327016 |3rd Qu. : 0.194295037060245 |Max. : 0.24489815839938 |
+Epoch: Iteration #100, data-view #1, error is: 11.6145565792852
+Epoch: Iteration #100, data-view #2, error is: 11.6144716728825
+Epoch: Iteration #100, data-view #3, error is: 11.4579393721826
+Epoch: Iteration #100, data-view #4, error is: 11.1261781874866
+Epoch: Iteration #100, data-view #5, error is: 11.1911996991496
+Epoch: Iteration #100, data-view #6, error is: 11.1719398027081
+Epoch: Iteration #100, total error is: 68.1762853136945
+Epoch: Iteration #200, data-view #1, error is: 0.574085829720885
+Epoch: Iteration #200, data-view #2, error is: 0.520457415612766
+Epoch: Iteration #200, data-view #3, error is: 0.496352352173332
+Epoch: Iteration #200, data-view #4, error is: 0.270436694375907
+Epoch: Iteration #200, data-view #5, error is: 0.314519597117917
+Epoch: Iteration #200, data-view #6, error is: 0.306146882122615
+Epoch: Iteration #200, total error is: 2.48199877112342
+Epoch: Iteration #300, data-view #1, error is: 0.563914444374604
+Epoch: Iteration #300, data-view #2, error is: 0.516323167395034
+Epoch: Iteration #300, data-view #3, error is: 0.489415568084709
+Epoch: Iteration #300, data-view #4, error is: 0.26183871896657
+Epoch: Iteration #300, data-view #5, error is: 0.309189966764833
+Epoch: Iteration #300, data-view #6, error is: 0.300587055577284
+Epoch: Iteration #300, total error is: 2.44126892116303
+done multisne random_08 
+END multisne random_08 11:46:15
+START multisne random_09 11:46:15
+sigma summary: Min. : 0.128627171571423 |1st Qu. : 0.163685825135897 |Median : 0.173604372606511 |Mean : 0.17285201021021 |3rd Qu. : 0.182980832425405 |Max. : 0.222849114819748 |
+sigma summary: Min. : 0.134771790236429 |1st Qu. : 0.17148786452649 |Median : 0.183749006952797 |Mean : 0.182241169231063 |3rd Qu. : 0.194379080596249 |Max. : 0.212686802847499 |
+sigma summary: Min. : 0.119513691010389 |1st Qu. : 0.152768360675298 |Median : 0.1624637639824 |Mean : 0.16084434266319 |3rd Qu. : 0.16943346390164 |Max. : 0.187188924359009 |
+sigma summary: Min. : 0.123758927125749 |1st Qu. : 0.160429977150172 |Median : 0.170553912374979 |Mean : 0.169707679019094 |3rd Qu. : 0.179494471613772 |Max. : 0.202799904905879 |
+sigma summary: Min. : 0.138970277788848 |1st Qu. : 0.166117660142248 |Median : 0.176649385083458 |Mean : 0.175816467681889 |3rd Qu. : 0.185544244966818 |Max. : 0.206783248456748 |
+sigma summary: Min. : 0.141238031286541 |1st Qu. : 0.171958104659045 |Median : 0.181363588905977 |Mean : 0.181858021265722 |3rd Qu. : 0.190773863670369 |Max. : 0.23119763910485 |
+Epoch: Iteration #100, data-view #1, error is: 11.0156078119162
+Epoch: Iteration #100, data-view #2, error is: 10.8307350860868
+Epoch: Iteration #100, data-view #3, error is: 10.8435313634634
+Epoch: Iteration #100, data-view #4, error is: 10.8212292092634
+Epoch: Iteration #100, data-view #5, error is: 10.7373431190871
+Epoch: Iteration #100, data-view #6, error is: 11.0683672834684
+Epoch: Iteration #100, total error is: 65.3168138732853
+Epoch: Iteration #200, data-view #1, error is: 0.428557190606834
+Epoch: Iteration #200, data-view #2, error is: 0.353382440570275
+Epoch: Iteration #200, data-view #3, error is: 0.308382440565988
+Epoch: Iteration #200, data-view #4, error is: 0.297599413434122
+Epoch: Iteration #200, data-view #5, error is: 0.312359323369356
+Epoch: Iteration #200, data-view #6, error is: 0.529515334957089
+Epoch: Iteration #200, total error is: 2.22979614350366
+Epoch: Iteration #300, data-view #1, error is: 0.420651590315825
+Epoch: Iteration #300, data-view #2, error is: 0.335843439770148
+Epoch: Iteration #300, data-view #3, error is: 0.295931428614804
+Epoch: Iteration #300, data-view #4, error is: 0.284662198020425
+Epoch: Iteration #300, data-view #5, error is: 0.299656187659749
+Epoch: Iteration #300, data-view #6, error is: 0.527224439523224
+Epoch: Iteration #300, total error is: 2.16396928390418
+done multisne random_09 
+END multisne random_09 11:47:02
+REMAINDER_DONE

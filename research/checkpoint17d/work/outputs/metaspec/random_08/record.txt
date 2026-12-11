@@ -1,0 +1,5 @@
+seconds 2.623
+peak VmHWM:	  260968 kB
+warnings 0
+products kpca,umap
+seed 331

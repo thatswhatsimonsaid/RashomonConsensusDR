@@ -1,0 +1,12 @@
+{
+  "method": "distance_mds",
+  "subset": "random_02",
+  "status": "ok",
+  "seconds": 0.04259115000240854,
+  "peak_memory_kb": 256792,
+  "info": {
+    "normalization": "each view divided by its mean off-diagonal distance",
+    "weights": "uniform",
+    "embedding": "double centering, negative eigenvalues clipped"
+  }
+}

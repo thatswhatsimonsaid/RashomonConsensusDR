@@ -1,0 +1,11 @@
+{
+  "status": "ok",
+  "label": "matched-pool adaptation",
+  "seconds": {
+    "0": 15.164720436998323,
+    "1": 7.267505718999018,
+    "2": 39.00660742400214
+  },
+  "n_edges": 4000,
+  "n_score_rows": 20000
+}

@@ -1,0 +1,27 @@
+{
+  "method": "spectral",
+  "subset": "random_04",
+  "status": "ok",
+  "seconds": 0.09643074099949445,
+  "peak_memory_kb": 256792,
+  "info": {
+    "k": 10,
+    "sigma_median_per_view": [
+      0.9613031346690035,
+      0.9512997434432588,
+      0.973001030600032,
+      0.9597709167624868,
+      0.9093110088362174,
+      0.8982007553797184
+    ],
+    "symmetrization": "arithmetic mean of the directed affinity and its transpose",
+    "normalization": "symmetric normalized Laplacian",
+    "components": 1,
+    "isolated_points": 0,
+    "null_eigenvalues": 1,
+    "eigenvalues": [
+      0.0037031715073488542,
+      0.010461946648748556
+    ]
+  }
+}
