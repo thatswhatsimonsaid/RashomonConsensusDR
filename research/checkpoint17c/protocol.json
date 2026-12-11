@@ -1,0 +1,78 @@
+{
+  "checkpoint": "17C",
+  "status": "specified before any candidate was trained and before any intrinsic score was computed",
+  "question": "Can CoMDS or tuned LoCoMDS improve Sun-generated near-optimal PaCMAP embeddings on one Swiss roll?",
+  "data": {
+    "name": "swiss_roll",
+    "generator": "/home/ubuntu/coMDS/coMDS-manuscript/R/dgps.R::swiss_roll_dgp",
+    "generator_commit": "0570fe242e249733fb49236762c4ef8ce82c295f",
+    "data_seed": 331,
+    "n": 400,
+    "t_min": "pi",
+    "t_max": "3.4 * pi",
+    "gap": 1,
+    "width": 1,
+    "noise_sd": 0.1,
+    "postprocess": "R scale() on the noisy coordinates, matching the generator",
+    "latent": "column 0 is t, column 1 is the height drawn before noise",
+    "draw_note": "n=400 with set.seed(331) is a new draw. It is not the first 400 rows of the Checkpoint 17B n=1000 archive, because runif(n) depends on n."
+  },
+  "candidates": {
+    "implementation": "Sun et al. experiment_1.py parametric PaCMAP, PCA alignment, called from this directory. RashomonDR is not edited.",
+    "rashomondr_commit": "0ab277dd5c7d68651d9c647bf333dd1667480875",
+    "task_type": "pca",
+    "alignment_target": "sklearn PCA(n_components=2) with default settings, fit on the scaled X",
+    "alignment_weights": [0, 0.01, 0.05, 0.1, 0.5, 1, 5, 10],
+    "training_seeds": [0, 1, 2],
+    "pool_size": 24,
+    "missing_ratio": 0.9,
+    "missing_ratio_note": "PCA alignment does not use labels. experiment_1.py still draws a missing-label mask. ParamPaCMAP reseeds NumPy from the training seed after that draw.",
+    "labels": "no class labels; y is a length-n zero vector, so the unused n_classes field is 1",
+    "epochs": 450,
+    "architecture": [100, 100, 100],
+    "activation": "relu",
+    "loss_coeffs": [1, 1, 1],
+    "num_workers": 12,
+    "pair_source": "nonparametric pacmap.PaCMAP(random_state=seed).fit_transform(X, save_pairs=True), one pair set per training seed, shared across alignment weights",
+    "weight_grid_rationale": "Checkpoint 17A USPS terminal losses stayed flat from weight 0 through 0.1, rose at 1, and were compromised at 5 and 10. That curve chooses which strengths to include. It is not evidence that this Swiss roll has the same plateau."
+  },
+  "native_loss": {
+    "definition": "terminal PaCMAP objective, neighbor weight 1, further weight 1, mid-near weight 0",
+    "common_pair_seed": 0,
+    "alignment_penalty": "reported separately on the common further pairs and the common neighbor pairs; not added into the native loss"
+  },
+  "selection": {
+    "primary": "multiplicative",
+    "primary_epsilon": 0.05,
+    "rule": "L <= L_min + epsilon * max(abs(L_min), 1e-8), L_min = minimum terminal native loss in this fixed pool",
+    "epsilon_diagnostics": [0, 0.005, 0.01, 0.02, 0.05, 0.1, 0.25, "infinity"],
+    "sun_released_cutoff": 0.01,
+    "paper_additive": "Definition 3.1 is L <= L_min + delta. The manuscript does not give delta a number. Additive membership is reported at the diagnostic deltas below and is not the set that is aggregated.",
+    "additive_deltas_diagnostic": [0, 0.01, 0.05, 0.1, 0.5],
+    "no_retune": "If epsilon 0.05 is a singleton or the whole pool, that fact is reported. The tolerance is not replaced."
+  },
+  "arms": {
+    "cutoff_refinement": "experiment_2.py graph scoring and PaCMAP refit, members restricted by filename weight <= 0.01",
+    "matched_refinement": "the same scoring and refit, members restricted to the primary Rashomon subset. This is a matched-pool adaptation, not the released pipeline.",
+    "large_graph": "pacmap.PaCMAP(n_neighbors=50, random_state=seed) for seeds 0, 1, 2. Scoring uses seed 2, because the released loop overwrites the graph variable and keeps the last seed.",
+    "refinement_seeds": [0, 1, 2],
+    "refinement_label_weight": 0,
+    "refinement_supervision": "zeros of shape (n, 2), dtype int64, matching experiment_2.py for task_type pca",
+    "ambient_refit": "same constructor, seeds, label weight, and supervision as the refined refit; neighbor edges are the original seed-2 10-NN pair file passed through generate_pair, not the scored edges",
+    "comds": "manuscript fit_comds, itmax 300, eps 1e-6, package weightlam 0",
+    "locomds_grid_tau": [10, 5, 1, 0.5, 0.1, 0.05, 0.01, 0.005, 0.001],
+    "locomds_grid_percentile": [0.1, 0.2, 0.3, 0.4, 0.5, 0.6, 0.7, 0.8, 0.9],
+    "locomds_selection": "manuscript fit_locomds, tune_locoMDS on the scaled ambient X, distinct-point walk left as written",
+    "locomds_workers": 2,
+    "historical_cell": {"tau": 0.1, "percentile": 0.5, "weightlam": 0},
+    "hyperparameter_ban": "latent coordinates and classification accuracy are not used to choose epsilon or a LoCoMDS cell"
+  },
+  "evaluation": {
+    "triplet_generator": "numpy Generator 331",
+    "n_triplets": 4000,
+    "primary_metric": "balanced intrinsic triplet accuracy",
+    "neighborhood_k": 10,
+    "diversity_k": 10,
+    "frozen_before_training": true
+  }
+}
