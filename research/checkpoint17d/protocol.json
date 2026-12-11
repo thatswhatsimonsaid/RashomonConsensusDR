@@ -1,0 +1,16 @@
+{
+  "checkpoint": "17D",
+  "parent": "127beb4965e6c37581beb7b60561a5173ddb57aa",
+  "pool": "research/checkpoint17c/work embeddings, not retrained",
+  "triplets": "research/checkpoint17c/work/evaluation_triplets.npy",
+  "primary_metric": "balanced intrinsic triplet accuracy",
+  "random_generator": 17017,
+  "random_draws": 10,
+  "shared_draws": 3,
+  "draw_rule": "Each draw samples 6 filenames without replacement from candidate_order.txt. Members are then sorted into that file's order. Draws 0, 1, and 2 are used by every method. Draws 3 through 9 are used only by methods whose first six-embedding fit finishes in under 60 seconds. Tuned LoCoMDS stays on the three shared draws regardless of that timing.",
+  "locomds_fixed_historical": {"tau": 0.1, "percentile": 0.5},
+  "locomds_fixed_pilot_cell": {"tau": 10, "percentile": 0.4, "role": "The cell selected on the epsilon 0.05 pool in Checkpoint 17C. Applied unchanged to other subsets. Not the unrestricted baseline."},
+  "locomds_tuned": "fit_locomds 81-cell grid, selected separately on each subset from adjusted LCMC on the scaled ambient X",
+  "sun_graph": "Checkpoint 17C large neighbor graph, seed 2",
+  "uniform_weights": true
+}
