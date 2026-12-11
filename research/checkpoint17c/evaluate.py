@@ -22,6 +22,9 @@ sys.path.insert(0, str(ROOT / "redr"))
 from redr.intrinsic import intrinsic_recovery  # noqa: E402
 from redr.metrics import _sample_triplets, continuity, lcmc  # noqa: E402
 
+sys.path.insert(0, str(ROOT / "research" / "checkpoint17a"))
+from evaluate_native_objective import terminal_native, trainer_component  # noqa: E402
+
 
 def author_ks(n: int) -> list[int]:
     grid = np.round(10 ** np.linspace(1, np.log10(n * 0.7), 7)).astype(int)
@@ -37,7 +40,15 @@ def max_adjusted_lcmc(x: np.ndarray, z: np.ndarray, ks: list[int]) -> float:
     return float(max(lcmc(x, z, k) for k in ks))
 
 
-def score_one(name: str, group: str, embedding: np.ndarray, ambient: np.ndarray, latent: np.ndarray, triplets: np.ndarray, ks: list[int]) -> dict:
+def native_loss(embedding: np.ndarray, pairs: dict) -> float:
+    return terminal_native(
+        trainer_component(embedding, pairs["nn"], 10, "nn"),
+        trainer_component(embedding, pairs["fp"], 20, "fp"),
+        trainer_component(embedding, pairs["mn"], 5, "mn"),
+    )
+
+
+def score_one(name: str, group: str, embedding: np.ndarray, ambient: np.ndarray, latent: np.ndarray, triplets: np.ndarray, ks: list[int], pairs: dict) -> dict:
     recovery = intrinsic_recovery(latent, embedding, triplets=triplets, k=10)
     return {
         "name": name,
@@ -46,6 +57,7 @@ def score_one(name: str, group: str, embedding: np.ndarray, ambient: np.ndarray,
         "ambient_trustworthiness": float(trustworthiness(ambient, embedding, n_neighbors=10)),
         "ambient_continuity": float(continuity(ambient, embedding, 10)),
         "adjusted_lcmc_max": max_adjusted_lcmc(ambient, embedding, ks),
+        "native": native_loss(embedding, pairs),
     }
 
 
@@ -58,6 +70,12 @@ def main() -> None:
     np.save(work / "evaluation_triplets.npy", triplets)
     ks = author_ks(len(ambient))
     (work / "adjusted_lcmc_ks.json").write_text(json.dumps(ks) + "\n")
+    pair_dir = work / "generated_pairs"
+    pairs = {
+        "nn": np.load(pair_dir / "swiss400_pair_neighbors_0.npy"),
+        "mn": np.load(pair_dir / "swiss400_pair_MNs_0.npy"),
+        "fp": np.load(pair_dir / "swiss400_pair_FPs_0.npy"),
+    }
     rows = []
     directory = work / "embeddings" / "swiss400" / "pacmap" / "pca"
     for row in losses.itertuples():
@@ -70,6 +88,7 @@ def main() -> None:
             latent,
             triplets,
             ks,
+            pairs,
         )
         scored["native"] = float(row.native)
         scored["weight"] = float(row.weight)
@@ -84,17 +103,18 @@ def main() -> None:
             path = arm_dir / f"seed_{seed}.npy"
             if not path.exists():
                 continue
-            scored = score_one(f"{arm}_s{seed}", arm, np.load(path), ambient, latent, triplets, ks)
+            scored = score_one(f"{arm}_s{seed}", arm, np.load(path), ambient, latent, triplets, ks, pairs)
             rows.append(scored)
     consensus = work / "consensus"
     for name, group in (
         ("comds", "consensus"),
         ("locomds_tuned", "consensus"),
         ("locomds_fixed", "consensus"),
+        ("locomds_adapted", "consensus"),
     ):
         path = consensus / f"{name}.csv"
         if path.exists():
-            rows.append(score_one(name, group, np.loadtxt(path, delimiter=","), ambient, latent, triplets, ks))
+            rows.append(score_one(name, group, np.loadtxt(path, delimiter=","), ambient, latent, triplets, ks, pairs))
     frame = pd.DataFrame(rows)
     candidates = frame[frame["group"] == "candidate"].copy()
     oracle_index = candidates["intrinsic_triplet_balanced"].idxmax()

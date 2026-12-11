@@ -1,0 +1,13 @@
+workers 2 at 2026-12-11 06:19:20 UTC
+START comds 2026-12-11 06:19:20 UTC 
+comds seconds 36.613 stress 0.1505263 niter 195 
+START locomds 2026-12-11 06:19:56 UTC 
+[1] 4
+There were 13 warnings (use warnings() to see them)
+locomds seconds 1176.752 selected tau 10 percentile 0.4 stress 0.105693 niter 39 
+k_prime 17 top score 0.7604373 
+tied cells 1 
+intended min distinct 4 manuscript passes TRUE 
+START historical 2026-12-11 06:39:34 UTC 
+historical seconds 10.827 stress 0.1697274 niter 57 
+DONE 2026-12-11 06:39:45 UTC 

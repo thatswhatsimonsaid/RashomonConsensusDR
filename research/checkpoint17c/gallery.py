@@ -65,6 +65,7 @@ def main() -> None:
         ("comds.csv", "CoMDS"),
         ("locomds_tuned.csv", "tuned LoCoMDS"),
         ("locomds_fixed.csv", "fixed LoCoMDS τ=0.1 p=0.5"),
+        ("locomds_adapted.csv", "LoCoMDS distinct-point walk"),
     ):
         path = work / "consensus" / filename
         if path.exists():

@@ -1,0 +1,8 @@
+stage,seconds,notes
+candidate_fits,183.5,24 parametric PaCMAP fits, uncontended, sum of per-fit times
+nonparametric_pairs,0.3,three PaCMAP pair files
+comds,36.6,one fit, itmax 300, 195 iterations
+locomds_81_cell,1176.8,two multisession workers
+locomds_fixed_cell,10.8,tau 0.1, percentile 0.5
+sun_refits,853.2,nine refits while the LoCoMDS grid was also running
+evaluation,16,frozen triplets, galleries, and the comparison table

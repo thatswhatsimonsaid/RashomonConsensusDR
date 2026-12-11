@@ -87,6 +87,55 @@ tied <- ranked |>
 write.csv(tied, file.path(out, "locomds_ties.csv"), row.names = FALSE)
 cat("tied cells", nrow(tied), "\n")
 
+# fit_locomds prints its distinct-point threshold. On this pool that print was 4,
+# which is 0.01 * n. Record an independent count as well. If the manuscript
+# selection fails 0.01 * n distinct rounded coordinates on either axis, walk the
+# same ranked list and save the first cell that passes. That file is an
+# adaptation. The manuscript embedding is always saved.
+intended_min <- 0.01 * nrow(X)
+distinct_rows <- lapply(locomds_out$fit, function(fit) {
+  rounded <- round(scale(fit$gspace), 3)
+  nunique <- apply(rounded, 2, function(column) length(unique(column)))
+  data.frame(
+    tau = fit$tau,
+    percentile = fit$percentile,
+    nunique_1 = nunique[[1]],
+    nunique_2 = nunique[[2]],
+    passes = all(nunique >= intended_min),
+    stringsAsFactors = FALSE
+  )
+})
+distinct <- do.call(rbind, distinct_rows)
+write.csv(distinct, file.path(out, "locomds_distinct.csv"), row.names = FALSE)
+manuscript_tau <- locomds_out$best_fit$tau
+manuscript_percentile <- locomds_out$best_fit$percentile
+manuscript_row <- distinct[
+  abs(distinct$tau - manuscript_tau) < 1e-12 &
+    abs(distinct$percentile - manuscript_percentile) < 1e-12,
+]
+cat("intended min distinct", intended_min,
+    "manuscript passes", manuscript_row$passes[[1]], "\n")
+if (!isTRUE(manuscript_row$passes[[1]])) {
+  adapted <- NULL
+  for (i in seq_len(nrow(ranked))) {
+    row <- distinct[
+      abs(distinct$tau - ranked$tau[i]) < 1e-12 &
+        abs(distinct$percentile - ranked$percentile[i]) < 1e-12,
+    ]
+    if (isTRUE(row$passes[[1]])) {
+      adapted <- coMDS::extract_locoMDS(locomds_out$fit, ranked$tau[i], ranked$percentile[i])
+      break
+    }
+  }
+  if (is.null(adapted)) {
+    cat("no cell passes the distinct-point check\n")
+  } else {
+    write.table(adapted$gspace, file.path(out, "locomds_adapted.csv"), sep = ",", row.names = FALSE, col.names = FALSE)
+    cat("adapted tau", adapted$tau, "percentile", adapted$percentile,
+        "stress", adapted$stress, "niter", adapted$niter, "\n")
+  }
+}
+
 cat("START historical", format(Sys.time(), tz = "UTC", usetz = TRUE), "\n")
 historical_time <- system.time(
   historical <- coMDS::locoMDS(

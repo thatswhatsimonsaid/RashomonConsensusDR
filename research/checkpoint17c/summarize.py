@@ -47,7 +47,7 @@ def main() -> None:
         if len(block):
             rows.append({"name": label, **_mean(block)})
             rows.append({"name": label.replace(" mean", " seed 0"), **_pick(block[block["name"].str.endswith("_s0")].iloc[0])})
-    for name in ("comds", "locomds_tuned", "locomds_fixed"):
+    for name in ("comds", "locomds_tuned", "locomds_fixed", "locomds_adapted"):
         block = evaluation[evaluation["name"] == name]
         if len(block):
             rows.append({"name": name, **_pick(block.iloc[0])})

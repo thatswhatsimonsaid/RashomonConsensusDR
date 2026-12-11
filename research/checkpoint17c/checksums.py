@@ -16,25 +16,10 @@ def digest(path: Path) -> str:
 
 def main() -> None:
     work = HERE / "work"
-    paths = []
-    for pattern in (
-        "X.csv",
-        "latent_t_height.csv",
-        "observed_xyz.csv",
-        "pca_alignment_target.npy",
-        "evaluation_triplets.npy",
-        "candidate_losses.csv",
-        "membership_counts.csv",
-        "primary_members.txt",
-        "cutoff_members.txt",
-        "generated_pairs/*.npy",
-        "embeddings/swiss400/pacmap/pca/*.npy",
-        "large_NN_graphs/*.npy",
-        "refits/*/*.npy",
-        "consensus/*.csv",
-        "evaluation.csv",
-    ):
-        paths.extend(sorted(work.glob(pattern)))
+    paths = sorted(
+        path for path in work.rglob("*")
+        if path.is_file() and path.name != "SHA256SUMS"
+    )
     lines = [f"{digest(path)}  {path.relative_to(work)}" for path in paths]
     (work / "SHA256SUMS").write_text("\n".join(lines) + "\n")
     print(f"{len(lines)} files")

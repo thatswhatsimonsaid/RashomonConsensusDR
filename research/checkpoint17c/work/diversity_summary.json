@@ -1,0 +1,16 @@
+{
+  "n_candidates": 24,
+  "native_min": 2.1174456975674936,
+  "native_max": 2.5568415488515703,
+  "primary_members": 6,
+  "primary_is_singleton": false,
+  "primary_is_unrestricted": false,
+  "cutoff_members": 6,
+  "mean_procrustes_same_weight": 0.2160668244067002,
+  "mean_procrustes_same_seed_different_weight": 0.2993885635850841,
+  "mean_procrustes_cross": 0.32226256019208516,
+  "mean_procrustes_primary": 0.2906722976088324,
+  "mean_overlap_all": 0.5864727099307481,
+  "mean_distance_disagreement_all": 0.20610988069714165,
+  "mean_overlap_primary": 0.728675155185762
+}

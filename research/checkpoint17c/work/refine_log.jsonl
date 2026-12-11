@@ -1,0 +1,9 @@
+{"arm": "cutoff", "seed": 0, "seconds": 100.43683868899825, "n_edges": 4000}
+{"arm": "cutoff", "seed": 1, "seconds": 91.68892317599966, "n_edges": 4000}
+{"arm": "cutoff", "seed": 2, "seconds": 92.38705865999873, "n_edges": 4000}
+{"arm": "matched", "seed": 0, "seconds": 100.42840953700215, "n_edges": 4000}
+{"arm": "matched", "seed": 1, "seconds": 93.59089091500209, "n_edges": 4000}
+{"arm": "matched", "seed": 2, "seconds": 93.40443360800055, "n_edges": 4000}
+{"arm": "ambient", "seed": 0, "seconds": 101.54117436999877}
+{"arm": "ambient", "seed": 1, "seconds": 92.40262712600088}
+{"arm": "ambient", "seed": 2, "seconds": 87.29708311200011}

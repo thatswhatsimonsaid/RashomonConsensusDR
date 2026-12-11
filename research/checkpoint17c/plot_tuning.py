@@ -25,8 +25,11 @@ def main() -> None:
     ax.set_yticks(range(table.shape[0]), [f"{value:g}" for value in table.index])
     ax.set_xlabel("percentile")
     ax.set_ylabel("tau")
-    selected = cells.iloc[0]
     ax.set_title("LoCoMDS max adjusted LCMC below k'")
+    for tau, percentile, marker in ((10, 0.4, "*"), (0.1, 0.5, "o")):
+        row = list(table.index).index(tau)
+        col = list(table.columns).index(percentile)
+        ax.scatter([col], [row], marker=marker, s=80, c="white", linewidths=0.6, edgecolors="black")
     fig.colorbar(image, ax=ax, fraction=0.046)
     fig.tight_layout()
     fig.savefig(HERE / "locomds_heatmap.png", dpi=140)

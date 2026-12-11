@@ -1,0 +1,11 @@
+{
+  "python": "3.12.3",
+  "torch": "2.15.0+cpu",
+  "numpy": "2.2.6",
+  "pandas": "2.2.3",
+  "sklearn": "1.10.0",
+  "matplotlib": "3.11.2",
+  "pacmap": "0.9.1",
+  "rashomondr": "0ab277dd5c7d68651d9c647bf333dd1667480875",
+  "comds": "0570fe242e249733fb49236762c4ef8ce82c295f"
+}
