@@ -160,6 +160,13 @@ def score_directory(method: str, condition: str, directory: Path, context: dict,
         rows.append(row_for("metaspec_kpca", condition, load_embedding(directory / "kpca.csv"), directory, context, data_seed))
         rows.append(row_for("metaspec_umap", condition, load_embedding(directory / "umap.csv"), directory, context, data_seed))
         return rows
+    if method == "metaspec":
+        path = directory / "embedding.npy"
+        if not path.exists():
+            path = directory / "embedding.csv"
+        if path.exists():
+            shared = row_for("metaspec_kpca", condition, load_embedding(path), directory, context, data_seed)
+            return [shared, {**shared, "method": "metaspec_umap"}]
     seed_paths = [directory / f"seed_{seed}.npy" for seed in (0, 1, 2)]
     if all(path.exists() for path in seed_paths):
         seed_rows = []

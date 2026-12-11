@@ -166,8 +166,18 @@ def galleries(root: Path, directory: Path) -> None:
             continue
         paths = []
         for method in AGGREGATORS:
-            folder = rashomon / method / "rashomon"
-            for name in ("embedding.npy", "embedding.csv", "seed_0.npy", "kpca.csv"):
+            folder_name = "metaspec" if method.startswith("metaspec_") else method
+            folder = rashomon / folder_name / "rashomon"
+            preferred = {
+                "metaspec_kpca": "kpca.csv",
+                "metaspec_umap": "umap.csv",
+                "sun_refit": "seed_0.npy",
+            }.get(method)
+            names = [preferred] if preferred else []
+            names.extend(["embedding.npy", "embedding.csv", "seed_0.npy", "kpca.csv"])
+            for name in names:
+                if name is None:
+                    continue
                 path = folder / name
                 if path.exists():
                     paths.append((method, path))
@@ -201,25 +211,53 @@ def arc_height(evaluation: pd.DataFrame, directory: Path) -> None:
     save(figure, directory / "arc_versus_height.png")
 
 
+def _seconds(record: dict) -> float:
+    value = record.get("seconds", 0)
+    if isinstance(value, dict):
+        return float(sum(float(item) for item in value.values()))
+    try:
+        return float(value)
+    except (TypeError, ValueError):
+        return 0.0
+
+
 def runtime(root: Path, directory: Path) -> None:
+    import json
+
     rows = []
-    for path in (root / "realizations").glob("*/train_log.jsonl"):
+    for path in root.rglob("train_log.jsonl"):
         for line in path.read_text().splitlines():
             if not line.strip():
                 continue
-            import json
             record = json.loads(line)
-            rows.append({"stage": path.parent.name, "item": "pacmap", "seconds": record.get("seconds", 0)})
+            rows.append({"stage": path.parent.name, "item": record.get("objective", "pacmap"), "seconds": _seconds(record)})
+    for path in root.rglob("record.json"):
+        if any(part in path.parts for part in ("self_check", "frozen", "cache")):
+            continue
+        record = json.loads(path.read_text())
+        if record.get("cache_hit"):
+            continue
+        rows.append({"stage": path.parents[2].name if len(path.parents) > 2 else path.parent.name, "item": path.parent.parent.name, "seconds": _seconds(record)})
+    for path in root.rglob("record.txt"):
+        if (path.parent / "record.json").exists():
+            continue
+        record = {}
+        for line in path.read_text().splitlines():
+            parts = line.split(maxsplit=1)
+            if len(parts) == 2:
+                record[parts[0]] = parts[1]
+        if any(part in path.parts for part in ("self_check", "frozen", "cache")):
+            continue
+        rows.append({"stage": path.parents[2].name if len(path.parents) > 2 else path.parent.name, "item": path.parent.parent.name, "seconds": _seconds(record)})
     if not rows:
         return
     frame = pd.DataFrame(rows)
     figure, ax = plt.subplots(figsize=(8, 4))
-    totals = frame.groupby("stage")["seconds"].sum()
-    ax.bar(totals.index, totals.values)
-    ax.tick_params(axis="x", labelrotation=90, labelsize=7)
-    ax.set_ylabel("Seconds")
-    ax.set_title("PaCMAP candidate generation")
-    save(figure, directory / "runtime_training.png")
+    totals = frame.groupby("item")["seconds"].sum().sort_values()
+    ax.barh(totals.index, totals.values)
+    ax.set_xlabel("Seconds")
+    ax.set_title("Recorded fit time, cache hits excluded")
+    save(figure, directory / "runtime.png")
 
 
 def main() -> None:

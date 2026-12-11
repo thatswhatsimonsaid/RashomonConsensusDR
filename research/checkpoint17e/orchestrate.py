@@ -149,13 +149,21 @@ def write_identity(destination: Path, embedding: np.ndarray, method: str) -> Non
     }, indent=2) + "\n")
 
 
-def matching_archived_subset(names: list[str]) -> str | None:
+def matching_archived_subset(names: list[str], embedding_dir: Path) -> str | None:
+    """Reuse a Checkpoint 17D fit only when the member files are the same bytes.
+
+    Every realization uses the same filenames, so a name match is not enough.
+    """
     target = tuple(sorted(names))
     subset_dir = CP17D / "subsets"
+    archived_dir = CP17C / "embeddings" / "swiss400" / "pacmap" / "pca"
     if not subset_dir.exists():
         return None
     for path in subset_dir.glob("*.txt"):
-        if tuple(sorted(read_names(path))) == target:
+        if tuple(sorted(read_names(path))) != target:
+            continue
+        same = all((embedding_dir / name).read_bytes() == (archived_dir / name).read_bytes() for name in names)
+        if same:
             return path.stem
     return None
 
@@ -205,7 +213,7 @@ def fit_method(
     if cache_hit(work_cache, digest, destination):
         log(f"cache {method} {destination.name}")
         return
-    archived = matching_archived_subset(names)
+    archived = matching_archived_subset(names, embedding_dir)
     if archived is not None and reuse_archived(method, archived, destination):
         store_cache(work_cache, digest, destination)
         log(f"reused 17d {method} {archived}")
