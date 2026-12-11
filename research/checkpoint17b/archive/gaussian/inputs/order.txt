@@ -1,0 +1,16 @@
+PCA
+MDS
+Non_metric_MDS
+Sammon
+LLE
+HLLE
+Isomap
+kPCA_sigma_0_01_
+kPCA_sigma_0_001_
+LEIM
+UMAP_neighbors_30_
+UMAP_neighbors_50_
+tSNE_perplexity_30_
+tSNE_perplexity_50_
+PHATE_neighbors_30_
+PHATE_neighbors_50_

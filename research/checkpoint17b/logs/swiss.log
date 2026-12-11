@@ -1,0 +1,103 @@
+START swiss Fri Dec 11 12:58:58 AM UTC 2026
+Loading required package: RANN
+Loading required package: igraph
+
+Attaching package: ‘igraph’
+
+The following objects are masked from ‘package:future’:
+
+    %->%, %<-%
+
+The following objects are masked from ‘package:stats’:
+
+    decompose, spectrum
+
+The following object is masked from ‘package:base’:
+
+    union
+
+Loading required package: loe
+Loading required package: MASS
+Loading required package: Rtsne
+Warning message:
+In checkNumberOfLocalWorkers(workers) :
+  Careful, you are setting up 5 localhost parallel workers with only 4 CPU cores available for this R process (per ‘system’), which could result in a 125% load. The soft limit is set to 100%. Overusing the CPUs has negative impact on the current R process, but also on all other processes of yours and others running on the same machine. See help("parallelly.maxWorkers.localhost", package = "parallelly") for further explanations and how to override the soft limit that triggered this warning
+Using 5 cores
+List of 5
+ $ eps        : num 1e-06
+ $ itmax      : int 300
+ $ results_dir: chr "/home/ubuntu/comds-results"
+ $ verbose    : logi FALSE
+ $ help       : logi FALSE
+    SGD-MDS may not have converged: stress changed by -2.6% in final iterations. Consider increasing n_iter or adjusting learning_rate.
+    SGD-MDS may not have converged: stress changed by -3.8% in final iterations. Consider increasing n_iter or adjusting learning_rate.
+sigma summary: Min. : 0.0939746801713943 |1st Qu. : 0.121281541113327 |Median : 0.135214426809089 |Mean : 0.137779656081226 |3rd Qu. : 0.1515103799036 |Max. : 0.215932365561304 |
+sigma summary: Min. : 0.0955619920125759 |1st Qu. : 0.12368981927577 |Median : 0.138707624288811 |Mean : 0.140707094551685 |3rd Qu. : 0.15493848472471 |Max. : 0.221868078738221 |
+sigma summary: Min. : 0.0915497214246348 |1st Qu. : 0.120759016088984 |Median : 0.140374169518283 |Mean : 0.139914138425254 |3rd Qu. : 0.154752204315435 |Max. : 0.20918886796126 |
+sigma summary: Min. : 0.111317984588392 |1st Qu. : 0.130220720770236 |Median : 0.144336282613961 |Mean : 0.144724804258576 |3rd Qu. : 0.155385469480499 |Max. : 0.203781356813875 |
+sigma summary: Min. : 0.0986696062424741 |1st Qu. : 0.120698012365666 |Median : 0.12991156541585 |Mean : 0.132863452105136 |3rd Qu. : 0.141133105817436 |Max. : 0.215769702772985 |
+sigma summary: Min. : 0.11700984523863 |1st Qu. : 0.138587569747675 |Median : 0.148107680923067 |Mean : 0.151207762033316 |3rd Qu. : 0.160854042664133 |Max. : 0.22824341878579 |
+sigma summary: Min. : 0.0929149641927347 |1st Qu. : 0.113886397601061 |Median : 0.124548510406223 |Mean : 0.125330070642006 |3rd Qu. : 0.134499721524669 |Max. : 0.193335828715846 |
+sigma summary: Min. : 0.098435913511722 |1st Qu. : 0.12437834306944 |Median : 0.138828311504761 |Mean : 0.140868556923392 |3rd Qu. : 0.15467107348207 |Max. : 0.216641306208843 |
+sigma summary: Min. : 0.094639769791406 |1st Qu. : 0.122102114842315 |Median : 0.136784999793285 |Mean : 0.138786368076319 |3rd Qu. : 0.152850016514047 |Max. : 0.218294038436041 |
+sigma summary: Min. : 0.0726927368619897 |1st Qu. : 0.108316633891957 |Median : 0.118693268268477 |Mean : 0.118814302890793 |3rd Qu. : 0.12917699750088 |Max. : 0.208456891007337 |
+sigma summary: Min. : 0.0704231082046317 |1st Qu. : 0.103990832385548 |Median : 0.111081324801557 |Mean : 0.111298654529971 |3rd Qu. : 0.11843690808272 |Max. : 0.137630271322383 |
+sigma summary: Min. : 0.0734408703382233 |1st Qu. : 0.106669037249393 |Median : 0.114309776879348 |Mean : 0.114626757940495 |3rd Qu. : 0.122980091811913 |Max. : 0.142061660511976 |
+sigma summary: Min. : 0.100062069460229 |1st Qu. : 0.121655861719542 |Median : 0.127291690900779 |Mean : 0.127355483809927 |3rd Qu. : 0.133253262399435 |Max. : 0.151126766835951 |
+sigma summary: Min. : 0.0989531929712448 |1st Qu. : 0.121066085677782 |Median : 0.126877788391524 |Mean : 0.127244284779443 |3rd Qu. : 0.132731529877712 |Max. : 0.161446378859328 |
+sigma summary: Min. : 0.0903133594734571 |1st Qu. : 0.11607373041845 |Median : 0.124393613549935 |Mean : 0.124109103344142 |3rd Qu. : 0.132413116508639 |Max. : 0.169380939007786 |
+sigma summary: Min. : 0.0817449763657645 |1st Qu. : 0.107394353645432 |Median : 0.119287235682393 |Mean : 0.119453260603585 |3rd Qu. : 0.128834457791741 |Max. : 0.190885806245171 |
+Epoch: Iteration #100, data-view #1, error is: 13.0825021148788
+Epoch: Iteration #100, data-view #2, error is: 13.0629302007854
+Epoch: Iteration #100, data-view #3, error is: 13.1150870584849
+Epoch: Iteration #100, data-view #4, error is: 13.1302389759288
+Epoch: Iteration #100, data-view #5, error is: 13.695012422041
+Epoch: Iteration #100, data-view #6, error is: 13.653696163408
+Epoch: Iteration #100, data-view #7, error is: 13.2675938965917
+Epoch: Iteration #100, data-view #8, error is: 13.0625854251592
+Epoch: Iteration #100, data-view #9, error is: 13.0627587384694
+Epoch: Iteration #100, data-view #10, error is: 14.207951060193
+Epoch: Iteration #100, data-view #11, error is: 13.1320025094628
+Epoch: Iteration #100, data-view #12, error is: 13.1060011490051
+Epoch: Iteration #100, data-view #13, error is: 13.1821848928301
+Epoch: Iteration #100, data-view #14, error is: 13.1522035694014
+Epoch: Iteration #100, data-view #15, error is: 13.3335435191612
+Epoch: Iteration #100, data-view #16, error is: 13.9461942900926
+Epoch: Iteration #100, total error is: 213.192485985893
+Epoch: Iteration #200, data-view #1, error is: 0.769741543286719
+Epoch: Iteration #200, data-view #2, error is: 0.757277772964028
+Epoch: Iteration #200, data-view #3, error is: 0.695340075427606
+Epoch: Iteration #200, data-view #4, error is: 0.692922274499026
+Epoch: Iteration #200, data-view #5, error is: 0.939423419580452
+Epoch: Iteration #200, data-view #6, error is: 0.85773573002063
+Epoch: Iteration #200, data-view #7, error is: 0.713282968738749
+Epoch: Iteration #200, data-view #8, error is: 0.758326989023191
+Epoch: Iteration #200, data-view #9, error is: 0.757173899916149
+Epoch: Iteration #200, data-view #10, error is: 1.79820307909827
+Epoch: Iteration #200, data-view #11, error is: 0.729037440319439
+Epoch: Iteration #200, data-view #12, error is: 0.720485208675085
+Epoch: Iteration #200, data-view #13, error is: 0.675778388548629
+Epoch: Iteration #200, data-view #14, error is: 0.689007001219388
+Epoch: Iteration #200, data-view #15, error is: 1.05776130799186
+Epoch: Iteration #200, data-view #16, error is: 1.63587602462582
+Epoch: Iteration #200, total error is: 14.247373123935
+Epoch: Iteration #300, data-view #1, error is: 0.751628804797989
+Epoch: Iteration #300, data-view #2, error is: 0.737327046148629
+Epoch: Iteration #300, data-view #3, error is: 0.66254225892751
+Epoch: Iteration #300, data-view #4, error is: 0.657165987754543
+Epoch: Iteration #300, data-view #5, error is: 0.912491239428484
+Epoch: Iteration #300, data-view #6, error is: 0.831865935957487
+Epoch: Iteration #300, data-view #7, error is: 0.660245724568545
+Epoch: Iteration #300, data-view #8, error is: 0.738463612097891
+Epoch: Iteration #300, data-view #9, error is: 0.737223582696245
+Epoch: Iteration #300, data-view #10, error is: 1.7748539787359
+Epoch: Iteration #300, data-view #11, error is: 0.690047217917007
+Epoch: Iteration #300, data-view #12, error is: 0.67869742669604
+Epoch: Iteration #300, data-view #13, error is: 0.627782752545496
+Epoch: Iteration #300, data-view #14, error is: 0.636167928682755
+Epoch: Iteration #300, data-view #15, error is: 1.01674792445921
+Epoch: Iteration #300, data-view #16, error is: 1.60849246772994
+Epoch: Iteration #300, total error is: 13.7217438891437
+Error: Future (<unnamed-1>) of class MultisessionFuture failed for unknown reason while running (pid 42441) [future <unnamed-1> (de22e71683c2dc3b098141eddceef8b2-1); on de22e71683c2dc3b098141eddceef8b2@cursor<42386> at 2026-12-11 01:10:30.714381]
+Execution halted
+END swiss exit 1 Fri Dec 11 01:10:32 AM UTC 2026

@@ -1,0 +1,136 @@
+START olive Fri Dec 11 01:33:41 AM UTC 2026
+Loading required package: RANN
+Loading required package: igraph
+
+Attaching package: ‘igraph’
+
+The following objects are masked from ‘package:future’:
+
+    %->%, %<-%
+
+The following objects are masked from ‘package:stats’:
+
+    decompose, spectrum
+
+The following object is masked from ‘package:base’:
+
+    union
+
+Loading required package: loe
+Loading required package: MASS
+Loading required package: Rtsne
+Using 2 multisession workers
+START dr 2026-12-11 01:33:42 UTC 
+    SGD-MDS may not have converged: stress changed by 1.2% in final iterations. Consider increasing n_iter or adjusting learning_rate.
+sigma summary: Min. : 0.0933154819746566 |1st Qu. : 0.122303865185488 |Median : 0.139571541186192 |Mean : 0.143173553075213 |3rd Qu. : 0.155976533366358 |Max. : 0.245455870262915 |
+sigma summary: Min. : 0.0877638380799382 |1st Qu. : 0.116394315811296 |Median : 0.130645715778948 |Mean : 0.135291046571295 |3rd Qu. : 0.148043910688978 |Max. : 0.220354530935723 |
+sigma summary: Min. : 0.0877744024902178 |1st Qu. : 0.107912421425736 |Median : 0.129313995940413 |Mean : 0.134152757952463 |3rd Qu. : 0.151635996606205 |Max. : 0.246089238008097 |
+sigma summary: Min. : 0.088230300417283 |1st Qu. : 0.118374298226949 |Median : 0.132397390730064 |Mean : 0.136487919991789 |3rd Qu. : 0.149122391722416 |Max. : 0.220170601557774 |
+sigma summary: Min. : 0.0383451657409937 |1st Qu. : 0.0696495338887331 |Median : 0.0910992615205165 |Mean : 0.104803874346033 |3rd Qu. : 0.142310470564478 |Max. : 0.237685115294422 |
+sigma summary: Min. : 0.00596057011288009 |1st Qu. : 0.0110812480837611 |Median : 0.0227104226163127 |Mean : 0.0250518038170894 |3rd Qu. : 0.0349073000094877 |Max. : 0.0803083991914066 |
+sigma summary: Min. : 0.0723094141560049 |1st Qu. : 0.101109316352563 |Median : 0.120343279996618 |Mean : 0.124153741282888 |3rd Qu. : 0.146381146609411 |Max. : 0.211773425714746 |
+sigma summary: Min. : 0.0927859801697248 |1st Qu. : 0.128395683777435 |Median : 0.145965134220763 |Mean : 0.14741815056343 |3rd Qu. : 0.161218041890375 |Max. : 0.228451988728814 |
+sigma summary: Min. : 0.0883364684421802 |1st Qu. : 0.117358514578337 |Median : 0.132315595852931 |Mean : 0.136508155650299 |3rd Qu. : 0.149471942416824 |Max. : 0.221153617773727 |
+sigma summary: Min. : 0.0279692925888832 |1st Qu. : 0.0631727875787418 |Median : 0.0858737310967878 |Mean : 0.0902551256167595 |3rd Qu. : 0.106906975223713 |Max. : 0.223235818400965 |
+sigma summary: Min. : 0.0642052713638362 |1st Qu. : 0.077840451086929 |Median : 0.0848385669809975 |Mean : 0.0914042705176345 |3rd Qu. : 0.10097728828664 |Max. : 0.155080556042088 |
+sigma summary: Min. : 0.0689213543185648 |1st Qu. : 0.0882179301099385 |Median : 0.0973951008123389 |Mean : 0.10050199968285 |3rd Qu. : 0.111498351172637 |Max. : 0.138831573108979 |
+sigma summary: Min. : 0.107575332392336 |1st Qu. : 0.125264288454579 |Median : 0.13677869157903 |Mean : 0.140534583016791 |3rd Qu. : 0.153555501782687 |Max. : 0.194391536467868 |
+sigma summary: Min. : 0.0964564509125419 |1st Qu. : 0.11694146038083 |Median : 0.125627684257079 |Mean : 0.129510413777846 |3rd Qu. : 0.140989200212886 |Max. : 0.178304111488603 |
+sigma summary: Min. : 0.0731991435292818 |1st Qu. : 0.0955583829148817 |Median : 0.107119633183876 |Mean : 0.115301633132227 |3rd Qu. : 0.129899533296859 |Max. : 0.204198938814374 |
+sigma summary: Min. : 0.0737852297790995 |1st Qu. : 0.0931258157588546 |Median : 0.102483616663203 |Mean : 0.109446598252175 |3rd Qu. : 0.121967172109535 |Max. : 0.186122022628092 |
+Epoch: Iteration #100, data-view #1, error is: 12.2979393048126
+Epoch: Iteration #100, data-view #2, error is: 12.2725798630605
+Epoch: Iteration #100, data-view #3, error is: 12.0204003051986
+Epoch: Iteration #100, data-view #4, error is: 12.2805863079193
+Epoch: Iteration #100, data-view #5, error is: 13.4468761025269
+Epoch: Iteration #100, data-view #6, error is: 13.038135853655
+Epoch: Iteration #100, data-view #7, error is: 12.3913608258959
+Epoch: Iteration #100, data-view #8, error is: 12.2070592756959
+Epoch: Iteration #100, data-view #9, error is: 12.2652842764477
+Epoch: Iteration #100, data-view #10, error is: 12.1272183963733
+Epoch: Iteration #100, data-view #11, error is: 12.0101374004167
+Epoch: Iteration #100, data-view #12, error is: 11.972647924628
+Epoch: Iteration #100, data-view #13, error is: 12.0332926689608
+Epoch: Iteration #100, data-view #14, error is: 11.9752753496777
+Epoch: Iteration #100, data-view #15, error is: 11.8904002578805
+Epoch: Iteration #100, data-view #16, error is: 11.879117562664
+Epoch: Iteration #100, total error is: 196.108311675813
+Epoch: Iteration #200, data-view #1, error is: 0.660524037106413
+Epoch: Iteration #200, data-view #2, error is: 0.629792863230158
+Epoch: Iteration #200, data-view #3, error is: 0.576905984395791
+Epoch: Iteration #200, data-view #4, error is: 0.642582747876186
+Epoch: Iteration #200, data-view #5, error is: 2.01520485957956
+Epoch: Iteration #200, data-view #6, error is: 1.69323490423355
+Epoch: Iteration #200, data-view #7, error is: 1.10854783943936
+Epoch: Iteration #200, data-view #8, error is: 0.604384690082687
+Epoch: Iteration #200, data-view #9, error is: 0.626451338496904
+Epoch: Iteration #200, data-view #10, error is: 1.31329917438513
+Epoch: Iteration #200, data-view #11, error is: 0.730551754675774
+Epoch: Iteration #200, data-view #12, error is: 0.747220239189504
+Epoch: Iteration #200, data-view #13, error is: 0.725180537950853
+Epoch: Iteration #200, data-view #14, error is: 0.707522655898431
+Epoch: Iteration #200, data-view #15, error is: 0.7710760160457
+Epoch: Iteration #200, data-view #16, error is: 0.750898567955671
+Epoch: Iteration #200, total error is: 14.3033782105417
+Epoch: Iteration #300, data-view #1, error is: 0.633595479388447
+Epoch: Iteration #300, data-view #2, error is: 0.599621522387103
+Epoch: Iteration #300, data-view #3, error is: 0.548551375172679
+Epoch: Iteration #300, data-view #4, error is: 0.613165715102919
+Epoch: Iteration #300, data-view #5, error is: 2.03182655364119
+Epoch: Iteration #300, data-view #6, error is: 1.73730040839374
+Epoch: Iteration #300, data-view #7, error is: 1.09555731003122
+Epoch: Iteration #300, data-view #8, error is: 0.572912872055504
+Epoch: Iteration #300, data-view #9, error is: 0.596092773685892
+Epoch: Iteration #300, data-view #10, error is: 1.31719144303441
+Epoch: Iteration #300, data-view #11, error is: 0.721718783936481
+Epoch: Iteration #300, data-view #12, error is: 0.73878066668463
+Epoch: Iteration #300, data-view #13, error is: 0.710965192166924
+Epoch: Iteration #300, data-view #14, error is: 0.69436142366591
+Epoch: Iteration #300, data-view #15, error is: 0.758804035323637
+Epoch: Iteration #300, data-view #16, error is: 0.735658825028698
+Epoch: Iteration #300, total error is: 14.1061043796994
+START locomds 2026-12-11 01:39:00 UTC 
+[1] 5.72
+Warning messages:
+1: In localSmacofIndDiff(D_list, tau = tau, percentile = percentile,  :
+  Iteration limit reached! Increase itmax argument!
+2: In localSmacofIndDiff(D_list, tau = tau, percentile = percentile,  :
+  Iteration limit reached! Increase itmax argument!
+3: In localSmacofIndDiff(D_list, tau = tau, percentile = percentile,  :
+  Iteration limit reached! Increase itmax argument!
+4: In localSmacofIndDiff(D_list, tau = tau, percentile = percentile,  :
+  Iteration limit reached! Increase itmax argument!
+5: In localSmacofIndDiff(D_list, tau = tau, percentile = percentile,  :
+  Iteration limit reached! Increase itmax argument!
+6: In localSmacofIndDiff(D_list, tau = tau, percentile = percentile,  :
+  Iteration limit reached! Increase itmax argument!
+7: In localSmacofIndDiff(D_list, tau = tau, percentile = percentile,  :
+  Iteration limit reached! Increase itmax argument!
+8: In localSmacofIndDiff(D_list, tau = tau, percentile = percentile,  :
+  Iteration limit reached! Increase itmax argument!
+9: In localSmacofIndDiff(D_list, tau = tau, percentile = percentile,  :
+  Iteration limit reached! Increase itmax argument!
+selected tau 10 percentile 0.5 stress 0.2801724 niter 65 
+There were 50 or more warnings (use warnings() to see the first 50)
+Error in `dplyr::mutate()`:
+ℹ In argument: `rf_accuracy = purrr::map_dbl(rf, ~.x$pred_accuracy)`.
+Caused by error in `purrr::map_dbl()`:
+! `.x` must be a vector, not a function.
+ℹ Read our FAQ about scalar types (`?vctrs::faq_error_scalar_type`) to learn more.
+Backtrace:
+     ▆
+  1. ├─dplyr::mutate(...)
+  2. ├─dplyr:::mutate.data.frame(...)
+  3. │ └─dplyr:::mutate_cols(.data, dplyr_quosures(...), by)
+  4. │   ├─base::withCallingHandlers(...)
+  5. │   └─dplyr:::mutate_col(dots[[i]], data, mask, new_columns)
+  6. │     └─mask$eval_all_mutate(quo)
+  7. │       └─dplyr (local) eval()
+  8. └─purrr::map_dbl(rf, ~.x$pred_accuracy)
+  9.   └─purrr:::map_("double", .x, .f, ..., .progress = .progress)
+ 10.     └─vctrs::vec_assert(.x, arg = ".x", call = .purrr_error_call)
+ 11.       └─vctrs:::stop_scalar_type(x, arg, call = call) at vctrs/R/assert.R:68:5
+ 12.         └─vctrs:::stop_vctrs(...) at vctrs/R/conditions.R:690:3
+ 13.           └─rlang::abort(message, class = c(class, "vctrs_error"), ..., call = call) at vctrs/R/conditions.R:65:3
+Execution halted
+END olive exit 1 Fri Dec 11 03:13:02 AM UTC 2026

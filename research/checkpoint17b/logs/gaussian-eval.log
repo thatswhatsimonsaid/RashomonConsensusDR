@@ -1,0 +1,37 @@
+START eval Fri Dec 11 01:02:16 AM UTC 2026
+
+Attaching package: ‘dplyr’
+
+The following objects are masked from ‘package:stats’:
+
+    filter, lag
+
+The following objects are masked from ‘package:base’:
+
+    intersect, setdiff, setequal, union
+
+# A tibble: 21 × 4
+   .method_name        triplet spearman lcmc_local
+   <chr>                 <dbl>    <dbl>      <dbl>
+ 1 PCA                   0.923    0.964      0.551
+ 2 MDS                   0.967    0.992      0.562
+ 3 Non_metric_MDS        0.969    0.994      0.591
+ 4 Sammon                0.964    0.993      0.624
+ 5 LLE                   0.863    0.902      0.365
+ 6 HLLE                  0.849    0.855      0.327
+ 7 Isomap                0.876    0.894      0.503
+ 8 kPCA_sigma_0_01_      0.966    0.991      0.561
+ 9 kPCA_sigma_0_001_     0.968    0.992      0.562
+10 LEIM                  0.766    0.751      0.277
+11 UMAP_neighbors_30_    0.889    0.910      0.619
+12 UMAP_neighbors_50_    0.817    0.800      0.607
+13 tSNE_perplexity_30_   0.817    0.827      0.711
+14 tSNE_perplexity_50_   0.891    0.921      0.691
+15 PHATE_neighbors_30_   0.824    0.797      0.372
+16 PHATE_neighbors_50_   0.824    0.797      0.355
+17 CoMDS                 0.926    0.967      0.585
+18 LoCoMDS               0.937    0.976      0.601
+19 Meta-Spec (kPCA)      0.850    0.849      0.439
+20 Meta-Spec (UMAP)      0.858    0.837      0.523
+21 Multi-SNE             0.831    0.844      0.558
+END eval exit 0 Fri Dec 11 01:05:24 AM UTC 2026

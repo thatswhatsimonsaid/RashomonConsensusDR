@@ -1,0 +1,60 @@
+START swiss-eval Fri Dec 11 05:25:35 AM UTC 2026
+
+Attaching package: ‘dplyr’
+
+The following objects are masked from ‘package:stats’:
+
+    filter, lag
+
+The following objects are masked from ‘package:base’:
+
+    intersect, setdiff, setequal, union
+
+# A tibble: 21 × 4
+   .method_name        triplet spearman lcmc_local
+   <chr>                 <dbl>    <dbl>      <dbl>
+ 1 PCA                   0.837    0.829      0.463
+ 2 MDS                   0.840    0.830      0.469
+ 3 Non_metric_MDS        0.850    0.854      0.514
+ 4 Sammon                0.850    0.852      0.556
+ 5 LLE                   0.684    0.422      0.646
+ 6 HLLE                  0.732    0.603      0.651
+ 7 Isomap                0.738    0.565      0.929
+ 8 kPCA_sigma_0_01_      0.839    0.830      0.470
+ 9 kPCA_sigma_0_001_     0.840    0.830      0.470
+10 LEIM                  0.728    0.584      0.426
+11 UMAP_neighbors_30_    0.671    0.411      0.725
+12 UMAP_neighbors_50_    0.695    0.480      0.731
+13 tSNE_perplexity_30_   0.723    0.509      0.853
+14 tSNE_perplexity_50_   0.716    0.519      0.865
+15 PHATE_neighbors_30_   0.694    0.490      0.625
+16 PHATE_neighbors_50_   0.699    0.495      0.475
+17 CoMDS                 0.714    0.542      0.662
+18 LoCoMDS               0.727    0.543      0.737
+19 Meta-Spec (kPCA)      0.674    0.467      0.471
+20 Meta-Spec (UMAP)      0.663    0.419      0.643
+21 Multi-SNE             0.806    0.774      0.681
+END authors Fri Dec 11 05:32:33 AM UTC 2026
+PCA 0.71525 0.8800395124428644
+MDS 0.70825 0.8800334179786694
+Non_metric_MDS 0.7195 0.9133498222447943
+Sammon 0.71825 0.9129175215845606
+LLE 0.835 0.9964402234636871
+HLLE 0.92125 0.9968706957846623
+Isomap 0.8145 0.9998495683087862
+kPCA_sigma_0_01_ 0.70675 0.8794933468765871
+kPCA_sigma_0_001_ 0.70875 0.8800552564753682
+LEIM 0.66575 0.9375118334179786
+UMAP_neighbors_30_ 0.7665 0.9979230066023362
+UMAP_neighbors_50_ 0.785 0.9980801422041645
+tSNE_perplexity_30_ 0.82325 0.9993327577450483
+tSNE_perplexity_50_ 0.78975 0.9994441848654139
+PHATE_neighbors_30_ 0.74075 0.9938277298120873
+PHATE_neighbors_50_ 0.7005 0.9598839004570848
+CoMDS 0.7485 0.9792319959370239
+LoCoMDS 0.87675 0.9979534789233113
+Meta-Spec (kPCA) 0.699 0.9185699339766379
+Meta-Spec (UMAP) 0.76325 0.9957084814626714
+Multi-SNE 0.66725 0.9450861350939563
+research/checkpoint17b/archive/swiss_roll/redr_diagnostic.csv triplets 4000
+END intrinsic Fri Dec 11 05:32:55 AM UTC 2026

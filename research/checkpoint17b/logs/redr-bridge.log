@@ -1,0 +1,5 @@
+START redr-bridge Fri Dec 11 01:32:43 AM UTC 2026
+bridge_redr_comds stress 0.1331088337101644 niter 47 seconds 45.135
+bridge_redr_tau10 stress 0.1769825065048771 niter 211 seconds 184.61
+bridge_redr_tau0.1 stress 0.2018063094761381 niter 224 seconds 198.155
+END redr-bridge exit 0 Fri Dec 11 01:39:52 AM UTC 2026
