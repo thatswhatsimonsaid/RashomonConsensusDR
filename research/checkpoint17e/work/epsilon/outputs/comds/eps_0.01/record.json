@@ -1,0 +1,10 @@
+{
+  "method_applied": "identity",
+  "reason": "one member",
+  "aggregator": "comds",
+  "seconds": 0,
+  "cap_hit": false,
+  "converged": true,
+  "cache_hit": true,
+  "digest": "c9de778dcfd77e81445d65baccdab9542a576231ccd60a1a29e37a027f940024"
+}

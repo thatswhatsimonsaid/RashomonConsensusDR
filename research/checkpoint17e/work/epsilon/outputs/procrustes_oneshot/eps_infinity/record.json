@@ -1,0 +1,8 @@
+{
+  "source": "checkpoint17d outputs/procrustes_oneshot/unrestricted",
+  "method_applied": "procrustes_oneshot",
+  "cap_hit": false,
+  "converged": true,
+  "cache_hit": true,
+  "digest": "678749863be5180969b4cf93f89c1bd61479dd13f4ed2cedda9d68e9ccc91690"
+}

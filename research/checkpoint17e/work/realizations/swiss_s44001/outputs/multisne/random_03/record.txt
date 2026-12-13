@@ -1,0 +1,9 @@
+seconds 73.8
+peak VmHWM:	  234672 kB
+warnings 0
+perplexity 30
+max_iter 300
+seed 44001
+iter missing
+cap_hit unknown
+converged FALSE

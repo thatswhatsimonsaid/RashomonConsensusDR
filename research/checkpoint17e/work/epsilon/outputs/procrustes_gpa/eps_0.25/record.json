@@ -1,0 +1,7 @@
+{
+  "source": "checkpoint17d outputs/procrustes_gpa/unrestricted",
+  "method_applied": "procrustes_gpa",
+  "cap_hit": false,
+  "converged": true,
+  "cache_hit": false
+}

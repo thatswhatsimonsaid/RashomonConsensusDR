@@ -1,0 +1,7 @@
+{
+  "source": "checkpoint17d outputs/locomds_fixed/rashomon",
+  "method_applied": "locomds_fixed",
+  "cap_hit": false,
+  "converged": true,
+  "cache_hit": false
+}

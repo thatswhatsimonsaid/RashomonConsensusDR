@@ -1,0 +1,10 @@
+{
+  "method_applied": "identity",
+  "reason": "one member",
+  "aggregator": "procrustes_oneshot",
+  "seconds": 0,
+  "cap_hit": false,
+  "converged": true,
+  "cache_hit": true,
+  "digest": "97e908feb65d587f27f2fd2ba27a6a5a8680ce1bb4745e498ca68a693cccc297"
+}

@@ -1,0 +1,30 @@
+{
+  "method_applied": "mean_affinity_spectral",
+  "k": 10,
+  "sigma_median_per_view": [
+    0.9816021784390279,
+    1.0282608282378418,
+    0.9522456047223176,
+    1.0469874338484448,
+    1.069504528232748,
+    0.8851982529825281,
+    0.9233468567407879,
+    0.8838639957651953,
+    0.8806511632752826,
+    0.8866474652119085
+  ],
+  "symmetrization": "arithmetic mean of the directed affinity and its transpose",
+  "normalization": "symmetric normalized Laplacian",
+  "components": 1,
+  "isolated_points": 0,
+  "null_eigenvalues": 1,
+  "eigenvalues": [
+    0.008106106811086863,
+    0.014311914810391966
+  ],
+  "seconds": 0.21445763799420092,
+  "n_members": 10,
+  "cap_hit": false,
+  "converged": true,
+  "cache_hit": false
+}

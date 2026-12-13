@@ -1,0 +1,10 @@
+{
+  "source": "checkpoint17d outputs/locomds_tuned/unrestricted",
+  "method_applied": "locomds_tuned",
+  "cap_hit": false,
+  "converged": true,
+  "cache_hit": true,
+  "seconds": "1796.641",
+  "niter": "44",
+  "digest": "051e2df8c9bb960a2e5c7d8aa5a00113163b8eff848e937afee3589fa664c0bb"
+}

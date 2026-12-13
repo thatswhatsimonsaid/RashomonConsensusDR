@@ -1,0 +1,9 @@
+{
+  "method_applied": "identity",
+  "reason": "one member",
+  "aggregator": "locomds_fixed",
+  "seconds": 0,
+  "cap_hit": false,
+  "converged": true,
+  "cache_hit": false
+}

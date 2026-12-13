@@ -1,0 +1,10 @@
+{
+  "method_applied": "identity",
+  "reason": "one member",
+  "aggregator": "averaged_distance_mds",
+  "seconds": 0,
+  "cap_hit": false,
+  "converged": true,
+  "cache_hit": true,
+  "digest": "d784d1af9bff2d1d6e01e047d37cf84f90a6538a884669051a7f15801b75586d"
+}

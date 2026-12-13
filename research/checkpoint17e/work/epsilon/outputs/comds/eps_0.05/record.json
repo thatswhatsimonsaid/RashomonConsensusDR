@@ -1,0 +1,7 @@
+{
+  "source": "checkpoint17d outputs/comds/rashomon",
+  "method_applied": "comds",
+  "cap_hit": false,
+  "converged": true,
+  "cache_hit": false
+}

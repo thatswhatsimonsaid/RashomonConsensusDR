@@ -1,0 +1,10 @@
+{
+  "method_applied": "identity",
+  "reason": "one member",
+  "aggregator": "mean_affinity_spectral",
+  "seconds": 0,
+  "cap_hit": false,
+  "converged": true,
+  "cache_hit": true,
+  "digest": "812d9b75411733449b96e74a1c8a009c7c827640b7e9e0d618c28dc2a1e90716"
+}

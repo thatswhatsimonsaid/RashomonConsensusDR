@@ -1,0 +1,8 @@
+{
+  "source": "checkpoint17d outputs/metaspec/unrestricted",
+  "method_applied": "metaspec",
+  "cap_hit": false,
+  "converged": true,
+  "cache_hit": false,
+  "seconds": "4.828"
+}

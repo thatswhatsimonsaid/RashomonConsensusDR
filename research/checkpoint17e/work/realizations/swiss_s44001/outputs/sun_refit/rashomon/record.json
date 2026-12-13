@@ -1,0 +1,14 @@
+{
+  "seconds": {
+    "0": 18.251464196000597,
+    "1": 7.092880984004296,
+    "2": 6.393852922003134
+  },
+  "n_members": 15,
+  "mode": "sun",
+  "method_applied": "sun_refit",
+  "cap_hit": false,
+  "converged": true,
+  "cache_hit": false,
+  "num_workers": 2
+}

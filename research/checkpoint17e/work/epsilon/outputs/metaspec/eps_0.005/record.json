@@ -1,0 +1,10 @@
+{
+  "method_applied": "identity",
+  "reason": "one member",
+  "aggregator": "metaspec",
+  "seconds": 0,
+  "cap_hit": false,
+  "converged": true,
+  "cache_hit": true,
+  "digest": "d6b471ddc69898867a99c1e3e71dad5b5a0b367ebf219a6eaa981e42433a2d80"
+}

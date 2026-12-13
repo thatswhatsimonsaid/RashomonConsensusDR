@@ -1,0 +1,9 @@
+{
+  "method_applied": "identity",
+  "reason": "one member",
+  "aggregator": "concat_pca",
+  "seconds": 0,
+  "cap_hit": false,
+  "converged": true,
+  "cache_hit": false
+}

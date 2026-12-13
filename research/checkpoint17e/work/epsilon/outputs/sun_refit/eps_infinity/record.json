@@ -1,0 +1,8 @@
+{
+  "source": "checkpoint17d outputs/sun_refit/unrestricted",
+  "method_applied": "sun_refit",
+  "cap_hit": false,
+  "converged": true,
+  "cache_hit": true,
+  "digest": "db923b5b76f212970d15d7734e2c5248a5d3a5843abea2d6b2c6efa52c3324fc"
+}
