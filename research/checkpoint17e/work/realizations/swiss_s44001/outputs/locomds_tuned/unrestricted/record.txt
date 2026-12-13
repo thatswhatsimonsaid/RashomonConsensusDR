@@ -1,0 +1,12 @@
+seconds 4233.864
+peak VmHWM:	  225688 kB
+warnings 9
+tau 10
+percentile 0.9
+stress 0.102156384930027
+niter 74
+cap_hit FALSE
+converged TRUE
+cells_at_cap 9
+top_score 0.678468671679198
+min_distinct_pts 4

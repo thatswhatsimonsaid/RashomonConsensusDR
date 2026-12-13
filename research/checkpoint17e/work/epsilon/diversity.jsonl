@@ -1,0 +1,5 @@
+{"tolerance": "eps_0.02", "count": 4, "mean_procrustes": 0.33521572423260393, "mean_neighborhood_overlap": 0.7372097127637502, "mean_distance_disagreement": 0.19871325530279912}
+{"tolerance": "eps_0.05", "count": 6, "mean_procrustes": 0.2906722976088324, "mean_neighborhood_overlap": 0.728675155185762, "mean_distance_disagreement": 0.18137279574945786}
+{"tolerance": "eps_0.1", "count": 14, "mean_procrustes": 0.3780246660327936, "mean_neighborhood_overlap": 0.6601868864600715, "mean_distance_disagreement": 0.23718233946551504}
+{"tolerance": "eps_0.25", "count": 24, "mean_procrustes": 0.3060664972433992, "mean_neighborhood_overlap": 0.5864727099307481, "mean_distance_disagreement": 0.20610988069714165}
+{"tolerance": "eps_infinity", "count": 24, "mean_procrustes": 0.3060664972433992, "mean_neighborhood_overlap": 0.5864727099307481, "mean_distance_disagreement": 0.20610988069714165}

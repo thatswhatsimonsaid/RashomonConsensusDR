@@ -1,0 +1,9 @@
+{
+  "method_applied": "identity",
+  "reason": "one member; the 81-cell grid is not a singleton procedure",
+  "aggregator": "locomds_tuned",
+  "seconds": 0,
+  "cap_hit": false,
+  "converged": true,
+  "cache_hit": false
+}

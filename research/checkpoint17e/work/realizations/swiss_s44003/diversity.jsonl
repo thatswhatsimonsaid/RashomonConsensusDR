@@ -1,0 +1,7 @@
+{"label": "0.005", "count": 3, "mean_procrustes": 0.031207224265605262, "mean_neighborhood_overlap": 0.8837140799542803, "mean_distance_disagreement": 0.02219879910960888}
+{"label": "0.01", "count": 7, "mean_procrustes": 0.14967560692725151, "mean_neighborhood_overlap": 0.8148700965103356, "mean_distance_disagreement": 0.09378283341290088}
+{"label": "0.02", "count": 12, "mean_procrustes": 0.11151675919772755, "mean_neighborhood_overlap": 0.8196057699786709, "mean_distance_disagreement": 0.07090937037479239}
+{"label": "0.05", "count": 15, "mean_procrustes": 0.14048720098796882, "mean_neighborhood_overlap": 0.8090231650375789, "mean_distance_disagreement": 0.09423315727859498}
+{"label": "0.1", "count": 16, "mean_procrustes": 0.1637458245636787, "mean_neighborhood_overlap": 0.7893865678396909, "mean_distance_disagreement": 0.11347976141130785}
+{"label": "0.25", "count": 24, "mean_procrustes": 0.3208353254320616, "mean_neighborhood_overlap": 0.6304729354284542, "mean_distance_disagreement": 0.22853969363457066}
+{"label": "infinity", "count": 24, "mean_procrustes": 0.3208353254320616, "mean_neighborhood_overlap": 0.6304729354284542, "mean_distance_disagreement": 0.22853969363457066}

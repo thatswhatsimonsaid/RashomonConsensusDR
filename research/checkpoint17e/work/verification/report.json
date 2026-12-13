@@ -1,0 +1,26 @@
+[
+  {
+    "method": "locomds_tuned",
+    "subset": "cutoff",
+    "shape": [
+      400,
+      2
+    ],
+    "finite": true,
+    "max_abs_difference": 0.0,
+    "procrustes_rmse": 1.9993469480108783e-16,
+    "checkpoint17d_scores_replaced": false
+  },
+  {
+    "method": "multisne",
+    "subset": "random_02",
+    "shape": [
+      400,
+      2
+    ],
+    "finite": true,
+    "max_abs_difference": 0.0,
+    "procrustes_rmse": 1.2627918806124604e-16,
+    "checkpoint17d_scores_replaced": false
+  }
+]

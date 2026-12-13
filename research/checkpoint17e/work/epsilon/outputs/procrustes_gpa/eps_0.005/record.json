@@ -1,0 +1,10 @@
+{
+  "method_applied": "identity",
+  "reason": "one member",
+  "aggregator": "procrustes_gpa",
+  "seconds": 0,
+  "cap_hit": false,
+  "converged": true,
+  "cache_hit": true,
+  "digest": "2ac1bd6cdc66a6b1e3706d108c57039643befeeb67c9c52ea4264d97b2fdf528"
+}

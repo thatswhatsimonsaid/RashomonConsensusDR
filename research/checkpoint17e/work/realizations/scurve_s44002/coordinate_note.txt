@@ -1,0 +1,1 @@
+curve speed is 1, so arc length differs from t by a shift. Both scores are computed.

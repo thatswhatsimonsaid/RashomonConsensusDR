@@ -1,0 +1,14 @@
+{
+  "method_applied": "procrustes_gpa",
+  "iterations": 9,
+  "delta": 9.132381880222273e-09,
+  "tolerance": 1e-08,
+  "max_iter": 100,
+  "converged": true,
+  "reflections": true,
+  "scale": "each view and the mean have root-mean-square norm 1",
+  "seconds": 0.004289574004360475,
+  "n_members": 15,
+  "cap_hit": false,
+  "cache_hit": false
+}

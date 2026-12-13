@@ -1,0 +1,12 @@
+{
+  "method_applied": "procrustes_oneshot",
+  "iterations": 1,
+  "reference": "first view, because uniform weights leave argmax at index 0",
+  "reflections": true,
+  "scale": "display_align centers each view and divides by its root-mean-square norm",
+  "seconds": 0.001566965991514735,
+  "n_members": 10,
+  "cap_hit": false,
+  "converged": true,
+  "cache_hit": false
+}

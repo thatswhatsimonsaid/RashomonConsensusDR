@@ -1,0 +1,14 @@
+{
+  "seconds": {
+    "0": 15.881541415001266,
+    "1": 7.180167701997561,
+    "2": 7.005037344992161
+  },
+  "n_members": 24,
+  "mode": "ambient",
+  "method_applied": "ambient_refit",
+  "cap_hit": false,
+  "converged": true,
+  "cache_hit": false,
+  "num_workers": 2
+}

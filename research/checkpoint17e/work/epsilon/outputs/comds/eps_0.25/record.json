@@ -1,0 +1,9 @@
+{
+  "source": "checkpoint17d outputs/comds/unrestricted",
+  "method_applied": "comds",
+  "cap_hit": "FALSE",
+  "converged": true,
+  "cache_hit": false,
+  "seconds": "59.287",
+  "niter": "141"
+}

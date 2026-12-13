@@ -1,0 +1,9 @@
+{
+  "source": "checkpoint17d outputs/multisne/unrestricted",
+  "method_applied": "multisne",
+  "cap_hit": false,
+  "converged": true,
+  "cache_hit": true,
+  "seconds": "159.203",
+  "digest": "83f33ee6f907cfe85deddc5db6444f740f4be56e1766b8a7eb154c8a75be5477"
+}

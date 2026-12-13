@@ -1,0 +1,1 @@
+generating coordinates are t and height; arc_length.csv is the integral of sqrt(1+t^2) from pi

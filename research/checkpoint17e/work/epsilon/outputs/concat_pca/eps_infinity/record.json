@@ -1,0 +1,8 @@
+{
+  "source": "checkpoint17d outputs/concat_pca/unrestricted",
+  "method_applied": "concat_pca",
+  "cap_hit": false,
+  "converged": true,
+  "cache_hit": true,
+  "digest": "a61d88c02607199428e585cb5c52703057824048b45a466db665c216f60d6d6d"
+}
