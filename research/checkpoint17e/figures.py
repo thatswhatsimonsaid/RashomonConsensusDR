@@ -38,7 +38,14 @@ def diverging(ax, matrix: pd.DataFrame, title: str) -> None:
     finite = values[np.isfinite(values)]
     span = float(np.max(np.abs(finite))) if len(finite) else 1.0
     span = max(span, 1e-6)
-    image = ax.imshow(values, cmap="RdYlGn", norm=TwoSlopeNorm(vmin=-span, vcenter=0, vmax=span), aspect="auto")
+    cmap = plt.get_cmap("RdYlGn").copy()
+    cmap.set_bad("0.85")
+    image = ax.imshow(
+        np.ma.masked_invalid(values),
+        cmap=cmap,
+        norm=TwoSlopeNorm(vmin=-span, vcenter=0, vmax=span),
+        aspect="auto",
+    )
     ax.set_xticks(range(len(matrix.columns)), matrix.columns, rotation=90, fontsize=7)
     ax.set_yticks(range(len(matrix.index)), matrix.index, fontsize=7)
     ax.set_title(title)
@@ -93,7 +100,9 @@ def performance_heatmap(evaluation: pd.DataFrame, directory: Path) -> None:
     matrix = pd.DataFrame(rows).pivot(index="unit", columns="method", values="value")
     matrix = matrix.reindex(columns=[item for item in AGGREGATORS if item in matrix.columns])
     figure, ax = plt.subplots(figsize=(12, 5))
-    image = ax.imshow(matrix.to_numpy(dtype=float), aspect="auto", cmap="viridis")
+    cmap = plt.get_cmap("viridis").copy()
+    cmap.set_bad("0.85")
+    image = ax.imshow(np.ma.masked_invalid(matrix.to_numpy(dtype=float)), aspect="auto", cmap=cmap)
     ax.set_xticks(range(len(matrix.columns)), matrix.columns, rotation=90, fontsize=7)
     ax.set_yticks(range(len(matrix.index)), matrix.index, fontsize=7)
     ax.set_title("Restricted aggregation, primary metric")
@@ -157,43 +166,77 @@ def paired_points(contrasts: pd.DataFrame, directory: Path) -> None:
     save(figure, directory / "paired_differences.png")
 
 
-def galleries(root: Path, directory: Path) -> None:
+def _gallery_color(directory: Path, n: int) -> np.ndarray:
+    labels = directory / "labels.csv"
+    if labels.exists():
+        return np.loadtxt(labels, delimiter=",")
+    arc = directory / "arc_length.csv"
+    if arc.exists():
+        return np.loadtxt(arc, delimiter=",")
+    latent = directory / "latent_t_height.csv"
+    if latent.exists():
+        return np.loadtxt(latent, delimiter=",")[:, 1]
+    return np.zeros(n)
+
+
+def _one_gallery(output_root: Path, color: np.ndarray, directory: Path, filename: str) -> None:
     from lib import load_embedding
 
+    paths = []
+    for method in AGGREGATORS:
+        folder_name = "metaspec" if method.startswith("metaspec_") else method
+        folder = output_root / folder_name / "rashomon"
+        preferred = {
+            "metaspec_kpca": "kpca.csv",
+            "metaspec_umap": "umap.csv",
+            "sun_refit": "seed_0.npy",
+        }.get(method)
+        names = [preferred] if preferred else []
+        names.extend(["embedding.npy", "embedding.csv", "seed_0.npy", "kpca.csv"])
+        for name in names:
+            if name is None:
+                continue
+            path = folder / name
+            if path.exists():
+                paths.append((method, path))
+                break
+    if not paths:
+        return
+    figure, axes = plt.subplots(2, 6, figsize=(12, 4))
+    for ax, (method, path) in zip(axes.ravel(), paths):
+        embedding = load_embedding(path)
+        ax.scatter(embedding[:, 0], embedding[:, 1], s=3, c=color, cmap="coolwarm", linewidths=0)
+        ax.set_title(method, fontsize=7)
+        ax.set_xticks([])
+        ax.set_yticks([])
+    for ax in axes.ravel()[len(paths):]:
+        ax.axis("off")
+    save(figure, directory / filename)
+
+
+def galleries(root: Path, directory: Path) -> None:
     for realization in sorted((root / "realizations").glob("*")):
-        rashomon = realization / "outputs"
-        if not rashomon.exists():
+        if not (realization / "outputs").exists():
             continue
-        paths = []
-        for method in AGGREGATORS:
-            folder_name = "metaspec" if method.startswith("metaspec_") else method
-            folder = rashomon / folder_name / "rashomon"
-            preferred = {
-                "metaspec_kpca": "kpca.csv",
-                "metaspec_umap": "umap.csv",
-                "sun_refit": "seed_0.npy",
-            }.get(method)
-            names = [preferred] if preferred else []
-            names.extend(["embedding.npy", "embedding.csv", "seed_0.npy", "kpca.csv"])
-            for name in names:
-                if name is None:
-                    continue
-                path = folder / name
-                if path.exists():
-                    paths.append((method, path))
-                    break
-        if not paths:
-            continue
-        figure, axes = plt.subplots(2, 6, figsize=(12, 4))
-        for ax, (method, path) in zip(axes.ravel(), paths):
-            embedding = load_embedding(path)
-            ax.scatter(embedding[:, 0], embedding[:, 1], s=2, c="black")
-            ax.set_title(method, fontsize=7)
-            ax.set_xticks([])
-            ax.set_yticks([])
-        for ax in axes.ravel()[len(paths):]:
-            ax.axis("off")
-        save(figure, directory / f"gallery_{realization.name}.png")
+        sample = np.loadtxt(realization / "X.csv", delimiter=",")
+        _one_gallery(
+            realization / "outputs",
+            _gallery_color(realization, len(sample)),
+            directory,
+            f"gallery_{realization.name}.png",
+        )
+    pilot = root / "pilot"
+    if pilot.exists():
+        for objective_dir in sorted(path for path in pilot.iterdir() if path.is_dir()):
+            if not (objective_dir / "outputs").exists() or not (objective_dir / "X.csv").exists():
+                continue
+            sample = np.loadtxt(objective_dir / "X.csv", delimiter=",")
+            _one_gallery(
+                objective_dir / "outputs",
+                _gallery_color(objective_dir, len(sample)),
+                directory,
+                f"gallery_pilot_{objective_dir.name}.png",
+            )
 
 
 def arc_height(evaluation: pd.DataFrame, directory: Path) -> None:

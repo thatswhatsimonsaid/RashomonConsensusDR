@@ -96,7 +96,8 @@ def main() -> None:
     parser.add_argument("--out", type=Path, required=True)
     args = parser.parse_args()
     evaluation = pd.read_csv(args.evaluation)
-    evaluation = evaluation[evaluation["block"].isin(["realization", "pilot"])]
+    block = evaluation["block"].astype(str)
+    evaluation = evaluation[block.eq("realization") | block.str.startswith("pilot_")]
     rows = []
     for (block, dataset, seed), group in evaluation.groupby(["block", "dataset", "data_seed"]):
         if str(block).startswith("pilot_"):
