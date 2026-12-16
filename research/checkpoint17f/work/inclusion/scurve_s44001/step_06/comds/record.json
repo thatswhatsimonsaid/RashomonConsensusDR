@@ -1,0 +1,5 @@
+{
+  "reused_from": "/agent/repos/RashomonConsensusDR/research/checkpoint17e/work/realizations/scurve_s44001/outputs/comds/rashomon",
+  "method_applied": "comds",
+  "record_txt": "seconds 4.453\npeak VmHWM:\t  496372 kB\nwarnings 0\nstress 0.0163636295533402\nniter 5\ncap_hit FALSE\nconverged TRUE\n"
+}

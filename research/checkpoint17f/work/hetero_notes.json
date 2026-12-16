@@ -1,0 +1,14 @@
+{
+  "x_sha256": "2c88f0e05b4eebd7ff7aa48a571ea6f567f9215b2c3af8ccb9ee0edda31cbb1d",
+  "triplets_sha256": "585ca4a92877b098133569772ff39c9c0a97a73c2565a69cc6088de312c9b8eb",
+  "objectives": [
+    "pacmap",
+    "umap"
+  ],
+  "infonce_in_primary_pool": 0,
+  "omitted": [
+    "Meta-Spec, Sun, and Multi-SNE have no source-weight argument in the drivers used here.",
+    "Concatenation PCA is uniform only.",
+    "InfoNCE is outside the primary pool when membership is unresolved."
+  ]
+}

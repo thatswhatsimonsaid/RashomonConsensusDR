@@ -1,0 +1,77 @@
+{
+  "metaspec_umap_versus_individuals": {
+    "pilot_umap": {
+      "unrestricted": {
+        "metaspec_umap": 0.7555,
+        "above_lowest_native": 1,
+        "above_highest_trust": 1,
+        "above_oracle_individual": 1,
+        "lowest_native_file": "0.01_0.9_1.npy",
+        "lowest_native_balanced": 0.72225,
+        "highest_trust_file": "0_0.9_1.npy",
+        "highest_trust_balanced": 0.723,
+        "oracle_file": "0_0.9_1.npy",
+        "oracle_balanced": 0.723
+      },
+      "rashomon": {
+        "metaspec_umap": 0.754,
+        "above_lowest_native": 1,
+        "above_highest_trust": 1,
+        "above_oracle_individual": 1,
+        "lowest_native_file": "0.01_0.9_1.npy",
+        "lowest_native_balanced": 0.72225,
+        "highest_trust_file": "0_0.9_1.npy",
+        "highest_trust_balanced": 0.723,
+        "oracle_file": "0_0.9_1.npy",
+        "oracle_balanced": 0.723
+      }
+    },
+    "pilot_infonce": {
+      "unrestricted": {
+        "metaspec_umap": 0.757,
+        "above_lowest_native": 1,
+        "above_highest_trust": 1,
+        "above_oracle_individual": 1,
+        "lowest_native_file": "0.01_0.9_2.npy",
+        "lowest_native_balanced": 0.67575,
+        "highest_trust_file": "1_0.9_1.npy",
+        "highest_trust_balanced": 0.71175,
+        "oracle_file": "0.01_0.9_0.npy",
+        "oracle_balanced": 0.721
+      },
+      "rashomon": {
+        "metaspec_umap": 0.73925,
+        "above_lowest_native": 1,
+        "above_highest_trust": 1,
+        "above_oracle_individual": 1,
+        "lowest_native_file": "0.01_0.9_2.npy",
+        "lowest_native_balanced": 0.67575,
+        "highest_trust_file": "1_0.9_1.npy",
+        "highest_trust_balanced": 0.71175,
+        "oracle_file": "0.01_0.9_0.npy",
+        "oracle_balanced": 0.721
+      }
+    }
+  },
+  "comds_archived_eps_0.05": 0.77125,
+  "swiss_comds_restriction": [
+    {
+      "seed": 44001,
+      "restricted_minus_unrestricted": 0.012500000000000067,
+      "restricted": 0.75675,
+      "unrestricted": 0.74425
+    },
+    {
+      "seed": 44002,
+      "restricted_minus_unrestricted": 0.017000000000000015,
+      "restricted": 0.7715,
+      "unrestricted": 0.7545
+    },
+    {
+      "seed": 44003,
+      "restricted_minus_unrestricted": 0.028249999999999997,
+      "restricted": 0.74925,
+      "unrestricted": 0.721
+    }
+  ]
+}

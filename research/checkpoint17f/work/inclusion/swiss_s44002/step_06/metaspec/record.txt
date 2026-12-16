@@ -1,0 +1,7 @@
+seconds 1.837
+peak VmHWM:	  261068 kB
+warnings 0
+products kpca,umap
+seed 44002
+cap_hit FALSE
+converged TRUE

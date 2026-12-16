@@ -1,0 +1,12 @@
+{
+  "view_scale": "centered, root-mean-square norm 1",
+  "pca": "sklearn PCA, full SVD, centers the concatenated matrix again",
+  "explained_variance_ratio": [
+    0.6746859342710769,
+    0.2511450524977916
+  ],
+  "seconds": 0.02348994200292509,
+  "weighting": "uniform",
+  "converged": 1,
+  "cap_hit": 0
+}

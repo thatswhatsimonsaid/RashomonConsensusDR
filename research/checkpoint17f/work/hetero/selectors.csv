@@ -1,0 +1,5 @@
+role,objective,file,balanced,trust
+lowest_native,pacmap,pacmap__0_0.9_1.npy,0.7665,0.9930312093628088
+highest_trust,pacmap,pacmap__0.05_0.9_2.npy,0.75025,0.9942152145643692
+lowest_native,umap,umap__0.01_0.9_1.npy,0.72225,0.9831352405721716
+highest_trust,umap,umap__0_0.9_1.npy,0.723,0.983866710013004

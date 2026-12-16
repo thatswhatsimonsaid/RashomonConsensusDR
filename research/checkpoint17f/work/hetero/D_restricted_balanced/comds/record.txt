@@ -1,0 +1,6 @@
+seconds 9.89
+stress 0.190339121771176
+niter 10
+cap_hit FALSE
+converged TRUE
+weights objective_balanced

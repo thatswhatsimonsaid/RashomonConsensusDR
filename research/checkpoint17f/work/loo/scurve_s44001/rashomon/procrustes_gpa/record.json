@@ -1,0 +1,15 @@
+{
+  "reused_from": "/agent/repos/RashomonConsensusDR/research/checkpoint17e/work/realizations/scurve_s44001/outputs/procrustes_gpa/rashomon",
+  "method_applied": "procrustes_gpa",
+  "iterations": 3,
+  "delta": 5.13369690683685e-10,
+  "tolerance": 1e-08,
+  "max_iter": 100,
+  "converged": 1,
+  "reflections": 1,
+  "scale": "each view and the mean have root-mean-square norm 1",
+  "seconds": 0.0015707369966548868,
+  "n_members": 6,
+  "cap_hit": 0,
+  "cache_hit": 0
+}

@@ -1,0 +1,5 @@
+{
+  "reused_from": "/agent/repos/RashomonConsensusDR/research/checkpoint17e/work/realizations/swiss_s44003/outputs/comds/unrestricted",
+  "method_applied": "comds",
+  "record_txt": "seconds 19.522\npeak VmHWM:\t  861500 kB\nwarnings 0\nstress 0.161597577068526\nniter 47\ncap_hit FALSE\nconverged TRUE\n"
+}

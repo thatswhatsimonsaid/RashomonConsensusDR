@@ -1,0 +1,15 @@
+{
+  "reused_from": "/agent/repos/RashomonConsensusDR/research/checkpoint17e/work/epsilon/outputs/procrustes_gpa/eps_0.1",
+  "method_applied": "procrustes_gpa",
+  "iterations": 12,
+  "delta": 7.650985750557869e-09,
+  "tolerance": 1e-08,
+  "max_iter": 100,
+  "converged": 1,
+  "reflections": 1,
+  "scale": "each view and the mean have root-mean-square norm 1",
+  "seconds": 0.005142904999956954,
+  "n_members": 14,
+  "cap_hit": 0,
+  "cache_hit": 0
+}

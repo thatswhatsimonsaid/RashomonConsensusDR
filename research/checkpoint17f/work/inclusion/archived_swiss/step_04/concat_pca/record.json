@@ -1,0 +1,15 @@
+{
+  "reused_from": "/agent/repos/RashomonConsensusDR/research/checkpoint17e/work/epsilon/outputs/concat_pca/eps_0.02",
+  "method_applied": "concat_pca",
+  "view_scale": "centered, root-mean-square norm 1",
+  "pca": "sklearn PCA, full SVD, centers the concatenated matrix again",
+  "explained_variance_ratio": [
+    0.7070997293700293,
+    0.22148154123377475
+  ],
+  "seconds": 0.0046911329991417006,
+  "n_members": 4,
+  "cap_hit": 0,
+  "converged": 1,
+  "cache_hit": 0
+}

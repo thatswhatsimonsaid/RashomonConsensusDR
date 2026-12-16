@@ -1,0 +1,9 @@
+seconds 38.597
+tau 0.001
+percentile 0.6
+stress 0.271708877508214
+niter 95
+cap_hit FALSE
+converged TRUE
+procedure locomds_held_fixed
+retuned FALSE

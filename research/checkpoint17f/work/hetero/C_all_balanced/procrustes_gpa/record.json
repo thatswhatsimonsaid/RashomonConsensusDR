@@ -1,0 +1,10 @@
+{
+  "method_applied": "procrustes_gpa_weighted",
+  "iterations": 8,
+  "delta": 2.233771516632722e-09,
+  "converged": 1,
+  "cap_hit": 0,
+  "weights": "normalized source weights on the aligned views",
+  "seconds": 0.010463501996127889,
+  "weighting": "objective_balanced"
+}

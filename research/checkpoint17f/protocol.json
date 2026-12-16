@@ -1,0 +1,67 @@
+{
+  "checkpoint": "17F",
+  "parent": "89991d36fd2d378964961777fa0e94a1c6b4af70",
+  "parent_pr": 24,
+  "frozen_before_new_aggregation": true,
+  "no_new_candidate_training": true,
+  "no_new_locomds_grid": true,
+  "no_new_sun_refit": true,
+  "inclusion_pools": [
+    "archived_swiss",
+    "swiss_s44001",
+    "swiss_s44002",
+    "swiss_s44003",
+    "scurve_s44001",
+    "scurve_s44002",
+    "scurve_s44003"
+  ],
+  "inclusion_methods_every_threshold": [
+    "procrustes_gpa",
+    "procrustes_oneshot",
+    "averaged_distance_mds",
+    "concat_pca",
+    "mean_affinity_spectral",
+    "comds",
+    "metaspec"
+  ],
+  "sun_on_inclusion_path": "reuse saved refits only; otherwise unevaluated",
+  "singleton": "embedding-only methods return the member; Sun is not applicable",
+  "loo_pools": ["scurve_s44001", "scurve_s44002"],
+  "loo_python_methods": [
+    "procrustes_gpa",
+    "procrustes_oneshot",
+    "averaged_distance_mds",
+    "concat_pca",
+    "mean_affinity_spectral",
+    "comds"
+  ],
+  "held_fixed_locomds": {
+    "pool": "scurve_s44001",
+    "tau": 0.001,
+    "percentile": 0.6,
+    "itmax": 300,
+    "eps": 1e-6,
+    "weightlam": 0,
+    "min_distinct_pts_rule": "0.01 * n",
+    "retune": false
+  },
+  "loo_delta_sign": "score(without candidate) minus score(full pool); positive means the removed candidate was harmful",
+  "addition_delta_sign": "score(rashomon plus candidate) minus score(rashomon); positive means the added candidate helped",
+  "infonce_reference_seeds": [0, 1, 2, 100, 101, 102, 103, 104, 105, 106, 107, 108, 109, 110, 111, 112, 113, 114, 115, 116],
+  "infonce_cumulative_sizes": [1, 2, 3, 5, 10, 20],
+  "infonce_temperature_for_membership": 0.5,
+  "infonce_stable_if": {
+    "mean_pairwise_jaccard_at_least": 0.8,
+    "cumulative_membership_equal_at": [10, 20],
+    "argmin_same_in_at_least": 16,
+    "n_draws": 20
+  },
+  "hetero_primary_objectives": ["pacmap", "umap"],
+  "hetero_infonce": "included only if the stability rule passes; otherwise reported separately and not loss-restricted",
+  "hetero_observable_selector": "highest ambient trustworthiness within each objective",
+  "hetero_practical_selector": "lowest native loss within each objective",
+  "clock_rules": {
+    "metaspec_skip_rest_of_pool_seconds": 180,
+    "comds_continue_after_slow_fit": true
+  }
+}

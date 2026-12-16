@@ -1,0 +1,8 @@
+{
+  "reused_from": "/agent/repos/RashomonConsensusDR/research/checkpoint17e/work/epsilon/outputs/comds/eps_0.05",
+  "method_applied": "comds",
+  "source": "checkpoint17d outputs/comds/rashomon",
+  "cap_hit": 0,
+  "converged": 1,
+  "cache_hit": 0
+}

@@ -1,0 +1,27 @@
+{
+  "reused_from": "/agent/repos/RashomonConsensusDR/research/checkpoint17e/work/realizations/scurve_s44001/outputs/mean_affinity_spectral/rashomon",
+  "method_applied": "mean_affinity_spectral",
+  "k": 10,
+  "sigma_median_per_view": [
+    1.0354265519916028,
+    1.0606645194172042,
+    1.049962281020663,
+    1.0518797344717519,
+    1.0658769237397006,
+    1.0659589802217821
+  ],
+  "symmetrization": "arithmetic mean of the directed affinity and its transpose",
+  "normalization": "symmetric normalized Laplacian",
+  "components": 1,
+  "isolated_points": 0,
+  "null_eigenvalues": 1,
+  "eigenvalues": [
+    0.001297230641796321,
+    0.004911464513596676
+  ],
+  "seconds": 0.13836748000176158,
+  "n_members": 6,
+  "cap_hit": 0,
+  "converged": 1,
+  "cache_hit": 0
+}

@@ -1,0 +1,13 @@
+{
+  "reused_from": "/agent/repos/RashomonConsensusDR/research/checkpoint17e/work/epsilon/outputs/procrustes_oneshot/eps_0.1",
+  "method_applied": "procrustes_oneshot",
+  "iterations": 1,
+  "reference": "first view, because uniform weights leave argmax at index 0",
+  "reflections": 1,
+  "scale": "display_align centers each view and divides by its root-mean-square norm",
+  "seconds": 0.0016907099998206832,
+  "n_members": 14,
+  "cap_hit": 0,
+  "converged": 1,
+  "cache_hit": 0
+}

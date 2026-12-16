@@ -1,0 +1,12 @@
+{
+  "reused_from": "/agent/repos/RashomonConsensusDR/research/checkpoint17e/work/epsilon/outputs/averaged_distance_mds/eps_0.25",
+  "method_applied": "averaged_distance_mds",
+  "normalization": "each view divided by its mean off-diagonal distance",
+  "weights": "uniform",
+  "embedding": "double centering, negative eigenvalues clipped",
+  "seconds": 0.2806992430050741,
+  "n_members": 24,
+  "cap_hit": 0,
+  "converged": 1,
+  "cache_hit": 0
+}

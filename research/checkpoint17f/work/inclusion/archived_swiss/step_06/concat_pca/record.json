@@ -1,0 +1,8 @@
+{
+  "reused_from": "/agent/repos/RashomonConsensusDR/research/checkpoint17e/work/epsilon/outputs/concat_pca/eps_0.05",
+  "method_applied": "concat_pca",
+  "source": "checkpoint17d outputs/concat_pca/rashomon",
+  "cap_hit": 0,
+  "converged": 1,
+  "cache_hit": 0
+}

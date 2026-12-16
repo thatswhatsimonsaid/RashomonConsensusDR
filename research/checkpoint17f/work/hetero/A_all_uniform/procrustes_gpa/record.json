@@ -1,0 +1,12 @@
+{
+  "iterations": 8,
+  "delta": 2.2337715129991416e-09,
+  "tolerance": 1e-08,
+  "max_iter": 100,
+  "converged": 1,
+  "reflections": 1,
+  "scale": "each view and the mean have root-mean-square norm 1",
+  "seconds": 0.009982739997212775,
+  "weighting": "uniform",
+  "cap_hit": 0
+}
