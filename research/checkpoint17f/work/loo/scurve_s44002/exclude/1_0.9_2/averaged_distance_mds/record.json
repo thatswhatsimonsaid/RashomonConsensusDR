@@ -1,0 +1,10 @@
+{
+  "method_applied": "averaged_distance_mds",
+  "cap_hit": 0,
+  "normalization": "each view divided by its mean off-diagonal distance",
+  "weights": "uniform",
+  "embedding": "double centering, negative eigenvalues clipped",
+  "converged": 1,
+  "seconds": 0.19571633299347013,
+  "n_members": 23
+}

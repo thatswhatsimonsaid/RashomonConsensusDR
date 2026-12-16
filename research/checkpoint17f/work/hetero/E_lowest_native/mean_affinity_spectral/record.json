@@ -1,0 +1,20 @@
+{
+  "k": 10,
+  "sigma_median_per_view": [
+    1.0669965675680568,
+    0.7953274761125018
+  ],
+  "symmetrization": "arithmetic mean of the directed affinity and its transpose",
+  "normalization": "symmetric normalized Laplacian",
+  "components": 1,
+  "isolated_points": 0,
+  "null_eigenvalues": 1,
+  "eigenvalues": [
+    0.0015903069531872072,
+    0.007399155176727513
+  ],
+  "seconds": 0.039783040003385395,
+  "weighting": "uniform",
+  "converged": 1,
+  "cap_hit": 0
+}

@@ -1,0 +1,8 @@
+{
+  "reused_from": "/agent/repos/RashomonConsensusDR/research/checkpoint17e/work/epsilon/outputs/procrustes_oneshot/eps_0.25",
+  "method_applied": "procrustes_oneshot",
+  "source": "checkpoint17d outputs/procrustes_oneshot/unrestricted",
+  "cap_hit": 0,
+  "converged": 1,
+  "cache_hit": 0
+}

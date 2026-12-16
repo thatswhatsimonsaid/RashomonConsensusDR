@@ -1,0 +1,16 @@
+{
+  "threshold_native": 2.1777121301302182,
+  "epsilon_exact": 0.0034729436767987646,
+  "n_retained": 2,
+  "retained_fraction": 0.08333333333333333,
+  "loss_min": 2.1701752337745357,
+  "loss_max": 2.1777121301302182,
+  "weights": [
+    0.1,
+    0.01
+  ],
+  "seeds": [
+    1,
+    2
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "reused_from": "/agent/repos/RashomonConsensusDR/research/checkpoint17e/work/realizations/scurve_s44002/outputs/concat_pca/unrestricted",
+  "method_applied": "concat_pca",
+  "view_scale": "centered, root-mean-square norm 1",
+  "pca": "sklearn PCA, full SVD, centers the concatenated matrix again",
+  "explained_variance_ratio": [
+    0.6901149072055066,
+    0.1915273587730994
+  ],
+  "seconds": 0.005420519009931013,
+  "n_members": 24,
+  "cap_hit": 0,
+  "converged": 1,
+  "cache_hit": 0
+}

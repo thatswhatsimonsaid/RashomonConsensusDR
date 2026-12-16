@@ -1,0 +1,7 @@
+seconds 15.957
+peak VmHWM:	  653156 kB
+warnings 0
+stress 0.0971610027033617
+niter 86
+cap_hit FALSE
+converged TRUE

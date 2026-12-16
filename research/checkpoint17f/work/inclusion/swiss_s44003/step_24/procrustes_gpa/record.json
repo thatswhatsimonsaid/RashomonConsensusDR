@@ -1,0 +1,15 @@
+{
+  "reused_from": "/agent/repos/RashomonConsensusDR/research/checkpoint17e/work/realizations/swiss_s44003/outputs/procrustes_gpa/unrestricted",
+  "method_applied": "procrustes_gpa",
+  "iterations": 9,
+  "delta": 2.580781385690163e-09,
+  "tolerance": 1e-08,
+  "max_iter": 100,
+  "converged": 1,
+  "reflections": 1,
+  "scale": "each view and the mean have root-mean-square norm 1",
+  "seconds": 0.006372389994794503,
+  "n_members": 24,
+  "cap_hit": 0,
+  "cache_hit": 0
+}

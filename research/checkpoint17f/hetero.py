@@ -173,7 +173,12 @@ def main() -> None:
     selected = []
     for objective in objectives:
         block = "realization" if objective == "pacmap" else f"pilot_{objective}"
-        rows = evaluation[(evaluation.block == block) & (evaluation.method == "candidate")]
+        rows = evaluation[
+            (evaluation.block == block)
+            & (evaluation.method == "candidate")
+            & (evaluation.dataset == "swiss")
+            & (evaluation.data_seed == 44001)
+        ]
         lowest = rows.loc[rows.native.idxmin()]
         trusted = rows.loc[rows.ambient_trustworthiness.idxmax()]
         selected.append({"role": "lowest_native", "objective": objective, "file": f"{objective}__{lowest.condition}", "balanced": float(lowest.intrinsic_triplet_balanced), "trust": float(lowest.ambient_trustworthiness)})

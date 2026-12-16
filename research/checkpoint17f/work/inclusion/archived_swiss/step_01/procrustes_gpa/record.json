@@ -1,0 +1,10 @@
+{
+  "reused_from": "/agent/repos/RashomonConsensusDR/research/checkpoint17e/work/epsilon/outputs/procrustes_gpa/eps_0",
+  "method_applied": "identity",
+  "reason": "one member",
+  "aggregator": "procrustes_gpa",
+  "seconds": 0,
+  "cap_hit": 0,
+  "converged": 1,
+  "cache_hit": 0
+}

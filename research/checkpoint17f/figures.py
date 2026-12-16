@@ -77,7 +77,7 @@ def loss_vs_quality() -> None:
 def _inclusion_lines(frame: pd.DataFrame, xcolumn: str, path: str, xlabel: str) -> None:
     methods = ["comds", "procrustes_gpa", "procrustes_oneshot", "averaged_distance_mds", "concat_pca", "mean_affinity_spectral", "metaspec_kpca", "metaspec_umap", "sun_refit"]
     pools = list(dict.fromkeys(frame["pool"]))
-    figure, axes = plt.subplots(2, 4, figsize=(14, 6), sharey=True)
+    figure, axes = plt.subplots(2, 4, figsize=(14, 7), sharey=True)
     for axis, pool in zip(axes.ravel(), pools):
         part = frame[frame.pool.eq(pool)]
         for method in methods:
@@ -93,10 +93,12 @@ def _inclusion_lines(frame: pd.DataFrame, xcolumn: str, path: str, xlabel: str) 
                 axis.plot(x[finite], y[finite], marker="o", ms=3, color=COLORS.get(method, "black"), label=method, lw=1)
         axis.set_title(pool.replace("_", " "), fontsize=8)
         axis.set_xlabel(xlabel, fontsize=8)
+    for axis in axes.ravel()[len(pools):]:
+        axis.set_axis_off()
     handles, labels = axes.ravel()[0].get_legend_handles_labels()
-    figure.legend(handles, labels, loc="upper center", ncol=5, fontsize=7)
-    figure.suptitle("Exploratory inclusion paths. Sun is drawn only where a saved refit exists.", y=1.02)
-    figure.tight_layout()
+    figure.legend(handles, labels, loc="lower center", ncol=5, fontsize=7, bbox_to_anchor=(0.5, -0.08))
+    figure.suptitle("Exploratory inclusion paths. Sun markers are saved refits only.", fontsize=11)
+    figure.tight_layout(rect=(0, 0.06, 1, 0.96))
     save(figure, path)
 
 
@@ -169,27 +171,39 @@ def shared_errors() -> None:
 
 def sun_plot() -> None:
     frame = pd.read_csv(WORK / "sun_graphs.csv")
-    families = ["ambient", "unrestricted", "rashomon", "cutoff", "random"]
-    figure, axes = plt.subplots(1, 2, figsize=(10, 4), sharey=True)
+
+    def family(row: pd.Series) -> str:
+        if row.graph in {"unrestricted", "eps_infinity"}:
+            return "unrestricted"
+        if row.graph in {"rashomon", "eps_0.05"}:
+            return "rashomon"
+        if str(row.graph).startswith("random"):
+            return "random"
+        if row.graph in {"cutoff", "ambient_10nn"}:
+            return "cutoff" if row.graph == "cutoff" else "ambient"
+        return "other"
+
+    frame = frame.copy()
+    frame["family_name"] = frame.apply(family, axis=1)
+    order = ["ambient", "unrestricted", "rashomon", "cutoff", "random"]
+    pools = list(dict.fromkeys(frame["pool"]))
+    figure, axes = plt.subplots(2, 1, figsize=(11, 7), sharex=True)
+    width = 0.15
     for axis, column, title in (
-        (axes[0], "latent_precision_arc", "arc-length neighbor precision"),
-        (axes[1], "latent_precision_height", "height neighbor precision"),
+        (axes[0], "latent_precision_arc", "Latent arc-length neighbor precision"),
+        (axes[1], "latent_precision_height", "Latent height neighbor precision"),
     ):
-        for family in families:
-            part = frame[frame.family.eq(family) | ((family == "unrestricted") & frame.graph.isin(["unrestricted", "eps_infinity"]))]
-            if family == "unrestricted":
-                part = frame[frame.graph.isin(["unrestricted", "eps_infinity"])]
-            elif family == "rashomon":
-                part = frame[frame.graph.isin(["rashomon", "eps_0.05"])]
-            else:
-                part = frame[frame.family.eq(family)]
-            if part.empty:
-                continue
-            axis.scatter(np.arange(len(part)), part[column], s=16, label=family)
-        axis.set_title(title)
-        axis.set_xticks([])
-    axes[0].legend(fontsize=7)
-    figure.suptitle("Saved Sun graphs. Random draws are cardinality-matched to the Rashomon set.")
+        for index, name in enumerate(order):
+            values = []
+            for pool in pools:
+                part = frame[(frame.pool == pool) & (frame.family_name == name)]
+                values.append(float(part[column].mean()) if len(part) else np.nan)
+            axis.bar(np.arange(len(pools)) + index * width, values, width=width, label=name)
+        axis.set_ylabel(title, fontsize=9)
+    axes[1].set_xticks(np.arange(len(pools)) + 2 * width)
+    axes[1].set_xticklabels(pools, rotation=30, ha="right", fontsize=8)
+    axes[0].legend(ncol=5, fontsize=8)
+    figure.suptitle("Saved Sun graphs. Random bars are the mean of the cardinality-matched draws.")
     figure.tight_layout()
     save(figure, "sun_graph_quality.png")
 
@@ -209,7 +223,6 @@ def infonce_plot() -> None:
     axes[1].set_title(summary["decision"], fontsize=8)
     figure.tight_layout()
     save(figure, "infonce_membership.png")
-    del last
 
 
 def hetero_plot() -> None:
@@ -228,6 +241,7 @@ def hetero_plot() -> None:
     axis.set_xticks(np.arange(len(conditions)) + width * 2)
     axis.set_xticklabels(conditions, rotation=30, ha="right", fontsize=8)
     axis.set_ylabel("balanced triplet accuracy")
+    axis.set_ylim(0.60, 0.82)
     axis.legend(fontsize=7, ncol=3)
     axis.set_title("Exploratory heterogeneous pool on Swiss roll seed 44001")
     figure.tight_layout()
@@ -253,7 +267,7 @@ def evidence_plot() -> None:
     image = axis.imshow(masked, cmap="RdYlGn", norm=TwoSlopeNorm(vmin=-0.1, vcenter=0, vmax=0.1), aspect="auto")
     image.cmap.set_bad("0.85")
     axis.set_xticks(range(len(units)))
-    axis.set_xticklabels([f"{dataset[:1]}{seed % 1000}" for dataset, seed in units], fontsize=8)
+    axis.set_xticklabels([f"{dataset[:2]}{seed % 10}" for dataset, seed in units], fontsize=8)
     axis.set_yticks(range(len(methods)))
     axis.set_yticklabels(methods, fontsize=8)
     axis.set_title("Restricted minus unrestricted on the nine independent realizations")

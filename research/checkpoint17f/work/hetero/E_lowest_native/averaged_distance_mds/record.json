@@ -1,0 +1,9 @@
+{
+  "normalization": "each view divided by its mean off-diagonal distance",
+  "weights": "uniform",
+  "embedding": "double centering, negative eigenvalues clipped",
+  "seconds": 0.0240887819963973,
+  "weighting": "uniform",
+  "converged": 1,
+  "cap_hit": 0
+}

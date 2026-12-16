@@ -1,0 +1,15 @@
+{
+  "reused_from": "/agent/repos/RashomonConsensusDR/research/checkpoint17e/work/realizations/swiss_s44001/outputs/concat_pca/rashomon",
+  "method_applied": "concat_pca",
+  "view_scale": "centered, root-mean-square norm 1",
+  "pca": "sklearn PCA, full SVD, centers the concatenated matrix again",
+  "explained_variance_ratio": [
+    0.7347928959241745,
+    0.23513112067480116
+  ],
+  "seconds": 0.005394360996433534,
+  "n_members": 15,
+  "cap_hit": 0,
+  "converged": 1,
+  "cache_hit": 0
+}

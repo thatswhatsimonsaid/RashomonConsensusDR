@@ -1,0 +1,1203 @@
+2026-12-15T23:07:11Z unified rows 2852; archived CoMDS eps 0.05 = 0.77125
+2026-12-15T23:07:14Z geometry archived_swiss
+2026-12-15T23:07:15Z geometry swiss_s44001
+2026-12-15T23:07:16Z geometry swiss_s44002
+2026-12-15T23:07:17Z geometry swiss_s44003
+2026-12-15T23:07:18Z geometry scurve_s44001
+2026-12-15T23:07:18Z geometry scurve_s44002
+2026-12-15T23:07:19Z geometry scurve_s44003
+2026-12-15T23:07:19Z geometry rows 21 restriction comparisons 156
+2026-12-15T23:07:21Z sun graphs archived_swiss 18 refined graphs
+2026-12-15T23:07:21Z sun graphs swiss_s44001 13 refined graphs
+2026-12-15T23:07:21Z sun graphs swiss_s44002 13 refined graphs
+2026-12-15T23:07:21Z sun graphs swiss_s44003 13 refined graphs
+2026-12-15T23:07:22Z sun graphs scurve_s44001 13 refined graphs
+2026-12-15T23:07:22Z sun graphs scurve_s44002 13 refined graphs
+2026-12-15T23:07:22Z sun graphs scurve_s44003 13 refined graphs
+2026-12-15T23:07:22Z sun graph rows 103
+2026-12-15T23:08:23Z skip unify.py
+2026-12-15T23:08:23Z skip geometry.py
+2026-12-15T23:08:23Z skip sun_graphs.py
+2026-12-15T23:08:23Z start infonce_stability.py
+2026-12-15T23:08:26Z infonce pairs seed 100 in 0.1s
+2026-12-15T23:08:26Z infonce pairs seed 101 in 0.1s
+2026-12-15T23:08:27Z infonce pairs seed 102 in 0.1s
+2026-12-15T23:08:27Z infonce pairs seed 103 in 0.1s
+2026-12-15T23:08:27Z infonce pairs seed 104 in 0.1s
+2026-12-15T23:08:27Z infonce pairs seed 105 in 0.1s
+2026-12-15T23:08:27Z infonce pairs seed 106 in 0.1s
+2026-12-15T23:08:27Z infonce pairs seed 107 in 0.1s
+2026-12-15T23:08:27Z infonce pairs seed 108 in 0.1s
+2026-12-15T23:08:27Z infonce pairs seed 109 in 0.1s
+2026-12-15T23:08:27Z infonce pairs seed 110 in 0.1s
+2026-12-15T23:08:27Z infonce pairs seed 111 in 0.1s
+2026-12-15T23:08:27Z infonce pairs seed 112 in 0.1s
+2026-12-15T23:08:27Z infonce pairs seed 113 in 0.1s
+2026-12-15T23:08:27Z infonce pairs seed 114 in 0.1s
+2026-12-15T23:08:28Z infonce pairs seed 115 in 0.1s
+2026-12-15T23:08:28Z infonce pairs seed 116 in 0.1s
+2026-12-15T23:08:28Z infonce scored reference 0
+2026-12-15T23:08:28Z infonce scored reference 1
+2026-12-15T23:08:28Z infonce scored reference 2
+2026-12-15T23:08:28Z infonce scored reference 100
+2026-12-15T23:08:28Z infonce scored reference 101
+2026-12-15T23:08:28Z infonce scored reference 102
+2026-12-15T23:08:28Z infonce scored reference 103
+2026-12-15T23:08:28Z infonce scored reference 104
+2026-12-15T23:08:28Z infonce scored reference 105
+2026-12-15T23:08:28Z infonce scored reference 106
+2026-12-15T23:08:28Z infonce scored reference 107
+2026-12-15T23:08:28Z infonce scored reference 108
+2026-12-15T23:08:28Z infonce scored reference 109
+2026-12-15T23:08:28Z infonce scored reference 110
+2026-12-15T23:08:28Z infonce scored reference 111
+2026-12-15T23:08:28Z infonce scored reference 112
+2026-12-15T23:08:28Z infonce scored reference 113
+2026-12-15T23:08:28Z infonce scored reference 114
+2026-12-15T23:08:28Z infonce scored reference 115
+2026-12-15T23:08:28Z infonce scored reference 116
+2026-12-15T23:08:28Z InfoNCE remains unresolved for loss-restriction comparisons. jaccard 0.625 argmin 9/20
+2026-12-15T23:08:28Z done infonce_stability.py
+2026-12-15T23:08:28Z start inclusion.py
+2026-12-15T23:08:35Z archived_swiss step 2 procrustes_gpa fit n=2
+2026-12-15T23:08:35Z archived_swiss step 2 procrustes_oneshot fit n=2
+2026-12-15T23:08:35Z archived_swiss step 2 averaged_distance_mds fit n=2
+2026-12-15T23:08:35Z archived_swiss step 2 concat_pca fit n=2
+2026-12-15T23:08:35Z archived_swiss step 2 mean_affinity_spectral fit n=2
+2026-12-15T23:08:48Z archived_swiss step 2 comds fit n=2
+2026-12-15T23:08:51Z archived_swiss step 2 metaspec fit n=2
+2026-12-15T23:08:51Z archived_swiss step 3 procrustes_gpa fit n=3
+2026-12-15T23:08:51Z archived_swiss step 3 procrustes_oneshot fit n=3
+2026-12-15T23:08:51Z archived_swiss step 3 averaged_distance_mds fit n=3
+2026-12-15T23:08:51Z archived_swiss step 3 concat_pca fit n=3
+2026-12-15T23:08:51Z archived_swiss step 3 mean_affinity_spectral fit n=3
+2026-12-15T23:09:08Z archived_swiss step 3 comds fit n=3
+2026-12-15T23:09:11Z archived_swiss step 3 metaspec fit n=3
+2026-12-15T23:09:11Z archived_swiss step 5 procrustes_gpa fit n=5
+2026-12-15T23:09:11Z archived_swiss step 5 procrustes_oneshot fit n=5
+2026-12-15T23:09:11Z archived_swiss step 5 averaged_distance_mds fit n=5
+2026-12-15T23:09:11Z archived_swiss step 5 concat_pca fit n=5
+2026-12-15T23:09:11Z archived_swiss step 5 mean_affinity_spectral fit n=5
+2026-12-15T23:09:42Z archived_swiss step 5 comds fit n=5
+2026-12-15T23:09:44Z archived_swiss step 5 metaspec fit n=5
+2026-12-15T23:09:44Z archived_swiss step 7 procrustes_gpa fit n=7
+2026-12-15T23:09:44Z archived_swiss step 7 procrustes_oneshot fit n=7
+2026-12-15T23:09:44Z archived_swiss step 7 averaged_distance_mds fit n=7
+2026-12-15T23:09:44Z archived_swiss step 7 concat_pca fit n=7
+2026-12-15T23:09:45Z archived_swiss step 7 mean_affinity_spectral fit n=7
+2026-12-15T23:10:01Z archived_swiss step 7 comds fit n=7
+2026-12-15T23:10:03Z archived_swiss step 7 metaspec fit n=7
+2026-12-15T23:10:03Z archived_swiss step 8 procrustes_gpa fit n=8
+2026-12-15T23:10:03Z archived_swiss step 8 procrustes_oneshot fit n=8
+2026-12-15T23:10:03Z archived_swiss step 8 averaged_distance_mds fit n=8
+2026-12-15T23:10:03Z archived_swiss step 8 concat_pca fit n=8
+2026-12-15T23:10:04Z archived_swiss step 8 mean_affinity_spectral fit n=8
+2026-12-15T23:10:23Z archived_swiss step 8 comds fit n=8
+2026-12-15T23:10:26Z archived_swiss step 8 metaspec fit n=8
+2026-12-15T23:10:26Z archived_swiss step 9 procrustes_gpa fit n=9
+2026-12-15T23:10:26Z archived_swiss step 9 procrustes_oneshot fit n=9
+2026-12-15T23:10:26Z archived_swiss step 9 averaged_distance_mds fit n=9
+2026-12-15T23:10:26Z archived_swiss step 9 concat_pca fit n=9
+2026-12-15T23:10:26Z archived_swiss step 9 mean_affinity_spectral fit n=9
+2026-12-15T23:10:41Z archived_swiss step 9 comds fit n=9
+2026-12-15T23:10:44Z archived_swiss step 9 metaspec fit n=9
+2026-12-15T23:10:44Z archived_swiss step 10 procrustes_gpa fit n=10
+2026-12-15T23:10:44Z archived_swiss step 10 procrustes_oneshot fit n=10
+2026-12-15T23:10:44Z archived_swiss step 10 averaged_distance_mds fit n=10
+2026-12-15T23:10:44Z archived_swiss step 10 concat_pca fit n=10
+2026-12-15T23:10:44Z archived_swiss step 10 mean_affinity_spectral fit n=10
+2026-12-15T23:11:00Z archived_swiss step 10 comds fit n=10
+2026-12-15T23:11:03Z archived_swiss step 10 metaspec fit n=10
+2026-12-15T23:11:03Z archived_swiss step 11 procrustes_gpa fit n=11
+2026-12-15T23:11:03Z archived_swiss step 11 procrustes_oneshot fit n=11
+2026-12-15T23:11:03Z archived_swiss step 11 averaged_distance_mds fit n=11
+2026-12-15T23:11:03Z archived_swiss step 11 concat_pca fit n=11
+2026-12-15T23:11:04Z archived_swiss step 11 mean_affinity_spectral fit n=11
+2026-12-15T23:11:20Z archived_swiss step 11 comds fit n=11
+2026-12-15T23:11:23Z archived_swiss step 11 metaspec fit n=11
+2026-12-15T23:11:23Z archived_swiss step 12 procrustes_gpa fit n=12
+2026-12-15T23:11:23Z archived_swiss step 12 procrustes_oneshot fit n=12
+2026-12-15T23:11:23Z archived_swiss step 12 averaged_distance_mds fit n=12
+2026-12-15T23:11:23Z archived_swiss step 12 concat_pca fit n=12
+2026-12-15T23:11:23Z archived_swiss step 12 mean_affinity_spectral fit n=12
+2026-12-15T23:11:39Z archived_swiss step 12 comds fit n=12
+2026-12-15T23:11:42Z archived_swiss step 12 metaspec fit n=12
+2026-12-15T23:11:42Z archived_swiss step 13 procrustes_gpa fit n=13
+2026-12-15T23:11:42Z archived_swiss step 13 procrustes_oneshot fit n=13
+2026-12-15T23:11:42Z archived_swiss step 13 averaged_distance_mds fit n=13
+2026-12-15T23:11:42Z archived_swiss step 13 concat_pca fit n=13
+2026-12-15T23:11:42Z archived_swiss step 13 mean_affinity_spectral fit n=13
+2026-12-15T23:12:01Z archived_swiss step 13 comds fit n=13
+2026-12-15T23:12:04Z archived_swiss step 13 metaspec fit n=13
+2026-12-15T23:12:04Z archived_swiss step 15 procrustes_gpa fit n=15
+2026-12-15T23:12:04Z archived_swiss step 15 procrustes_oneshot fit n=15
+2026-12-15T23:12:04Z archived_swiss step 15 averaged_distance_mds fit n=15
+2026-12-15T23:12:04Z archived_swiss step 15 concat_pca fit n=15
+2026-12-15T23:12:05Z archived_swiss step 15 mean_affinity_spectral fit n=15
+2026-12-15T23:12:23Z archived_swiss step 15 comds fit n=15
+2026-12-15T23:12:27Z archived_swiss step 15 metaspec fit n=15
+2026-12-15T23:12:27Z archived_swiss step 16 procrustes_gpa fit n=16
+2026-12-15T23:12:27Z archived_swiss step 16 procrustes_oneshot fit n=16
+2026-12-15T23:12:27Z archived_swiss step 16 averaged_distance_mds fit n=16
+2026-12-15T23:12:27Z archived_swiss step 16 concat_pca fit n=16
+2026-12-15T23:12:27Z archived_swiss step 16 mean_affinity_spectral fit n=16
+2026-12-15T23:12:47Z archived_swiss step 16 comds fit n=16
+2026-12-15T23:12:50Z archived_swiss step 16 metaspec fit n=16
+2026-12-15T23:12:50Z archived_swiss step 17 procrustes_gpa fit n=17
+2026-12-15T23:12:50Z archived_swiss step 17 procrustes_oneshot fit n=17
+2026-12-15T23:12:50Z archived_swiss step 17 averaged_distance_mds fit n=17
+2026-12-15T23:12:51Z archived_swiss step 17 concat_pca fit n=17
+2026-12-15T23:12:51Z archived_swiss step 17 mean_affinity_spectral fit n=17
+2026-12-15T23:13:14Z archived_swiss step 17 comds fit n=17
+2026-12-15T23:13:17Z archived_swiss step 17 metaspec fit n=17
+2026-12-15T23:13:17Z archived_swiss step 18 procrustes_gpa fit n=18
+2026-12-15T23:13:17Z archived_swiss step 18 procrustes_oneshot fit n=18
+2026-12-15T23:13:18Z archived_swiss step 18 averaged_distance_mds fit n=18
+2026-12-15T23:13:18Z archived_swiss step 18 concat_pca fit n=18
+2026-12-15T23:13:18Z archived_swiss step 18 mean_affinity_spectral fit n=18
+2026-12-15T23:13:39Z archived_swiss step 18 comds fit n=18
+2026-12-15T23:13:42Z archived_swiss step 18 metaspec fit n=18
+2026-12-15T23:13:42Z archived_swiss step 19 procrustes_gpa fit n=19
+2026-12-15T23:13:42Z archived_swiss step 19 procrustes_oneshot fit n=19
+2026-12-15T23:13:43Z archived_swiss step 19 averaged_distance_mds fit n=19
+2026-12-15T23:13:43Z archived_swiss step 19 concat_pca fit n=19
+2026-12-15T23:13:43Z archived_swiss step 19 mean_affinity_spectral fit n=19
+2026-12-15T23:14:07Z archived_swiss step 19 comds fit n=19
+2026-12-15T23:14:10Z archived_swiss step 19 metaspec fit n=19
+2026-12-15T23:14:11Z archived_swiss step 20 procrustes_gpa fit n=20
+2026-12-15T23:14:11Z archived_swiss step 20 procrustes_oneshot fit n=20
+2026-12-15T23:14:11Z archived_swiss step 20 averaged_distance_mds fit n=20
+2026-12-15T23:14:11Z archived_swiss step 20 concat_pca fit n=20
+2026-12-15T23:14:11Z archived_swiss step 20 mean_affinity_spectral fit n=20
+2026-12-15T23:14:38Z archived_swiss step 20 comds fit n=20
+2026-12-15T23:14:42Z archived_swiss step 20 metaspec fit n=20
+2026-12-15T23:14:42Z archived_swiss step 21 procrustes_gpa fit n=21
+2026-12-15T23:14:42Z archived_swiss step 21 procrustes_oneshot fit n=21
+2026-12-15T23:14:42Z archived_swiss step 21 averaged_distance_mds fit n=21
+2026-12-15T23:14:42Z archived_swiss step 21 concat_pca fit n=21
+2026-12-15T23:14:43Z archived_swiss step 21 mean_affinity_spectral fit n=21
+2026-12-15T23:15:11Z archived_swiss step 21 comds fit n=21
+2026-12-15T23:15:16Z archived_swiss step 21 metaspec fit n=21
+2026-12-15T23:15:16Z archived_swiss step 22 procrustes_gpa fit n=22
+2026-12-15T23:15:16Z archived_swiss step 22 procrustes_oneshot fit n=22
+2026-12-15T23:15:16Z archived_swiss step 22 averaged_distance_mds fit n=22
+2026-12-15T23:15:16Z archived_swiss step 22 concat_pca fit n=22
+2026-12-15T23:15:16Z archived_swiss step 22 mean_affinity_spectral fit n=22
+2026-12-15T23:15:49Z archived_swiss step 22 comds fit n=22
+2026-12-15T23:15:53Z archived_swiss step 22 metaspec fit n=22
+2026-12-15T23:15:53Z archived_swiss step 23 procrustes_gpa fit n=23
+2026-12-15T23:15:53Z archived_swiss step 23 procrustes_oneshot fit n=23
+2026-12-15T23:15:54Z archived_swiss step 23 averaged_distance_mds fit n=23
+2026-12-15T23:15:54Z archived_swiss step 23 concat_pca fit n=23
+2026-12-15T23:15:54Z archived_swiss step 23 mean_affinity_spectral fit n=23
+2026-12-15T23:16:32Z archived_swiss step 23 comds fit n=23
+2026-12-15T23:16:37Z archived_swiss step 23 metaspec fit n=23
+2026-12-15T23:17:04Z inclusion scored archived_swiss
+2026-12-15T23:17:09Z swiss_s44001 step 2 procrustes_gpa fit n=2
+2026-12-15T23:17:09Z swiss_s44001 step 2 procrustes_oneshot fit n=2
+2026-12-15T23:17:09Z swiss_s44001 step 2 averaged_distance_mds fit n=2
+2026-12-15T23:17:09Z swiss_s44001 step 2 concat_pca fit n=2
+2026-12-15T23:17:09Z swiss_s44001 step 2 mean_affinity_spectral fit n=2
+2026-12-15T23:17:12Z swiss_s44001 step 2 comds fit n=2
+2026-12-15T23:17:15Z swiss_s44001 step 2 metaspec fit n=2
+2026-12-15T23:17:15Z swiss_s44001 step 3 procrustes_gpa fit n=3
+2026-12-15T23:17:15Z swiss_s44001 step 3 procrustes_oneshot fit n=3
+2026-12-15T23:17:15Z swiss_s44001 step 3 averaged_distance_mds fit n=3
+2026-12-15T23:17:15Z swiss_s44001 step 3 concat_pca fit n=3
+2026-12-15T23:17:15Z swiss_s44001 step 3 mean_affinity_spectral fit n=3
+2026-12-15T23:17:19Z swiss_s44001 step 3 comds fit n=3
+2026-12-15T23:17:21Z swiss_s44001 step 3 metaspec fit n=3
+2026-12-15T23:17:21Z swiss_s44001 step 4 procrustes_gpa fit n=4
+2026-12-15T23:17:21Z swiss_s44001 step 4 procrustes_oneshot fit n=4
+2026-12-15T23:17:21Z swiss_s44001 step 4 averaged_distance_mds fit n=4
+2026-12-15T23:17:21Z swiss_s44001 step 4 concat_pca fit n=4
+2026-12-15T23:17:21Z swiss_s44001 step 4 mean_affinity_spectral fit n=4
+2026-12-15T23:17:26Z swiss_s44001 step 4 comds fit n=4
+2026-12-15T23:17:28Z swiss_s44001 step 4 metaspec fit n=4
+2026-12-15T23:17:28Z swiss_s44001 step 5 procrustes_gpa fit n=5
+2026-12-15T23:17:28Z swiss_s44001 step 5 procrustes_oneshot fit n=5
+2026-12-15T23:17:28Z swiss_s44001 step 5 averaged_distance_mds fit n=5
+2026-12-15T23:17:28Z swiss_s44001 step 5 concat_pca fit n=5
+2026-12-15T23:17:28Z swiss_s44001 step 5 mean_affinity_spectral fit n=5
+2026-12-15T23:17:32Z swiss_s44001 step 5 comds fit n=5
+2026-12-15T23:17:35Z swiss_s44001 step 5 metaspec fit n=5
+2026-12-15T23:17:35Z swiss_s44001 step 6 procrustes_gpa fit n=6
+2026-12-15T23:17:35Z swiss_s44001 step 6 procrustes_oneshot fit n=6
+2026-12-15T23:17:35Z swiss_s44001 step 6 averaged_distance_mds fit n=6
+2026-12-15T23:17:35Z swiss_s44001 step 6 concat_pca fit n=6
+2026-12-15T23:17:35Z swiss_s44001 step 6 mean_affinity_spectral fit n=6
+2026-12-15T23:17:39Z swiss_s44001 step 6 comds fit n=6
+2026-12-15T23:17:42Z swiss_s44001 step 6 metaspec fit n=6
+2026-12-15T23:17:42Z swiss_s44001 step 7 procrustes_gpa fit n=7
+2026-12-15T23:17:42Z swiss_s44001 step 7 procrustes_oneshot fit n=7
+2026-12-15T23:17:42Z swiss_s44001 step 7 averaged_distance_mds fit n=7
+2026-12-15T23:17:42Z swiss_s44001 step 7 concat_pca fit n=7
+2026-12-15T23:17:42Z swiss_s44001 step 7 mean_affinity_spectral fit n=7
+2026-12-15T23:17:46Z swiss_s44001 step 7 comds fit n=7
+2026-12-15T23:17:49Z swiss_s44001 step 7 metaspec fit n=7
+2026-12-15T23:17:49Z swiss_s44001 step 8 procrustes_gpa fit n=8
+2026-12-15T23:17:49Z swiss_s44001 step 8 procrustes_oneshot fit n=8
+2026-12-15T23:17:49Z swiss_s44001 step 8 averaged_distance_mds fit n=8
+2026-12-15T23:17:49Z swiss_s44001 step 8 concat_pca fit n=8
+2026-12-15T23:17:49Z swiss_s44001 step 8 mean_affinity_spectral fit n=8
+2026-12-15T23:17:55Z swiss_s44001 step 8 comds fit n=8
+2026-12-15T23:17:58Z swiss_s44001 step 8 metaspec fit n=8
+2026-12-15T23:17:58Z swiss_s44001 step 9 procrustes_gpa fit n=9
+2026-12-15T23:17:58Z swiss_s44001 step 9 procrustes_oneshot fit n=9
+2026-12-15T23:17:58Z swiss_s44001 step 9 averaged_distance_mds fit n=9
+2026-12-15T23:17:58Z swiss_s44001 step 9 concat_pca fit n=9
+2026-12-15T23:17:58Z swiss_s44001 step 9 mean_affinity_spectral fit n=9
+2026-12-15T23:18:04Z swiss_s44001 step 9 comds fit n=9
+2026-12-15T23:18:07Z swiss_s44001 step 9 metaspec fit n=9
+2026-12-15T23:18:07Z swiss_s44001 step 10 procrustes_gpa fit n=10
+2026-12-15T23:18:07Z swiss_s44001 step 10 procrustes_oneshot fit n=10
+2026-12-15T23:18:07Z swiss_s44001 step 10 averaged_distance_mds fit n=10
+2026-12-15T23:18:07Z swiss_s44001 step 10 concat_pca fit n=10
+2026-12-15T23:18:07Z swiss_s44001 step 10 mean_affinity_spectral fit n=10
+2026-12-15T23:18:14Z swiss_s44001 step 10 comds fit n=10
+2026-12-15T23:18:16Z swiss_s44001 step 10 metaspec fit n=10
+2026-12-15T23:18:16Z swiss_s44001 step 11 procrustes_gpa fit n=11
+2026-12-15T23:18:16Z swiss_s44001 step 11 procrustes_oneshot fit n=11
+2026-12-15T23:18:16Z swiss_s44001 step 11 averaged_distance_mds fit n=11
+2026-12-15T23:18:16Z swiss_s44001 step 11 concat_pca fit n=11
+2026-12-15T23:18:17Z swiss_s44001 step 11 mean_affinity_spectral fit n=11
+2026-12-15T23:18:23Z swiss_s44001 step 11 comds fit n=11
+2026-12-15T23:18:26Z swiss_s44001 step 11 metaspec fit n=11
+2026-12-15T23:18:26Z swiss_s44001 step 12 procrustes_gpa fit n=12
+2026-12-15T23:18:26Z swiss_s44001 step 12 procrustes_oneshot fit n=12
+2026-12-15T23:18:26Z swiss_s44001 step 12 averaged_distance_mds fit n=12
+2026-12-15T23:18:26Z swiss_s44001 step 12 concat_pca fit n=12
+2026-12-15T23:18:26Z swiss_s44001 step 12 mean_affinity_spectral fit n=12
+2026-12-15T23:18:33Z swiss_s44001 step 12 comds fit n=12
+2026-12-15T23:18:36Z swiss_s44001 step 12 metaspec fit n=12
+2026-12-15T23:18:36Z swiss_s44001 step 13 procrustes_gpa fit n=13
+2026-12-15T23:18:36Z swiss_s44001 step 13 procrustes_oneshot fit n=13
+2026-12-15T23:18:36Z swiss_s44001 step 13 averaged_distance_mds fit n=13
+2026-12-15T23:18:36Z swiss_s44001 step 13 concat_pca fit n=13
+2026-12-15T23:18:36Z swiss_s44001 step 13 mean_affinity_spectral fit n=13
+2026-12-15T23:19:41Z swiss_s44001 step 13 comds fit n=13
+2026-12-15T23:19:44Z swiss_s44001 step 13 metaspec fit n=13
+2026-12-15T23:19:44Z swiss_s44001 step 14 procrustes_gpa fit n=14
+2026-12-15T23:19:44Z swiss_s44001 step 14 procrustes_oneshot fit n=14
+2026-12-15T23:19:44Z swiss_s44001 step 14 averaged_distance_mds fit n=14
+2026-12-15T23:19:44Z swiss_s44001 step 14 concat_pca fit n=14
+2026-12-15T23:19:44Z swiss_s44001 step 14 mean_affinity_spectral fit n=14
+2026-12-15T23:20:38Z swiss_s44001 step 14 comds fit n=14
+2026-12-15T23:20:41Z swiss_s44001 step 14 metaspec fit n=14
+2026-12-15T23:20:41Z swiss_s44001 step 16 procrustes_gpa fit n=16
+2026-12-15T23:20:41Z swiss_s44001 step 16 procrustes_oneshot fit n=16
+2026-12-15T23:20:41Z swiss_s44001 step 16 averaged_distance_mds fit n=16
+2026-12-15T23:20:41Z swiss_s44001 step 16 concat_pca fit n=16
+2026-12-15T23:20:42Z swiss_s44001 step 16 mean_affinity_spectral fit n=16
+2026-12-15T23:21:21Z swiss_s44001 step 16 comds fit n=16
+2026-12-15T23:21:24Z swiss_s44001 step 16 metaspec fit n=16
+2026-12-15T23:21:24Z swiss_s44001 step 17 procrustes_gpa fit n=17
+2026-12-15T23:21:24Z swiss_s44001 step 17 procrustes_oneshot fit n=17
+2026-12-15T23:21:24Z swiss_s44001 step 17 averaged_distance_mds fit n=17
+2026-12-15T23:21:25Z swiss_s44001 step 17 concat_pca fit n=17
+2026-12-15T23:21:25Z swiss_s44001 step 17 mean_affinity_spectral fit n=17
+2026-12-15T23:22:04Z swiss_s44001 step 17 comds fit n=17
+2026-12-15T23:22:08Z swiss_s44001 step 17 metaspec fit n=17
+2026-12-15T23:22:08Z swiss_s44001 step 18 procrustes_gpa fit n=18
+2026-12-15T23:22:08Z swiss_s44001 step 18 procrustes_oneshot fit n=18
+2026-12-15T23:22:08Z swiss_s44001 step 18 averaged_distance_mds fit n=18
+2026-12-15T23:22:08Z swiss_s44001 step 18 concat_pca fit n=18
+2026-12-15T23:22:09Z swiss_s44001 step 18 mean_affinity_spectral fit n=18
+2026-12-15T23:22:40Z swiss_s44001 step 18 comds fit n=18
+2026-12-15T23:22:44Z swiss_s44001 step 18 metaspec fit n=18
+2026-12-15T23:22:44Z swiss_s44001 step 19 procrustes_gpa fit n=19
+2026-12-15T23:22:44Z swiss_s44001 step 19 procrustes_oneshot fit n=19
+2026-12-15T23:22:44Z swiss_s44001 step 19 averaged_distance_mds fit n=19
+2026-12-15T23:22:44Z swiss_s44001 step 19 concat_pca fit n=19
+2026-12-15T23:22:45Z swiss_s44001 step 19 mean_affinity_spectral fit n=19
+2026-12-15T23:23:13Z swiss_s44001 step 19 comds fit n=19
+2026-12-15T23:23:17Z swiss_s44001 step 19 metaspec fit n=19
+2026-12-15T23:23:17Z swiss_s44001 step 20 procrustes_gpa fit n=20
+2026-12-15T23:23:17Z swiss_s44001 step 20 procrustes_oneshot fit n=20
+2026-12-15T23:23:17Z swiss_s44001 step 20 averaged_distance_mds fit n=20
+2026-12-15T23:23:17Z swiss_s44001 step 20 concat_pca fit n=20
+2026-12-15T23:23:18Z swiss_s44001 step 20 mean_affinity_spectral fit n=20
+2026-12-15T23:23:47Z swiss_s44001 step 20 comds fit n=20
+2026-12-15T23:23:51Z swiss_s44001 step 20 metaspec fit n=20
+2026-12-15T23:23:51Z swiss_s44001 step 21 procrustes_gpa fit n=21
+2026-12-15T23:23:51Z swiss_s44001 step 21 procrustes_oneshot fit n=21
+2026-12-15T23:23:51Z swiss_s44001 step 21 averaged_distance_mds fit n=21
+2026-12-15T23:23:51Z swiss_s44001 step 21 concat_pca fit n=21
+2026-12-15T23:23:52Z swiss_s44001 step 21 mean_affinity_spectral fit n=21
+2026-12-15T23:24:20Z swiss_s44001 step 21 comds fit n=21
+2026-12-15T23:24:24Z swiss_s44001 step 21 metaspec fit n=21
+2026-12-15T23:24:24Z swiss_s44001 step 22 procrustes_gpa fit n=22
+2026-12-15T23:24:24Z swiss_s44001 step 22 procrustes_oneshot fit n=22
+2026-12-15T23:24:25Z swiss_s44001 step 22 averaged_distance_mds fit n=22
+2026-12-15T23:24:25Z swiss_s44001 step 22 concat_pca fit n=22
+2026-12-15T23:24:25Z swiss_s44001 step 22 mean_affinity_spectral fit n=22
+2026-12-15T23:24:54Z swiss_s44001 step 22 comds fit n=22
+2026-12-15T23:24:59Z swiss_s44001 step 22 metaspec fit n=22
+2026-12-15T23:24:59Z swiss_s44001 step 23 procrustes_gpa fit n=23
+2026-12-15T23:24:59Z swiss_s44001 step 23 procrustes_oneshot fit n=23
+2026-12-15T23:24:59Z swiss_s44001 step 23 averaged_distance_mds fit n=23
+2026-12-15T23:24:59Z swiss_s44001 step 23 concat_pca fit n=23
+2026-12-15T23:24:59Z swiss_s44001 step 23 mean_affinity_spectral fit n=23
+2026-12-15T23:25:29Z swiss_s44001 step 23 comds fit n=23
+2026-12-15T23:25:33Z swiss_s44001 step 23 metaspec fit n=23
+2026-12-15T23:26:00Z inclusion scored swiss_s44001
+2026-12-15T23:26:05Z swiss_s44002 step 2 procrustes_gpa fit n=2
+2026-12-15T23:26:05Z swiss_s44002 step 2 procrustes_oneshot fit n=2
+2026-12-15T23:26:05Z swiss_s44002 step 2 averaged_distance_mds fit n=2
+2026-12-15T23:26:05Z swiss_s44002 step 2 concat_pca fit n=2
+2026-12-15T23:26:05Z swiss_s44002 step 2 mean_affinity_spectral fit n=2
+2026-12-15T23:26:08Z swiss_s44002 step 2 comds fit n=2
+2026-12-15T23:26:11Z swiss_s44002 step 2 metaspec fit n=2
+2026-12-15T23:26:11Z swiss_s44002 step 3 procrustes_gpa fit n=3
+2026-12-15T23:26:11Z swiss_s44002 step 3 procrustes_oneshot fit n=3
+2026-12-15T23:26:11Z swiss_s44002 step 3 averaged_distance_mds fit n=3
+2026-12-15T23:26:11Z swiss_s44002 step 3 concat_pca fit n=3
+2026-12-15T23:26:11Z swiss_s44002 step 3 mean_affinity_spectral fit n=3
+2026-12-15T23:26:15Z swiss_s44002 step 3 comds fit n=3
+2026-12-15T23:26:17Z swiss_s44002 step 3 metaspec fit n=3
+2026-12-15T23:26:17Z swiss_s44002 step 4 procrustes_gpa fit n=4
+2026-12-15T23:26:17Z swiss_s44002 step 4 procrustes_oneshot fit n=4
+2026-12-15T23:26:17Z swiss_s44002 step 4 averaged_distance_mds fit n=4
+2026-12-15T23:26:17Z swiss_s44002 step 4 concat_pca fit n=4
+2026-12-15T23:26:17Z swiss_s44002 step 4 mean_affinity_spectral fit n=4
+2026-12-15T23:26:21Z swiss_s44002 step 4 comds fit n=4
+2026-12-15T23:26:24Z swiss_s44002 step 4 metaspec fit n=4
+2026-12-15T23:26:24Z swiss_s44002 step 5 procrustes_gpa fit n=5
+2026-12-15T23:26:24Z swiss_s44002 step 5 procrustes_oneshot fit n=5
+2026-12-15T23:26:24Z swiss_s44002 step 5 averaged_distance_mds fit n=5
+2026-12-15T23:26:24Z swiss_s44002 step 5 concat_pca fit n=5
+2026-12-15T23:26:24Z swiss_s44002 step 5 mean_affinity_spectral fit n=5
+2026-12-15T23:26:28Z swiss_s44002 step 5 comds fit n=5
+2026-12-15T23:26:31Z swiss_s44002 step 5 metaspec fit n=5
+2026-12-15T23:26:31Z swiss_s44002 step 6 procrustes_gpa fit n=6
+2026-12-15T23:26:31Z swiss_s44002 step 6 procrustes_oneshot fit n=6
+2026-12-15T23:26:31Z swiss_s44002 step 6 averaged_distance_mds fit n=6
+2026-12-15T23:26:31Z swiss_s44002 step 6 concat_pca fit n=6
+2026-12-15T23:26:31Z swiss_s44002 step 6 mean_affinity_spectral fit n=6
+2026-12-15T23:26:36Z swiss_s44002 step 6 comds fit n=6
+2026-12-15T23:26:38Z swiss_s44002 step 6 metaspec fit n=6
+2026-12-15T23:26:38Z swiss_s44002 step 7 procrustes_gpa fit n=7
+2026-12-15T23:26:38Z swiss_s44002 step 7 procrustes_oneshot fit n=7
+2026-12-15T23:26:38Z swiss_s44002 step 7 averaged_distance_mds fit n=7
+2026-12-15T23:26:38Z swiss_s44002 step 7 concat_pca fit n=7
+2026-12-15T23:26:38Z swiss_s44002 step 7 mean_affinity_spectral fit n=7
+2026-12-15T23:26:43Z swiss_s44002 step 7 comds fit n=7
+2026-12-15T23:26:46Z swiss_s44002 step 7 metaspec fit n=7
+2026-12-15T23:26:46Z swiss_s44002 step 8 procrustes_gpa fit n=8
+2026-12-15T23:26:46Z swiss_s44002 step 8 procrustes_oneshot fit n=8
+2026-12-15T23:26:46Z swiss_s44002 step 8 averaged_distance_mds fit n=8
+2026-12-15T23:26:46Z swiss_s44002 step 8 concat_pca fit n=8
+2026-12-15T23:26:46Z swiss_s44002 step 8 mean_affinity_spectral fit n=8
+2026-12-15T23:26:51Z swiss_s44002 step 8 comds fit n=8
+2026-12-15T23:26:54Z swiss_s44002 step 8 metaspec fit n=8
+2026-12-15T23:26:54Z swiss_s44002 step 9 procrustes_gpa fit n=9
+2026-12-15T23:26:54Z swiss_s44002 step 9 procrustes_oneshot fit n=9
+2026-12-15T23:26:54Z swiss_s44002 step 9 averaged_distance_mds fit n=9
+2026-12-15T23:26:54Z swiss_s44002 step 9 concat_pca fit n=9
+2026-12-15T23:26:54Z swiss_s44002 step 9 mean_affinity_spectral fit n=9
+2026-12-15T23:26:59Z swiss_s44002 step 9 comds fit n=9
+2026-12-15T23:27:02Z swiss_s44002 step 9 metaspec fit n=9
+2026-12-15T23:27:02Z swiss_s44002 step 10 procrustes_gpa fit n=10
+2026-12-15T23:27:02Z swiss_s44002 step 10 procrustes_oneshot fit n=10
+2026-12-15T23:27:02Z swiss_s44002 step 10 averaged_distance_mds fit n=10
+2026-12-15T23:27:02Z swiss_s44002 step 10 concat_pca fit n=10
+2026-12-15T23:27:02Z swiss_s44002 step 10 mean_affinity_spectral fit n=10
+2026-12-15T23:27:08Z swiss_s44002 step 10 comds fit n=10
+2026-12-15T23:27:11Z swiss_s44002 step 10 metaspec fit n=10
+2026-12-15T23:27:11Z swiss_s44002 step 11 procrustes_gpa fit n=11
+2026-12-15T23:27:11Z swiss_s44002 step 11 procrustes_oneshot fit n=11
+2026-12-15T23:27:11Z swiss_s44002 step 11 averaged_distance_mds fit n=11
+2026-12-15T23:27:11Z swiss_s44002 step 11 concat_pca fit n=11
+2026-12-15T23:27:11Z swiss_s44002 step 11 mean_affinity_spectral fit n=11
+2026-12-15T23:27:18Z swiss_s44002 step 11 comds fit n=11
+2026-12-15T23:27:21Z swiss_s44002 step 11 metaspec fit n=11
+2026-12-15T23:27:21Z swiss_s44002 step 12 procrustes_gpa fit n=12
+2026-12-15T23:27:21Z swiss_s44002 step 12 procrustes_oneshot fit n=12
+2026-12-15T23:27:21Z swiss_s44002 step 12 averaged_distance_mds fit n=12
+2026-12-15T23:27:21Z swiss_s44002 step 12 concat_pca fit n=12
+2026-12-15T23:27:21Z swiss_s44002 step 12 mean_affinity_spectral fit n=12
+2026-12-15T23:27:28Z swiss_s44002 step 12 comds fit n=12
+2026-12-15T23:27:31Z swiss_s44002 step 12 metaspec fit n=12
+2026-12-15T23:27:31Z swiss_s44002 step 13 procrustes_gpa fit n=13
+2026-12-15T23:27:31Z swiss_s44002 step 13 procrustes_oneshot fit n=13
+2026-12-15T23:27:31Z swiss_s44002 step 13 averaged_distance_mds fit n=13
+2026-12-15T23:27:31Z swiss_s44002 step 13 concat_pca fit n=13
+2026-12-15T23:27:31Z swiss_s44002 step 13 mean_affinity_spectral fit n=13
+2026-12-15T23:28:28Z swiss_s44002 step 13 comds fit n=13
+2026-12-15T23:28:31Z swiss_s44002 step 13 metaspec fit n=13
+2026-12-15T23:28:31Z swiss_s44002 step 14 procrustes_gpa fit n=14
+2026-12-15T23:28:31Z swiss_s44002 step 14 procrustes_oneshot fit n=14
+2026-12-15T23:28:31Z swiss_s44002 step 14 averaged_distance_mds fit n=14
+2026-12-15T23:28:31Z swiss_s44002 step 14 concat_pca fit n=14
+2026-12-15T23:28:31Z swiss_s44002 step 14 mean_affinity_spectral fit n=14
+2026-12-15T23:29:16Z swiss_s44002 step 14 comds fit n=14
+2026-12-15T23:29:19Z swiss_s44002 step 14 metaspec fit n=14
+2026-12-15T23:29:19Z swiss_s44002 step 16 procrustes_gpa fit n=16
+2026-12-15T23:29:19Z swiss_s44002 step 16 procrustes_oneshot fit n=16
+2026-12-15T23:29:20Z swiss_s44002 step 16 averaged_distance_mds fit n=16
+2026-12-15T23:29:20Z swiss_s44002 step 16 concat_pca fit n=16
+2026-12-15T23:29:20Z swiss_s44002 step 16 mean_affinity_spectral fit n=16
+2026-12-15T23:29:57Z swiss_s44002 step 16 comds fit n=16
+2026-12-15T23:30:00Z swiss_s44002 step 16 metaspec fit n=16
+2026-12-15T23:30:00Z swiss_s44002 step 17 procrustes_gpa fit n=17
+2026-12-15T23:30:00Z swiss_s44002 step 17 procrustes_oneshot fit n=17
+2026-12-15T23:30:01Z swiss_s44002 step 17 averaged_distance_mds fit n=17
+2026-12-15T23:30:01Z swiss_s44002 step 17 concat_pca fit n=17
+2026-12-15T23:30:01Z swiss_s44002 step 17 mean_affinity_spectral fit n=17
+2026-12-15T23:30:39Z swiss_s44002 step 17 comds fit n=17
+2026-12-15T23:30:42Z swiss_s44002 step 17 metaspec fit n=17
+2026-12-15T23:30:42Z swiss_s44002 step 18 procrustes_gpa fit n=18
+2026-12-15T23:30:42Z swiss_s44002 step 18 procrustes_oneshot fit n=18
+2026-12-15T23:30:42Z swiss_s44002 step 18 averaged_distance_mds fit n=18
+2026-12-15T23:30:42Z swiss_s44002 step 18 concat_pca fit n=18
+2026-12-15T23:30:43Z swiss_s44002 step 18 mean_affinity_spectral fit n=18
+2026-12-15T23:31:14Z swiss_s44002 step 18 comds fit n=18
+2026-12-15T23:31:18Z swiss_s44002 step 18 metaspec fit n=18
+2026-12-15T23:31:18Z swiss_s44002 step 19 procrustes_gpa fit n=19
+2026-12-15T23:31:18Z swiss_s44002 step 19 procrustes_oneshot fit n=19
+2026-12-15T23:31:18Z swiss_s44002 step 19 averaged_distance_mds fit n=19
+2026-12-15T23:31:18Z swiss_s44002 step 19 concat_pca fit n=19
+2026-12-15T23:31:18Z swiss_s44002 step 19 mean_affinity_spectral fit n=19
+2026-12-15T23:31:46Z swiss_s44002 step 19 comds fit n=19
+2026-12-15T23:31:50Z swiss_s44002 step 19 metaspec fit n=19
+2026-12-15T23:31:50Z swiss_s44002 step 20 procrustes_gpa fit n=20
+2026-12-15T23:31:50Z swiss_s44002 step 20 procrustes_oneshot fit n=20
+2026-12-15T23:36:08Z swiss_s44002 step 20 averaged_distance_mds fit n=20
+2026-12-15T23:36:08Z swiss_s44002 step 20 concat_pca fit n=20
+2026-12-15T23:36:08Z swiss_s44002 step 20 mean_affinity_spectral fit n=20
+2026-12-15T23:36:38Z swiss_s44002 step 20 comds fit n=20
+2026-12-15T23:36:42Z swiss_s44002 step 20 metaspec fit n=20
+2026-12-15T23:36:42Z swiss_s44002 step 21 procrustes_gpa fit n=21
+2026-12-15T23:36:42Z swiss_s44002 step 21 procrustes_oneshot fit n=21
+2026-12-15T23:36:42Z swiss_s44002 step 21 averaged_distance_mds fit n=21
+2026-12-15T23:36:42Z swiss_s44002 step 21 concat_pca fit n=21
+2026-12-15T23:36:42Z swiss_s44002 step 21 mean_affinity_spectral fit n=21
+2026-12-15T23:37:08Z swiss_s44002 step 21 comds fit n=21
+2026-12-15T23:37:13Z swiss_s44002 step 21 metaspec fit n=21
+2026-12-15T23:37:13Z swiss_s44002 step 22 procrustes_gpa fit n=22
+2026-12-15T23:37:13Z swiss_s44002 step 22 procrustes_oneshot fit n=22
+2026-12-15T23:37:13Z swiss_s44002 step 22 averaged_distance_mds fit n=22
+2026-12-15T23:37:13Z swiss_s44002 step 22 concat_pca fit n=22
+2026-12-15T23:37:13Z swiss_s44002 step 22 mean_affinity_spectral fit n=22
+2026-12-15T23:37:40Z swiss_s44002 step 22 comds fit n=22
+2026-12-15T23:37:45Z swiss_s44002 step 22 metaspec fit n=22
+2026-12-15T23:37:45Z swiss_s44002 step 23 procrustes_gpa fit n=23
+2026-12-15T23:37:45Z swiss_s44002 step 23 procrustes_oneshot fit n=23
+2026-12-15T23:37:45Z swiss_s44002 step 23 averaged_distance_mds fit n=23
+2026-12-15T23:37:45Z swiss_s44002 step 23 concat_pca fit n=23
+2026-12-15T23:37:46Z swiss_s44002 step 23 mean_affinity_spectral fit n=23
+2026-12-15T23:38:14Z swiss_s44002 step 23 comds fit n=23
+2026-12-15T23:38:18Z swiss_s44002 step 23 metaspec fit n=23
+2026-12-15T23:38:45Z inclusion scored swiss_s44002
+2026-12-15T23:38:50Z swiss_s44003 step 2 procrustes_gpa fit n=2
+2026-12-15T23:38:50Z swiss_s44003 step 2 procrustes_oneshot fit n=2
+2026-12-15T23:38:50Z swiss_s44003 step 2 averaged_distance_mds fit n=2
+2026-12-15T23:38:50Z swiss_s44003 step 2 concat_pca fit n=2
+2026-12-15T23:38:50Z swiss_s44003 step 2 mean_affinity_spectral fit n=2
+2026-12-15T23:38:54Z swiss_s44003 step 2 comds fit n=2
+2026-12-15T23:38:56Z swiss_s44003 step 2 metaspec fit n=2
+2026-12-15T23:38:56Z swiss_s44003 step 3 procrustes_gpa fit n=3
+2026-12-15T23:38:56Z swiss_s44003 step 3 procrustes_oneshot fit n=3
+2026-12-15T23:38:56Z swiss_s44003 step 3 averaged_distance_mds fit n=3
+2026-12-15T23:38:56Z swiss_s44003 step 3 concat_pca fit n=3
+2026-12-15T23:38:56Z swiss_s44003 step 3 mean_affinity_spectral fit n=3
+2026-12-15T23:38:59Z swiss_s44003 step 3 comds fit n=3
+2026-12-15T23:39:01Z swiss_s44003 step 3 metaspec fit n=3
+2026-12-15T23:39:01Z swiss_s44003 step 4 procrustes_gpa fit n=4
+2026-12-15T23:39:01Z swiss_s44003 step 4 procrustes_oneshot fit n=4
+2026-12-15T23:39:02Z swiss_s44003 step 4 averaged_distance_mds fit n=4
+2026-12-15T23:39:02Z swiss_s44003 step 4 concat_pca fit n=4
+2026-12-15T23:39:02Z swiss_s44003 step 4 mean_affinity_spectral fit n=4
+2026-12-15T23:39:24Z swiss_s44003 step 4 comds fit n=4
+2026-12-15T23:39:26Z swiss_s44003 step 4 metaspec fit n=4
+2026-12-15T23:39:26Z swiss_s44003 step 5 procrustes_gpa fit n=5
+2026-12-15T23:39:26Z swiss_s44003 step 5 procrustes_oneshot fit n=5
+2026-12-15T23:39:26Z swiss_s44003 step 5 averaged_distance_mds fit n=5
+2026-12-15T23:39:26Z swiss_s44003 step 5 concat_pca fit n=5
+2026-12-15T23:39:26Z swiss_s44003 step 5 mean_affinity_spectral fit n=5
+2026-12-15T23:39:42Z swiss_s44003 step 5 comds fit n=5
+2026-12-15T23:39:45Z swiss_s44003 step 5 metaspec fit n=5
+2026-12-15T23:39:45Z swiss_s44003 step 6 procrustes_gpa fit n=6
+2026-12-15T23:39:45Z swiss_s44003 step 6 procrustes_oneshot fit n=6
+2026-12-15T23:39:45Z swiss_s44003 step 6 averaged_distance_mds fit n=6
+2026-12-15T23:39:45Z swiss_s44003 step 6 concat_pca fit n=6
+2026-12-15T23:39:45Z swiss_s44003 step 6 mean_affinity_spectral fit n=6
+2026-12-15T23:40:05Z swiss_s44003 step 6 comds fit n=6
+2026-12-15T23:40:07Z swiss_s44003 step 6 metaspec fit n=6
+2026-12-15T23:40:07Z swiss_s44003 step 7 procrustes_gpa fit n=7
+2026-12-15T23:40:07Z swiss_s44003 step 7 procrustes_oneshot fit n=7
+2026-12-15T23:40:07Z swiss_s44003 step 7 averaged_distance_mds fit n=7
+2026-12-15T23:40:07Z swiss_s44003 step 7 concat_pca fit n=7
+2026-12-15T23:40:07Z swiss_s44003 step 7 mean_affinity_spectral fit n=7
+2026-12-15T23:40:29Z swiss_s44003 step 7 comds fit n=7
+2026-12-15T23:40:31Z swiss_s44003 step 7 metaspec fit n=7
+2026-12-15T23:40:31Z swiss_s44003 step 8 procrustes_gpa fit n=8
+2026-12-15T23:40:31Z swiss_s44003 step 8 procrustes_oneshot fit n=8
+2026-12-15T23:40:32Z swiss_s44003 step 8 averaged_distance_mds fit n=8
+2026-12-15T23:40:32Z swiss_s44003 step 8 concat_pca fit n=8
+2026-12-15T23:40:32Z swiss_s44003 step 8 mean_affinity_spectral fit n=8
+2026-12-15T23:40:55Z swiss_s44003 step 8 comds fit n=8
+2026-12-15T23:40:57Z swiss_s44003 step 8 metaspec fit n=8
+2026-12-15T23:40:57Z swiss_s44003 step 9 procrustes_gpa fit n=9
+2026-12-15T23:40:57Z swiss_s44003 step 9 procrustes_oneshot fit n=9
+2026-12-15T23:40:57Z swiss_s44003 step 9 averaged_distance_mds fit n=9
+2026-12-15T23:40:57Z swiss_s44003 step 9 concat_pca fit n=9
+2026-12-15T23:40:57Z swiss_s44003 step 9 mean_affinity_spectral fit n=9
+2026-12-15T23:41:19Z swiss_s44003 step 9 comds fit n=9
+2026-12-15T23:41:22Z swiss_s44003 step 9 metaspec fit n=9
+2026-12-15T23:41:22Z swiss_s44003 step 10 procrustes_gpa fit n=10
+2026-12-15T23:41:22Z swiss_s44003 step 10 procrustes_oneshot fit n=10
+2026-12-15T23:41:22Z swiss_s44003 step 10 averaged_distance_mds fit n=10
+2026-12-15T23:41:22Z swiss_s44003 step 10 concat_pca fit n=10
+2026-12-15T23:41:22Z swiss_s44003 step 10 mean_affinity_spectral fit n=10
+2026-12-15T23:41:45Z swiss_s44003 step 10 comds fit n=10
+2026-12-15T23:41:47Z swiss_s44003 step 10 metaspec fit n=10
+2026-12-15T23:41:47Z swiss_s44003 step 11 procrustes_gpa fit n=11
+2026-12-15T23:41:47Z swiss_s44003 step 11 procrustes_oneshot fit n=11
+2026-12-15T23:41:47Z swiss_s44003 step 11 averaged_distance_mds fit n=11
+2026-12-15T23:41:47Z swiss_s44003 step 11 concat_pca fit n=11
+2026-12-15T23:41:48Z swiss_s44003 step 11 mean_affinity_spectral fit n=11
+2026-12-15T23:42:04Z swiss_s44003 step 11 comds fit n=11
+2026-12-15T23:42:07Z swiss_s44003 step 11 metaspec fit n=11
+2026-12-15T23:42:07Z swiss_s44003 step 12 procrustes_gpa fit n=12
+2026-12-15T23:42:07Z swiss_s44003 step 12 procrustes_oneshot fit n=12
+2026-12-15T23:42:07Z swiss_s44003 step 12 averaged_distance_mds fit n=12
+2026-12-15T23:42:07Z swiss_s44003 step 12 concat_pca fit n=12
+2026-12-15T23:42:07Z swiss_s44003 step 12 mean_affinity_spectral fit n=12
+2026-12-15T23:42:17Z swiss_s44003 step 12 comds fit n=12
+2026-12-15T23:42:20Z swiss_s44003 step 12 metaspec fit n=12
+2026-12-15T23:42:20Z swiss_s44003 step 13 procrustes_gpa fit n=13
+2026-12-15T23:42:20Z swiss_s44003 step 13 procrustes_oneshot fit n=13
+2026-12-15T23:42:20Z swiss_s44003 step 13 averaged_distance_mds fit n=13
+2026-12-15T23:42:20Z swiss_s44003 step 13 concat_pca fit n=13
+2026-12-15T23:42:20Z swiss_s44003 step 13 mean_affinity_spectral fit n=13
+2026-12-15T23:42:28Z swiss_s44003 step 13 comds fit n=13
+2026-12-15T23:42:31Z swiss_s44003 step 13 metaspec fit n=13
+2026-12-15T23:42:31Z swiss_s44003 step 14 procrustes_gpa fit n=14
+2026-12-15T23:42:31Z swiss_s44003 step 14 procrustes_oneshot fit n=14
+2026-12-15T23:42:31Z swiss_s44003 step 14 averaged_distance_mds fit n=14
+2026-12-15T23:42:31Z swiss_s44003 step 14 concat_pca fit n=14
+2026-12-15T23:42:31Z swiss_s44003 step 14 mean_affinity_spectral fit n=14
+2026-12-15T23:42:39Z swiss_s44003 step 14 comds fit n=14
+2026-12-15T23:42:42Z swiss_s44003 step 14 metaspec fit n=14
+2026-12-15T23:42:42Z swiss_s44003 step 16 procrustes_gpa fit n=16
+2026-12-15T23:42:42Z swiss_s44003 step 16 procrustes_oneshot fit n=16
+2026-12-15T23:42:42Z swiss_s44003 step 16 averaged_distance_mds fit n=16
+2026-12-15T23:42:42Z swiss_s44003 step 16 concat_pca fit n=16
+2026-12-15T23:42:42Z swiss_s44003 step 16 mean_affinity_spectral fit n=16
+2026-12-15T23:43:01Z swiss_s44003 step 16 comds fit n=16
+2026-12-15T23:43:04Z swiss_s44003 step 16 metaspec fit n=16
+2026-12-15T23:43:04Z swiss_s44003 step 17 procrustes_gpa fit n=17
+2026-12-15T23:43:04Z swiss_s44003 step 17 procrustes_oneshot fit n=17
+2026-12-15T23:43:04Z swiss_s44003 step 17 averaged_distance_mds fit n=17
+2026-12-15T23:43:04Z swiss_s44003 step 17 concat_pca fit n=17
+2026-12-15T23:43:05Z swiss_s44003 step 17 mean_affinity_spectral fit n=17
+2026-12-15T23:43:25Z swiss_s44003 step 17 comds fit n=17
+2026-12-15T23:43:29Z swiss_s44003 step 17 metaspec fit n=17
+2026-12-15T23:43:29Z swiss_s44003 step 18 procrustes_gpa fit n=18
+2026-12-15T23:43:29Z swiss_s44003 step 18 procrustes_oneshot fit n=18
+2026-12-15T23:43:29Z swiss_s44003 step 18 averaged_distance_mds fit n=18
+2026-12-15T23:43:29Z swiss_s44003 step 18 concat_pca fit n=18
+2026-12-15T23:43:29Z swiss_s44003 step 18 mean_affinity_spectral fit n=18
+2026-12-15T23:43:47Z swiss_s44003 step 18 comds fit n=18
+2026-12-15T23:43:51Z swiss_s44003 step 18 metaspec fit n=18
+2026-12-15T23:43:51Z swiss_s44003 step 19 procrustes_gpa fit n=19
+2026-12-15T23:43:51Z swiss_s44003 step 19 procrustes_oneshot fit n=19
+2026-12-15T23:43:51Z swiss_s44003 step 19 averaged_distance_mds fit n=19
+2026-12-15T23:43:51Z swiss_s44003 step 19 concat_pca fit n=19
+2026-12-15T23:43:52Z swiss_s44003 step 19 mean_affinity_spectral fit n=19
+2026-12-15T23:44:10Z swiss_s44003 step 19 comds fit n=19
+2026-12-15T23:44:13Z swiss_s44003 step 19 metaspec fit n=19
+2026-12-15T23:44:13Z swiss_s44003 step 20 procrustes_gpa fit n=20
+2026-12-15T23:44:13Z swiss_s44003 step 20 procrustes_oneshot fit n=20
+2026-12-15T23:44:13Z swiss_s44003 step 20 averaged_distance_mds fit n=20
+2026-12-15T23:44:14Z swiss_s44003 step 20 concat_pca fit n=20
+2026-12-15T23:44:14Z swiss_s44003 step 20 mean_affinity_spectral fit n=20
+2026-12-15T23:44:33Z swiss_s44003 step 20 comds fit n=20
+2026-12-15T23:44:37Z swiss_s44003 step 20 metaspec fit n=20
+2026-12-15T23:44:37Z swiss_s44003 step 21 procrustes_gpa fit n=21
+2026-12-15T23:44:37Z swiss_s44003 step 21 procrustes_oneshot fit n=21
+2026-12-15T23:44:37Z swiss_s44003 step 21 averaged_distance_mds fit n=21
+2026-12-15T23:44:37Z swiss_s44003 step 21 concat_pca fit n=21
+2026-12-15T23:44:37Z swiss_s44003 step 21 mean_affinity_spectral fit n=21
+2026-12-15T23:44:55Z swiss_s44003 step 21 comds fit n=21
+2026-12-15T23:44:59Z swiss_s44003 step 21 metaspec fit n=21
+2026-12-15T23:44:59Z swiss_s44003 step 22 procrustes_gpa fit n=22
+2026-12-15T23:44:59Z swiss_s44003 step 22 procrustes_oneshot fit n=22
+2026-12-15T23:44:59Z swiss_s44003 step 22 averaged_distance_mds fit n=22
+2026-12-15T23:44:59Z swiss_s44003 step 22 concat_pca fit n=22
+2026-12-15T23:45:00Z swiss_s44003 step 22 mean_affinity_spectral fit n=22
+2026-12-15T23:45:19Z swiss_s44003 step 22 comds fit n=22
+2026-12-15T23:45:24Z swiss_s44003 step 22 metaspec fit n=22
+2026-12-15T23:45:24Z swiss_s44003 step 23 procrustes_gpa fit n=23
+2026-12-15T23:45:24Z swiss_s44003 step 23 procrustes_oneshot fit n=23
+2026-12-15T23:45:24Z swiss_s44003 step 23 averaged_distance_mds fit n=23
+2026-12-15T23:45:24Z swiss_s44003 step 23 concat_pca fit n=23
+2026-12-15T23:45:24Z swiss_s44003 step 23 mean_affinity_spectral fit n=23
+2026-12-15T23:45:43Z swiss_s44003 step 23 comds fit n=23
+2026-12-15T23:45:48Z swiss_s44003 step 23 metaspec fit n=23
+2026-12-15T23:46:14Z inclusion scored swiss_s44003
+2026-12-15T23:46:19Z scurve_s44001 step 2 procrustes_gpa fit n=2
+2026-12-15T23:46:19Z scurve_s44001 step 2 procrustes_oneshot fit n=2
+2026-12-15T23:46:19Z scurve_s44001 step 2 averaged_distance_mds fit n=2
+2026-12-15T23:46:19Z scurve_s44001 step 2 concat_pca fit n=2
+2026-12-15T23:46:19Z scurve_s44001 step 2 mean_affinity_spectral fit n=2
+2026-12-15T23:46:22Z scurve_s44001 step 2 comds fit n=2
+2026-12-15T23:46:25Z scurve_s44001 step 2 metaspec fit n=2
+2026-12-15T23:46:25Z scurve_s44001 step 3 procrustes_gpa fit n=3
+2026-12-15T23:46:25Z scurve_s44001 step 3 procrustes_oneshot fit n=3
+2026-12-15T23:46:25Z scurve_s44001 step 3 averaged_distance_mds fit n=3
+2026-12-15T23:46:25Z scurve_s44001 step 3 concat_pca fit n=3
+2026-12-15T23:46:25Z scurve_s44001 step 3 mean_affinity_spectral fit n=3
+2026-12-15T23:46:29Z scurve_s44001 step 3 comds fit n=3
+2026-12-15T23:46:31Z scurve_s44001 step 3 metaspec fit n=3
+2026-12-15T23:46:31Z scurve_s44001 step 4 procrustes_gpa fit n=4
+2026-12-15T23:46:31Z scurve_s44001 step 4 procrustes_oneshot fit n=4
+2026-12-15T23:46:31Z scurve_s44001 step 4 averaged_distance_mds fit n=4
+2026-12-15T23:46:31Z scurve_s44001 step 4 concat_pca fit n=4
+2026-12-15T23:46:31Z scurve_s44001 step 4 mean_affinity_spectral fit n=4
+2026-12-15T23:46:35Z scurve_s44001 step 4 comds fit n=4
+2026-12-15T23:46:37Z scurve_s44001 step 4 metaspec fit n=4
+2026-12-15T23:46:37Z scurve_s44001 step 5 procrustes_gpa fit n=5
+2026-12-15T23:46:37Z scurve_s44001 step 5 procrustes_oneshot fit n=5
+2026-12-15T23:46:37Z scurve_s44001 step 5 averaged_distance_mds fit n=5
+2026-12-15T23:46:37Z scurve_s44001 step 5 concat_pca fit n=5
+2026-12-15T23:46:38Z scurve_s44001 step 5 mean_affinity_spectral fit n=5
+2026-12-15T23:46:41Z scurve_s44001 step 5 comds fit n=5
+2026-12-15T23:46:44Z scurve_s44001 step 5 metaspec fit n=5
+2026-12-15T23:46:44Z scurve_s44001 step 7 procrustes_gpa fit n=7
+2026-12-15T23:46:44Z scurve_s44001 step 7 procrustes_oneshot fit n=7
+2026-12-15T23:46:44Z scurve_s44001 step 7 averaged_distance_mds fit n=7
+2026-12-15T23:46:44Z scurve_s44001 step 7 concat_pca fit n=7
+2026-12-15T23:46:44Z scurve_s44001 step 7 mean_affinity_spectral fit n=7
+2026-12-15T23:47:20Z scurve_s44001 step 7 comds fit n=7
+2026-12-15T23:47:23Z scurve_s44001 step 7 metaspec fit n=7
+2026-12-15T23:47:23Z scurve_s44001 step 8 procrustes_gpa fit n=8
+2026-12-15T23:47:23Z scurve_s44001 step 8 procrustes_oneshot fit n=8
+2026-12-15T23:47:23Z scurve_s44001 step 8 averaged_distance_mds fit n=8
+2026-12-15T23:47:23Z scurve_s44001 step 8 concat_pca fit n=8
+2026-12-15T23:47:23Z scurve_s44001 step 8 mean_affinity_spectral fit n=8
+2026-12-15T23:47:57Z scurve_s44001 step 8 comds fit n=8
+2026-12-15T23:48:00Z scurve_s44001 step 8 metaspec fit n=8
+2026-12-15T23:48:00Z scurve_s44001 step 9 procrustes_gpa fit n=9
+2026-12-15T23:48:00Z scurve_s44001 step 9 procrustes_oneshot fit n=9
+2026-12-15T23:48:00Z scurve_s44001 step 9 averaged_distance_mds fit n=9
+2026-12-15T23:48:00Z scurve_s44001 step 9 concat_pca fit n=9
+2026-12-15T23:48:00Z scurve_s44001 step 9 mean_affinity_spectral fit n=9
+2026-12-15T23:48:31Z scurve_s44001 step 9 comds fit n=9
+2026-12-15T23:48:34Z scurve_s44001 step 9 metaspec fit n=9
+2026-12-15T23:48:34Z scurve_s44001 step 10 procrustes_gpa fit n=10
+2026-12-15T23:48:34Z scurve_s44001 step 10 procrustes_oneshot fit n=10
+2026-12-15T23:48:34Z scurve_s44001 step 10 averaged_distance_mds fit n=10
+2026-12-15T23:48:34Z scurve_s44001 step 10 concat_pca fit n=10
+2026-12-15T23:48:34Z scurve_s44001 step 10 mean_affinity_spectral fit n=10
+2026-12-15T23:49:12Z scurve_s44001 step 10 comds fit n=10
+2026-12-15T23:49:14Z scurve_s44001 step 10 metaspec fit n=10
+2026-12-15T23:49:14Z scurve_s44001 step 11 procrustes_gpa fit n=11
+2026-12-15T23:49:14Z scurve_s44001 step 11 procrustes_oneshot fit n=11
+2026-12-15T23:49:14Z scurve_s44001 step 11 averaged_distance_mds fit n=11
+2026-12-15T23:49:14Z scurve_s44001 step 11 concat_pca fit n=11
+2026-12-15T23:49:15Z scurve_s44001 step 11 mean_affinity_spectral fit n=11
+2026-12-15T23:49:51Z scurve_s44001 step 11 comds fit n=11
+2026-12-15T23:49:54Z scurve_s44001 step 11 metaspec fit n=11
+2026-12-15T23:49:54Z scurve_s44001 step 12 procrustes_gpa fit n=12
+2026-12-15T23:49:54Z scurve_s44001 step 12 procrustes_oneshot fit n=12
+2026-12-15T23:49:54Z scurve_s44001 step 12 averaged_distance_mds fit n=12
+2026-12-15T23:49:54Z scurve_s44001 step 12 concat_pca fit n=12
+2026-12-15T23:49:54Z scurve_s44001 step 12 mean_affinity_spectral fit n=12
+2026-12-15T23:50:32Z scurve_s44001 step 12 comds fit n=12
+2026-12-15T23:50:35Z scurve_s44001 step 12 metaspec fit n=12
+2026-12-15T23:50:35Z scurve_s44001 step 13 procrustes_gpa fit n=13
+2026-12-15T23:50:35Z scurve_s44001 step 13 procrustes_oneshot fit n=13
+2026-12-15T23:50:35Z scurve_s44001 step 13 averaged_distance_mds fit n=13
+2026-12-15T23:50:35Z scurve_s44001 step 13 concat_pca fit n=13
+2026-12-15T23:50:36Z scurve_s44001 step 13 mean_affinity_spectral fit n=13
+2026-12-15T23:54:09Z scurve_s44001 step 13 comds fit n=13
+2026-12-15T23:54:13Z scurve_s44001 step 13 metaspec fit n=13
+2026-12-15T23:54:13Z scurve_s44001 step 14 procrustes_gpa fit n=14
+2026-12-15T23:54:13Z scurve_s44001 step 14 procrustes_oneshot fit n=14
+2026-12-15T23:54:13Z scurve_s44001 step 14 averaged_distance_mds fit n=14
+2026-12-15T23:54:13Z scurve_s44001 step 14 concat_pca fit n=14
+2026-12-15T23:54:13Z scurve_s44001 step 14 mean_affinity_spectral fit n=14
+2026-12-15T23:55:05Z scurve_s44001 step 14 comds fit n=14
+2026-12-15T23:55:08Z scurve_s44001 step 14 metaspec fit n=14
+2026-12-15T23:55:08Z scurve_s44001 step 15 procrustes_gpa fit n=15
+2026-12-15T23:55:08Z scurve_s44001 step 15 procrustes_oneshot fit n=15
+2026-12-15T23:55:08Z scurve_s44001 step 15 averaged_distance_mds fit n=15
+2026-12-15T23:55:08Z scurve_s44001 step 15 concat_pca fit n=15
+2026-12-15T23:55:08Z scurve_s44001 step 15 mean_affinity_spectral fit n=15
+2026-12-15T23:55:18Z scurve_s44001 step 15 comds fit n=15
+2026-12-15T23:55:21Z scurve_s44001 step 15 metaspec fit n=15
+2026-12-15T23:55:21Z scurve_s44001 step 16 procrustes_gpa fit n=16
+2026-12-15T23:55:21Z scurve_s44001 step 16 procrustes_oneshot fit n=16
+2026-12-15T23:55:21Z scurve_s44001 step 16 averaged_distance_mds fit n=16
+2026-12-15T23:55:21Z scurve_s44001 step 16 concat_pca fit n=16
+2026-12-15T23:55:21Z scurve_s44001 step 16 mean_affinity_spectral fit n=16
+2026-12-15T23:55:32Z scurve_s44001 step 16 comds fit n=16
+2026-12-15T23:55:35Z scurve_s44001 step 16 metaspec fit n=16
+2026-12-15T23:55:35Z scurve_s44001 step 17 procrustes_gpa fit n=17
+2026-12-15T23:55:35Z scurve_s44001 step 17 procrustes_oneshot fit n=17
+2026-12-15T23:55:35Z scurve_s44001 step 17 averaged_distance_mds fit n=17
+2026-12-15T23:55:35Z scurve_s44001 step 17 concat_pca fit n=17
+2026-12-15T23:55:36Z scurve_s44001 step 17 mean_affinity_spectral fit n=17
+2026-12-15T23:55:48Z scurve_s44001 step 17 comds fit n=17
+2026-12-15T23:55:51Z scurve_s44001 step 17 metaspec fit n=17
+2026-12-15T23:55:51Z scurve_s44001 step 18 procrustes_gpa fit n=18
+2026-12-15T23:55:51Z scurve_s44001 step 18 procrustes_oneshot fit n=18
+2026-12-15T23:55:52Z scurve_s44001 step 18 averaged_distance_mds fit n=18
+2026-12-15T23:55:52Z scurve_s44001 step 18 concat_pca fit n=18
+2026-12-15T23:55:52Z scurve_s44001 step 18 mean_affinity_spectral fit n=18
+2026-12-15T23:57:00Z scurve_s44001 step 18 comds fit n=18
+2026-12-15T23:57:03Z scurve_s44001 step 18 metaspec fit n=18
+2026-12-15T23:57:03Z scurve_s44001 step 19 procrustes_gpa fit n=19
+2026-12-15T23:57:03Z scurve_s44001 step 19 procrustes_oneshot fit n=19
+2026-12-15T23:57:04Z scurve_s44001 step 19 averaged_distance_mds fit n=19
+2026-12-15T23:57:04Z scurve_s44001 step 19 concat_pca fit n=19
+2026-12-15T23:57:04Z scurve_s44001 step 19 mean_affinity_spectral fit n=19
+2026-12-15T23:58:00Z scurve_s44001 step 19 comds fit n=19
+2026-12-15T23:58:04Z scurve_s44001 step 19 metaspec fit n=19
+2026-12-15T23:58:04Z scurve_s44001 step 20 procrustes_gpa fit n=20
+2026-12-15T23:58:04Z scurve_s44001 step 20 procrustes_oneshot fit n=20
+2026-12-15T23:58:04Z scurve_s44001 step 20 averaged_distance_mds fit n=20
+2026-12-15T23:58:04Z scurve_s44001 step 20 concat_pca fit n=20
+2026-12-15T23:58:05Z scurve_s44001 step 20 mean_affinity_spectral fit n=20
+2026-12-15T23:58:57Z scurve_s44001 step 20 comds fit n=20
+2026-12-15T23:59:01Z scurve_s44001 step 20 metaspec fit n=20
+2026-12-15T23:59:01Z scurve_s44001 step 21 procrustes_gpa fit n=21
+2026-12-15T23:59:01Z scurve_s44001 step 21 procrustes_oneshot fit n=21
+2026-12-15T23:59:01Z scurve_s44001 step 21 averaged_distance_mds fit n=21
+2026-12-15T23:59:01Z scurve_s44001 step 21 concat_pca fit n=21
+2026-12-15T23:59:02Z scurve_s44001 step 21 mean_affinity_spectral fit n=21
+2026-12-15T23:59:48Z scurve_s44001 step 21 comds fit n=21
+2026-12-15T23:59:52Z scurve_s44001 step 21 metaspec fit n=21
+2026-12-15T23:59:52Z scurve_s44001 step 22 procrustes_gpa fit n=22
+2026-12-15T23:59:52Z scurve_s44001 step 22 procrustes_oneshot fit n=22
+2026-12-15T23:59:53Z scurve_s44001 step 22 averaged_distance_mds fit n=22
+2026-12-15T23:59:53Z scurve_s44001 step 22 concat_pca fit n=22
+2026-12-15T23:59:53Z scurve_s44001 step 22 mean_affinity_spectral fit n=22
+2026-12-16T00:00:40Z scurve_s44001 step 22 comds fit n=22
+2026-12-16T00:00:44Z scurve_s44001 step 22 metaspec fit n=22
+2026-12-16T00:00:44Z scurve_s44001 step 23 procrustes_gpa fit n=23
+2026-12-16T00:00:44Z scurve_s44001 step 23 procrustes_oneshot fit n=23
+2026-12-16T00:00:44Z scurve_s44001 step 23 averaged_distance_mds fit n=23
+2026-12-16T00:00:45Z scurve_s44001 step 23 concat_pca fit n=23
+2026-12-16T00:00:45Z scurve_s44001 step 23 mean_affinity_spectral fit n=23
+2026-12-16T00:01:33Z scurve_s44001 step 23 comds fit n=23
+2026-12-16T00:01:37Z scurve_s44001 step 23 metaspec fit n=23
+2026-12-16T00:02:04Z inclusion scored scurve_s44001
+2026-12-16T00:02:09Z scurve_s44002 step 2 procrustes_gpa fit n=2
+2026-12-16T00:02:09Z scurve_s44002 step 2 procrustes_oneshot fit n=2
+2026-12-16T00:02:09Z scurve_s44002 step 2 averaged_distance_mds fit n=2
+2026-12-16T00:02:09Z scurve_s44002 step 2 concat_pca fit n=2
+2026-12-16T00:02:09Z scurve_s44002 step 2 mean_affinity_spectral fit n=2
+2026-12-16T00:02:12Z scurve_s44002 step 2 comds fit n=2
+2026-12-16T00:02:15Z scurve_s44002 step 2 metaspec fit n=2
+2026-12-16T00:02:15Z scurve_s44002 step 3 procrustes_gpa fit n=3
+2026-12-16T00:02:15Z scurve_s44002 step 3 procrustes_oneshot fit n=3
+2026-12-16T00:02:15Z scurve_s44002 step 3 averaged_distance_mds fit n=3
+2026-12-16T00:02:15Z scurve_s44002 step 3 concat_pca fit n=3
+2026-12-16T00:02:15Z scurve_s44002 step 3 mean_affinity_spectral fit n=3
+2026-12-16T00:02:19Z scurve_s44002 step 3 comds fit n=3
+2026-12-16T00:02:22Z scurve_s44002 step 3 metaspec fit n=3
+2026-12-16T00:02:22Z scurve_s44002 step 4 procrustes_gpa fit n=4
+2026-12-16T00:02:22Z scurve_s44002 step 4 procrustes_oneshot fit n=4
+2026-12-16T00:02:22Z scurve_s44002 step 4 averaged_distance_mds fit n=4
+2026-12-16T00:02:22Z scurve_s44002 step 4 concat_pca fit n=4
+2026-12-16T00:02:22Z scurve_s44002 step 4 mean_affinity_spectral fit n=4
+2026-12-16T00:02:26Z scurve_s44002 step 4 comds fit n=4
+2026-12-16T00:02:28Z scurve_s44002 step 4 metaspec fit n=4
+2026-12-16T00:02:28Z scurve_s44002 step 5 procrustes_gpa fit n=5
+2026-12-16T00:02:28Z scurve_s44002 step 5 procrustes_oneshot fit n=5
+2026-12-16T00:02:29Z scurve_s44002 step 5 averaged_distance_mds fit n=5
+2026-12-16T00:02:29Z scurve_s44002 step 5 concat_pca fit n=5
+2026-12-16T00:02:29Z scurve_s44002 step 5 mean_affinity_spectral fit n=5
+2026-12-16T00:02:33Z scurve_s44002 step 5 comds fit n=5
+2026-12-16T00:02:36Z scurve_s44002 step 5 metaspec fit n=5
+2026-12-16T00:02:36Z scurve_s44002 step 6 procrustes_gpa fit n=6
+2026-12-16T00:02:36Z scurve_s44002 step 6 procrustes_oneshot fit n=6
+2026-12-16T00:02:36Z scurve_s44002 step 6 averaged_distance_mds fit n=6
+2026-12-16T00:02:36Z scurve_s44002 step 6 concat_pca fit n=6
+2026-12-16T00:02:36Z scurve_s44002 step 6 mean_affinity_spectral fit n=6
+2026-12-16T00:02:41Z scurve_s44002 step 6 comds fit n=6
+2026-12-16T00:02:44Z scurve_s44002 step 6 metaspec fit n=6
+2026-12-16T00:02:44Z scurve_s44002 step 7 procrustes_gpa fit n=7
+2026-12-16T00:02:44Z scurve_s44002 step 7 procrustes_oneshot fit n=7
+2026-12-16T00:02:44Z scurve_s44002 step 7 averaged_distance_mds fit n=7
+2026-12-16T00:02:44Z scurve_s44002 step 7 concat_pca fit n=7
+2026-12-16T00:02:44Z scurve_s44002 step 7 mean_affinity_spectral fit n=7
+2026-12-16T00:02:49Z scurve_s44002 step 7 comds fit n=7
+2026-12-16T00:02:52Z scurve_s44002 step 7 metaspec fit n=7
+2026-12-16T00:02:52Z scurve_s44002 step 8 procrustes_gpa fit n=8
+2026-12-16T00:02:52Z scurve_s44002 step 8 procrustes_oneshot fit n=8
+2026-12-16T00:02:52Z scurve_s44002 step 8 averaged_distance_mds fit n=8
+2026-12-16T00:02:52Z scurve_s44002 step 8 concat_pca fit n=8
+2026-12-16T00:02:52Z scurve_s44002 step 8 mean_affinity_spectral fit n=8
+2026-12-16T00:02:58Z scurve_s44002 step 8 comds fit n=8
+2026-12-16T00:03:01Z scurve_s44002 step 8 metaspec fit n=8
+2026-12-16T00:03:01Z scurve_s44002 step 9 procrustes_gpa fit n=9
+2026-12-16T00:03:01Z scurve_s44002 step 9 procrustes_oneshot fit n=9
+2026-12-16T00:03:01Z scurve_s44002 step 9 averaged_distance_mds fit n=9
+2026-12-16T00:03:01Z scurve_s44002 step 9 concat_pca fit n=9
+2026-12-16T00:03:01Z scurve_s44002 step 9 mean_affinity_spectral fit n=9
+2026-12-16T00:03:07Z scurve_s44002 step 9 comds fit n=9
+2026-12-16T00:03:10Z scurve_s44002 step 9 metaspec fit n=9
+2026-12-16T00:03:10Z scurve_s44002 step 10 procrustes_gpa fit n=10
+2026-12-16T00:03:10Z scurve_s44002 step 10 procrustes_oneshot fit n=10
+2026-12-16T00:03:10Z scurve_s44002 step 10 averaged_distance_mds fit n=10
+2026-12-16T00:03:10Z scurve_s44002 step 10 concat_pca fit n=10
+2026-12-16T00:03:10Z scurve_s44002 step 10 mean_affinity_spectral fit n=10
+2026-12-16T00:03:16Z scurve_s44002 step 10 comds fit n=10
+2026-12-16T00:03:19Z scurve_s44002 step 10 metaspec fit n=10
+2026-12-16T00:03:19Z scurve_s44002 step 12 procrustes_gpa fit n=12
+2026-12-16T00:03:19Z scurve_s44002 step 12 procrustes_oneshot fit n=12
+2026-12-16T00:03:19Z scurve_s44002 step 12 averaged_distance_mds fit n=12
+2026-12-16T00:03:19Z scurve_s44002 step 12 concat_pca fit n=12
+2026-12-16T00:03:20Z scurve_s44002 step 12 mean_affinity_spectral fit n=12
+2026-12-16T00:04:16Z scurve_s44002 step 12 comds fit n=12
+2026-12-16T00:04:19Z scurve_s44002 step 12 metaspec fit n=12
+2026-12-16T00:04:19Z scurve_s44002 step 13 procrustes_gpa fit n=13
+2026-12-16T00:04:19Z scurve_s44002 step 13 procrustes_oneshot fit n=13
+2026-12-16T00:04:19Z scurve_s44002 step 13 averaged_distance_mds fit n=13
+2026-12-16T00:04:19Z scurve_s44002 step 13 concat_pca fit n=13
+2026-12-16T00:04:19Z scurve_s44002 step 13 mean_affinity_spectral fit n=13
+2026-12-16T00:04:54Z scurve_s44002 step 13 comds fit n=13
+2026-12-16T00:04:57Z scurve_s44002 step 13 metaspec fit n=13
+2026-12-16T00:04:57Z scurve_s44002 step 14 procrustes_gpa fit n=14
+2026-12-16T00:04:57Z scurve_s44002 step 14 procrustes_oneshot fit n=14
+2026-12-16T00:04:57Z scurve_s44002 step 14 averaged_distance_mds fit n=14
+2026-12-16T00:04:57Z scurve_s44002 step 14 concat_pca fit n=14
+2026-12-16T00:04:57Z scurve_s44002 step 14 mean_affinity_spectral fit n=14
+2026-12-16T00:05:40Z scurve_s44002 step 14 comds fit n=14
+2026-12-16T00:05:44Z scurve_s44002 step 14 metaspec fit n=14
+2026-12-16T00:05:44Z scurve_s44002 step 15 procrustes_gpa fit n=15
+2026-12-16T00:05:44Z scurve_s44002 step 15 procrustes_oneshot fit n=15
+2026-12-16T00:05:44Z scurve_s44002 step 15 averaged_distance_mds fit n=15
+2026-12-16T00:05:44Z scurve_s44002 step 15 concat_pca fit n=15
+2026-12-16T00:05:44Z scurve_s44002 step 15 mean_affinity_spectral fit n=15
+2026-12-16T00:06:54Z scurve_s44002 step 15 comds fit n=15
+2026-12-16T00:06:57Z scurve_s44002 step 15 metaspec fit n=15
+2026-12-16T00:06:57Z scurve_s44002 step 16 procrustes_gpa fit n=16
+2026-12-16T00:06:57Z scurve_s44002 step 16 procrustes_oneshot fit n=16
+2026-12-16T00:06:57Z scurve_s44002 step 16 averaged_distance_mds fit n=16
+2026-12-16T00:06:57Z scurve_s44002 step 16 concat_pca fit n=16
+2026-12-16T00:06:57Z scurve_s44002 step 16 mean_affinity_spectral fit n=16
+2026-12-16T00:07:43Z scurve_s44002 step 16 comds fit n=16
+2026-12-16T00:07:47Z scurve_s44002 step 16 metaspec fit n=16
+2026-12-16T00:07:47Z scurve_s44002 step 17 procrustes_gpa fit n=17
+2026-12-16T00:07:47Z scurve_s44002 step 17 procrustes_oneshot fit n=17
+2026-12-16T00:07:47Z scurve_s44002 step 17 averaged_distance_mds fit n=17
+2026-12-16T00:07:47Z scurve_s44002 step 17 concat_pca fit n=17
+2026-12-16T00:07:47Z scurve_s44002 step 17 mean_affinity_spectral fit n=17
+2026-12-16T00:08:30Z scurve_s44002 step 17 comds fit n=17
+2026-12-16T00:08:34Z scurve_s44002 step 17 metaspec fit n=17
+2026-12-16T00:08:34Z scurve_s44002 step 18 procrustes_gpa fit n=18
+2026-12-16T00:08:34Z scurve_s44002 step 18 procrustes_oneshot fit n=18
+2026-12-16T00:08:34Z scurve_s44002 step 18 averaged_distance_mds fit n=18
+2026-12-16T00:08:34Z scurve_s44002 step 18 concat_pca fit n=18
+2026-12-16T00:08:34Z scurve_s44002 step 18 mean_affinity_spectral fit n=18
+2026-12-16T00:09:13Z scurve_s44002 step 18 comds fit n=18
+2026-12-16T00:09:17Z scurve_s44002 step 18 metaspec fit n=18
+2026-12-16T00:09:17Z scurve_s44002 step 19 procrustes_gpa fit n=19
+2026-12-16T00:09:17Z scurve_s44002 step 19 procrustes_oneshot fit n=19
+2026-12-16T00:09:17Z scurve_s44002 step 19 averaged_distance_mds fit n=19
+2026-12-16T00:09:17Z scurve_s44002 step 19 concat_pca fit n=19
+2026-12-16T00:09:18Z scurve_s44002 step 19 mean_affinity_spectral fit n=19
+2026-12-16T00:09:57Z scurve_s44002 step 19 comds fit n=19
+2026-12-16T00:10:01Z scurve_s44002 step 19 metaspec fit n=19
+2026-12-16T00:10:01Z scurve_s44002 step 20 procrustes_gpa fit n=20
+2026-12-16T00:10:01Z scurve_s44002 step 20 procrustes_oneshot fit n=20
+2026-12-16T00:10:01Z scurve_s44002 step 20 averaged_distance_mds fit n=20
+2026-12-16T00:10:01Z scurve_s44002 step 20 concat_pca fit n=20
+2026-12-16T00:10:01Z scurve_s44002 step 20 mean_affinity_spectral fit n=20
+2026-12-16T00:10:44Z scurve_s44002 step 20 comds fit n=20
+2026-12-16T00:10:48Z scurve_s44002 step 20 metaspec fit n=20
+2026-12-16T00:10:48Z scurve_s44002 step 21 procrustes_gpa fit n=21
+2026-12-16T00:10:48Z scurve_s44002 step 21 procrustes_oneshot fit n=21
+2026-12-16T00:10:48Z scurve_s44002 step 21 averaged_distance_mds fit n=21
+2026-12-16T00:10:48Z scurve_s44002 step 21 concat_pca fit n=21
+2026-12-16T00:10:49Z scurve_s44002 step 21 mean_affinity_spectral fit n=21
+2026-12-16T00:11:37Z scurve_s44002 step 21 comds fit n=21
+2026-12-16T00:11:41Z scurve_s44002 step 21 metaspec fit n=21
+2026-12-16T00:11:41Z scurve_s44002 step 22 procrustes_gpa fit n=22
+2026-12-16T00:11:41Z scurve_s44002 step 22 procrustes_oneshot fit n=22
+2026-12-16T00:11:41Z scurve_s44002 step 22 averaged_distance_mds fit n=22
+2026-12-16T00:11:41Z scurve_s44002 step 22 concat_pca fit n=22
+2026-12-16T00:11:42Z scurve_s44002 step 22 mean_affinity_spectral fit n=22
+2026-12-16T00:12:34Z scurve_s44002 step 22 comds fit n=22
+2026-12-16T00:12:38Z scurve_s44002 step 22 metaspec fit n=22
+2026-12-16T00:12:38Z scurve_s44002 step 23 procrustes_gpa fit n=23
+2026-12-16T00:12:38Z scurve_s44002 step 23 procrustes_oneshot fit n=23
+2026-12-16T00:12:39Z scurve_s44002 step 23 averaged_distance_mds fit n=23
+2026-12-16T00:12:39Z scurve_s44002 step 23 concat_pca fit n=23
+2026-12-16T00:12:39Z scurve_s44002 step 23 mean_affinity_spectral fit n=23
+2026-12-16T00:13:35Z scurve_s44002 step 23 comds fit n=23
+2026-12-16T00:13:39Z scurve_s44002 step 23 metaspec fit n=23
+2026-12-16T00:14:05Z inclusion scored scurve_s44002
+2026-12-16T00:14:10Z scurve_s44003 step 2 procrustes_gpa fit n=2
+2026-12-16T00:14:10Z scurve_s44003 step 2 procrustes_oneshot fit n=2
+2026-12-16T00:14:10Z scurve_s44003 step 2 averaged_distance_mds fit n=2
+2026-12-16T00:14:10Z scurve_s44003 step 2 concat_pca fit n=2
+2026-12-16T00:14:10Z scurve_s44003 step 2 mean_affinity_spectral fit n=2
+2026-12-16T00:14:13Z scurve_s44003 step 2 comds fit n=2
+2026-12-16T00:14:15Z scurve_s44003 step 2 metaspec fit n=2
+2026-12-16T00:14:15Z scurve_s44003 step 3 procrustes_gpa fit n=3
+2026-12-16T00:14:15Z scurve_s44003 step 3 procrustes_oneshot fit n=3
+2026-12-16T00:14:15Z scurve_s44003 step 3 averaged_distance_mds fit n=3
+2026-12-16T00:14:15Z scurve_s44003 step 3 concat_pca fit n=3
+2026-12-16T00:14:15Z scurve_s44003 step 3 mean_affinity_spectral fit n=3
+2026-12-16T00:14:18Z scurve_s44003 step 3 comds fit n=3
+2026-12-16T00:14:21Z scurve_s44003 step 3 metaspec fit n=3
+2026-12-16T00:14:21Z scurve_s44003 step 4 procrustes_gpa fit n=4
+2026-12-16T00:14:21Z scurve_s44003 step 4 procrustes_oneshot fit n=4
+2026-12-16T00:14:21Z scurve_s44003 step 4 averaged_distance_mds fit n=4
+2026-12-16T00:14:21Z scurve_s44003 step 4 concat_pca fit n=4
+2026-12-16T00:14:21Z scurve_s44003 step 4 mean_affinity_spectral fit n=4
+2026-12-16T00:14:24Z scurve_s44003 step 4 comds fit n=4
+2026-12-16T00:14:27Z scurve_s44003 step 4 metaspec fit n=4
+2026-12-16T00:14:27Z scurve_s44003 step 5 procrustes_gpa fit n=5
+2026-12-16T00:14:27Z scurve_s44003 step 5 procrustes_oneshot fit n=5
+2026-12-16T00:14:27Z scurve_s44003 step 5 averaged_distance_mds fit n=5
+2026-12-16T00:14:27Z scurve_s44003 step 5 concat_pca fit n=5
+2026-12-16T00:14:27Z scurve_s44003 step 5 mean_affinity_spectral fit n=5
+2026-12-16T00:14:30Z scurve_s44003 step 5 comds fit n=5
+2026-12-16T00:14:33Z scurve_s44003 step 5 metaspec fit n=5
+2026-12-16T00:14:33Z scurve_s44003 step 6 procrustes_gpa fit n=6
+2026-12-16T00:14:33Z scurve_s44003 step 6 procrustes_oneshot fit n=6
+2026-12-16T00:14:33Z scurve_s44003 step 6 averaged_distance_mds fit n=6
+2026-12-16T00:14:33Z scurve_s44003 step 6 concat_pca fit n=6
+2026-12-16T00:14:33Z scurve_s44003 step 6 mean_affinity_spectral fit n=6
+2026-12-16T00:14:37Z scurve_s44003 step 6 comds fit n=6
+2026-12-16T00:14:39Z scurve_s44003 step 6 metaspec fit n=6
+2026-12-16T00:14:39Z scurve_s44003 step 7 procrustes_gpa fit n=7
+2026-12-16T00:14:39Z scurve_s44003 step 7 procrustes_oneshot fit n=7
+2026-12-16T00:14:39Z scurve_s44003 step 7 averaged_distance_mds fit n=7
+2026-12-16T00:14:39Z scurve_s44003 step 7 concat_pca fit n=7
+2026-12-16T00:14:39Z scurve_s44003 step 7 mean_affinity_spectral fit n=7
+2026-12-16T00:14:43Z scurve_s44003 step 7 comds fit n=7
+2026-12-16T00:14:46Z scurve_s44003 step 7 metaspec fit n=7
+2026-12-16T00:14:46Z scurve_s44003 step 8 procrustes_gpa fit n=8
+2026-12-16T00:14:46Z scurve_s44003 step 8 procrustes_oneshot fit n=8
+2026-12-16T00:14:46Z scurve_s44003 step 8 averaged_distance_mds fit n=8
+2026-12-16T00:14:46Z scurve_s44003 step 8 concat_pca fit n=8
+2026-12-16T00:14:46Z scurve_s44003 step 8 mean_affinity_spectral fit n=8
+2026-12-16T00:14:51Z scurve_s44003 step 8 comds fit n=8
+2026-12-16T00:14:53Z scurve_s44003 step 8 metaspec fit n=8
+2026-12-16T00:14:53Z scurve_s44003 step 9 procrustes_gpa fit n=9
+2026-12-16T00:14:53Z scurve_s44003 step 9 procrustes_oneshot fit n=9
+2026-12-16T00:14:53Z scurve_s44003 step 9 averaged_distance_mds fit n=9
+2026-12-16T00:14:53Z scurve_s44003 step 9 concat_pca fit n=9
+2026-12-16T00:14:53Z scurve_s44003 step 9 mean_affinity_spectral fit n=9
+2026-12-16T00:14:58Z scurve_s44003 step 9 comds fit n=9
+2026-12-16T00:15:01Z scurve_s44003 step 9 metaspec fit n=9
+2026-12-16T00:15:01Z scurve_s44003 step 11 procrustes_gpa fit n=11
+2026-12-16T00:15:01Z scurve_s44003 step 11 procrustes_oneshot fit n=11
+2026-12-16T00:15:01Z scurve_s44003 step 11 averaged_distance_mds fit n=11
+2026-12-16T00:15:01Z scurve_s44003 step 11 concat_pca fit n=11
+2026-12-16T00:15:01Z scurve_s44003 step 11 mean_affinity_spectral fit n=11
+2026-12-16T00:15:50Z scurve_s44003 step 11 comds fit n=11
+2026-12-16T00:15:52Z scurve_s44003 step 11 metaspec fit n=11
+2026-12-16T00:15:52Z scurve_s44003 step 12 procrustes_gpa fit n=12
+2026-12-16T00:15:53Z scurve_s44003 step 12 procrustes_oneshot fit n=12
+2026-12-16T00:15:53Z scurve_s44003 step 12 averaged_distance_mds fit n=12
+2026-12-16T00:15:53Z scurve_s44003 step 12 concat_pca fit n=12
+2026-12-16T00:15:53Z scurve_s44003 step 12 mean_affinity_spectral fit n=12
+2026-12-16T00:16:46Z scurve_s44003 step 12 comds fit n=12
+2026-12-16T00:16:49Z scurve_s44003 step 12 metaspec fit n=12
+2026-12-16T00:16:49Z scurve_s44003 step 13 procrustes_gpa fit n=13
+2026-12-16T00:16:49Z scurve_s44003 step 13 procrustes_oneshot fit n=13
+2026-12-16T00:16:49Z scurve_s44003 step 13 averaged_distance_mds fit n=13
+2026-12-16T00:16:49Z scurve_s44003 step 13 concat_pca fit n=13
+2026-12-16T00:16:49Z scurve_s44003 step 13 mean_affinity_spectral fit n=13
+2026-12-16T00:17:22Z scurve_s44003 step 13 comds fit n=13
+2026-12-16T00:17:25Z scurve_s44003 step 13 metaspec fit n=13
+2026-12-16T00:17:25Z scurve_s44003 step 14 procrustes_gpa fit n=14
+2026-12-16T00:17:25Z scurve_s44003 step 14 procrustes_oneshot fit n=14
+2026-12-16T00:17:25Z scurve_s44003 step 14 averaged_distance_mds fit n=14
+2026-12-16T00:17:25Z scurve_s44003 step 14 concat_pca fit n=14
+2026-12-16T00:17:25Z scurve_s44003 step 14 mean_affinity_spectral fit n=14
+2026-12-16T00:18:01Z scurve_s44003 step 14 comds fit n=14
+2026-12-16T00:18:04Z scurve_s44003 step 14 metaspec fit n=14
+2026-12-16T00:18:04Z scurve_s44003 step 15 procrustes_gpa fit n=15
+2026-12-16T00:18:04Z scurve_s44003 step 15 procrustes_oneshot fit n=15
+2026-12-16T00:18:04Z scurve_s44003 step 15 averaged_distance_mds fit n=15
+2026-12-16T00:18:04Z scurve_s44003 step 15 concat_pca fit n=15
+2026-12-16T00:18:04Z scurve_s44003 step 15 mean_affinity_spectral fit n=15
+2026-12-16T00:18:35Z scurve_s44003 step 15 comds fit n=15
+2026-12-16T00:18:38Z scurve_s44003 step 15 metaspec fit n=15
+2026-12-16T00:18:38Z scurve_s44003 step 16 procrustes_gpa fit n=16
+2026-12-16T00:18:38Z scurve_s44003 step 16 procrustes_oneshot fit n=16
+2026-12-16T00:18:38Z scurve_s44003 step 16 averaged_distance_mds fit n=16
+2026-12-16T00:18:38Z scurve_s44003 step 16 concat_pca fit n=16
+2026-12-16T00:18:38Z scurve_s44003 step 16 mean_affinity_spectral fit n=16
+2026-12-16T00:19:06Z scurve_s44003 step 16 comds fit n=16
+2026-12-16T00:19:10Z scurve_s44003 step 16 metaspec fit n=16
+2026-12-16T00:19:10Z scurve_s44003 step 17 procrustes_gpa fit n=17
+2026-12-16T00:19:10Z scurve_s44003 step 17 procrustes_oneshot fit n=17
+2026-12-16T00:19:10Z scurve_s44003 step 17 averaged_distance_mds fit n=17
+2026-12-16T00:19:10Z scurve_s44003 step 17 concat_pca fit n=17
+2026-12-16T00:19:10Z scurve_s44003 step 17 mean_affinity_spectral fit n=17
+2026-12-16T00:19:58Z scurve_s44003 step 17 comds fit n=17
+2026-12-16T00:20:01Z scurve_s44003 step 17 metaspec fit n=17
+2026-12-16T00:20:01Z scurve_s44003 step 18 procrustes_gpa fit n=18
+2026-12-16T00:20:01Z scurve_s44003 step 18 procrustes_oneshot fit n=18
+2026-12-16T00:20:01Z scurve_s44003 step 18 averaged_distance_mds fit n=18
+2026-12-16T00:20:02Z scurve_s44003 step 18 concat_pca fit n=18
+2026-12-16T00:20:02Z scurve_s44003 step 18 mean_affinity_spectral fit n=18
+2026-12-16T00:20:38Z scurve_s44003 step 18 comds fit n=18
+2026-12-16T00:20:42Z scurve_s44003 step 18 metaspec fit n=18
+2026-12-16T00:20:42Z scurve_s44003 step 19 procrustes_gpa fit n=19
+2026-12-16T00:20:42Z scurve_s44003 step 19 procrustes_oneshot fit n=19
+2026-12-16T00:20:42Z scurve_s44003 step 19 averaged_distance_mds fit n=19
+2026-12-16T00:20:42Z scurve_s44003 step 19 concat_pca fit n=19
+2026-12-16T00:20:43Z scurve_s44003 step 19 mean_affinity_spectral fit n=19
+2026-12-16T00:21:23Z scurve_s44003 step 19 comds fit n=19
+2026-12-16T00:21:27Z scurve_s44003 step 19 metaspec fit n=19
+2026-12-16T00:21:27Z scurve_s44003 step 20 procrustes_gpa fit n=20
+2026-12-16T00:21:27Z scurve_s44003 step 20 procrustes_oneshot fit n=20
+2026-12-16T00:21:27Z scurve_s44003 step 20 averaged_distance_mds fit n=20
+2026-12-16T00:21:27Z scurve_s44003 step 20 concat_pca fit n=20
+2026-12-16T00:21:28Z scurve_s44003 step 20 mean_affinity_spectral fit n=20
+2026-12-16T00:22:02Z scurve_s44003 step 20 comds fit n=20
+2026-12-16T00:22:06Z scurve_s44003 step 20 metaspec fit n=20
+2026-12-16T00:22:06Z scurve_s44003 step 21 procrustes_gpa fit n=21
+2026-12-16T00:22:06Z scurve_s44003 step 21 procrustes_oneshot fit n=21
+2026-12-16T00:22:06Z scurve_s44003 step 21 averaged_distance_mds fit n=21
+2026-12-16T00:22:06Z scurve_s44003 step 21 concat_pca fit n=21
+2026-12-16T00:22:07Z scurve_s44003 step 21 mean_affinity_spectral fit n=21
+2026-12-16T00:22:41Z scurve_s44003 step 21 comds fit n=21
+2026-12-16T00:22:45Z scurve_s44003 step 21 metaspec fit n=21
+2026-12-16T00:22:45Z scurve_s44003 step 22 procrustes_gpa fit n=22
+2026-12-16T00:22:45Z scurve_s44003 step 22 procrustes_oneshot fit n=22
+2026-12-16T00:22:45Z scurve_s44003 step 22 averaged_distance_mds fit n=22
+2026-12-16T00:22:45Z scurve_s44003 step 22 concat_pca fit n=22
+2026-12-16T00:22:45Z scurve_s44003 step 22 mean_affinity_spectral fit n=22
+2026-12-16T00:23:23Z scurve_s44003 step 22 comds fit n=22
+2026-12-16T00:23:28Z scurve_s44003 step 22 metaspec fit n=22
+2026-12-16T00:23:28Z scurve_s44003 step 23 procrustes_gpa fit n=23
+2026-12-16T00:23:28Z scurve_s44003 step 23 procrustes_oneshot fit n=23
+2026-12-16T00:23:28Z scurve_s44003 step 23 averaged_distance_mds fit n=23
+2026-12-16T00:23:28Z scurve_s44003 step 23 concat_pca fit n=23
+2026-12-16T00:23:29Z scurve_s44003 step 23 mean_affinity_spectral fit n=23
+2026-12-16T00:24:13Z scurve_s44003 step 23 comds fit n=23
+2026-12-16T00:24:18Z scurve_s44003 step 23 metaspec fit n=23
+2026-12-16T00:24:44Z inclusion scored scurve_s44003
+2026-12-16T00:24:44Z inclusion rows 1511
+2026-12-16T00:24:45Z done inclusion.py
+2026-12-16T00:24:45Z start loo.py
+2026-12-16T00:27:50Z loo scurve_s44001 0_0.9_0.npy
+2026-12-16T00:29:58Z loo scurve_s44001 0_0.9_1.npy
+2026-12-16T00:32:12Z loo scurve_s44001 0_0.9_2.npy
+2026-12-16T00:34:20Z loo scurve_s44001 0.01_0.9_0.npy
+2026-12-16T00:36:50Z loo scurve_s44001 0.01_0.9_1.npy
+2026-12-16T00:39:13Z loo scurve_s44001 0.01_0.9_2.npy
+2026-12-16T00:41:26Z loo scurve_s44001 0.05_0.9_0.npy
+2026-12-16T00:44:09Z loo scurve_s44001 0.05_0.9_1.npy
+2026-12-16T00:46:23Z loo scurve_s44001 0.05_0.9_2.npy
+2026-12-16T00:48:50Z loo scurve_s44001 0.1_0.9_0.npy
+2026-12-16T00:51:13Z loo scurve_s44001 0.1_0.9_1.npy
+2026-12-16T00:58:41Z loo scurve_s44001 0.1_0.9_2.npy
+2026-12-16T01:00:31Z loo scurve_s44001 0.5_0.9_0.npy
+2026-12-16T01:02:35Z loo scurve_s44001 0.5_0.9_1.npy
+2026-12-16T01:04:25Z loo scurve_s44001 0.5_0.9_2.npy
+2026-12-16T01:06:10Z loo scurve_s44001 1_0.9_0.npy
+2026-12-16T01:07:58Z loo scurve_s44001 1_0.9_1.npy
+2026-12-16T01:09:48Z loo scurve_s44001 1_0.9_2.npy
+2026-12-16T01:11:26Z loo scurve_s44001 5_0.9_0.npy
+2026-12-16T01:28:09Z loo scurve_s44001 5_0.9_1.npy
+2026-12-16T01:29:54Z loo scurve_s44001 5_0.9_2.npy
+2026-12-16T01:31:31Z loo scurve_s44001 10_0.9_0.npy
+2026-12-16T01:33:08Z loo scurve_s44001 10_0.9_1.npy
+2026-12-16T01:34:45Z loo scurve_s44001 10_0.9_2.npy
+2026-12-16T01:35:57Z loo scurve_s44002 0_0.9_0.npy
+2026-12-16T01:37:02Z loo scurve_s44002 0_0.9_1.npy
+2026-12-16T01:38:05Z loo scurve_s44002 0_0.9_2.npy
+2026-12-16T01:39:55Z loo scurve_s44002 0.01_0.9_0.npy
+2026-12-16T01:40:59Z loo scurve_s44002 0.01_0.9_1.npy
+2026-12-16T01:42:03Z loo scurve_s44002 0.01_0.9_2.npy
+2026-12-16T01:52:22Z loo scurve_s44002 0.05_0.9_0.npy
+2026-12-16T01:53:26Z loo scurve_s44002 0.05_0.9_1.npy
+2026-12-16T01:54:29Z loo scurve_s44002 0.05_0.9_2.npy
+2026-12-16T01:55:32Z loo scurve_s44002 0.1_0.9_0.npy
+2026-12-16T01:56:35Z loo scurve_s44002 0.1_0.9_1.npy
+2026-12-16T01:57:38Z loo scurve_s44002 0.1_0.9_2.npy
+2026-12-16T01:58:53Z loo scurve_s44002 0.5_0.9_0.npy
+2026-12-16T02:00:13Z loo scurve_s44002 0.5_0.9_1.npy
+2026-12-16T02:01:30Z loo scurve_s44002 0.5_0.9_2.npy
+2026-12-16T02:02:49Z loo scurve_s44002 1_0.9_0.npy
+2026-12-16T02:04:16Z loo scurve_s44002 1_0.9_1.npy
+2026-12-16T02:05:34Z loo scurve_s44002 1_0.9_2.npy
+2026-12-16T02:06:42Z loo scurve_s44002 5_0.9_0.npy
+2026-12-16T02:17:53Z loo scurve_s44002 5_0.9_1.npy
+2026-12-16T02:19:06Z loo scurve_s44002 5_0.9_2.npy
+2026-12-16T02:20:13Z loo scurve_s44002 10_0.9_0.npy
+2026-12-16T02:21:24Z loo scurve_s44002 10_0.9_1.npy
+2026-12-16T02:22:32Z loo scurve_s44002 10_0.9_2.npy
+2026-12-16T02:22:32Z loo rows 312
+2026-12-16T02:22:32Z done loo.py
+2026-12-16T02:22:32Z start hetero.py
+2026-12-16T02:23:56Z hetero A_all_uniform n=48 balanced=False
+2026-12-16T02:25:01Z hetero B_restricted_uniform n=27 balanced=False
+2026-12-16T02:26:26Z hetero C_all_balanced n=48 balanced=True
+2026-12-16T02:26:38Z hetero D_restricted_balanced n=27 balanced=True
+2026-12-16T02:26:52Z hetero E_lowest_native n=2 balanced=False
+2026-12-16T02:26:56Z hetero Etrust_highest_trust n=2 balanced=False
+2026-12-16T02:26:56Z hetero rows 36 objectives ['pacmap', 'umap']
+2026-12-16T02:26:56Z done hetero.py
+2026-12-16T02:26:56Z start figures.py
+2026-12-16T02:26:58Z figure native_loss_vs_quality.png
+2026-12-16T02:26:58Z figure native_loss_vs_quality_infonce.png
+2026-12-16T02:26:58Z figure inclusion_vs_epsilon.png
+2026-12-16T02:26:59Z figure inclusion_vs_fraction.png
+2026-12-16T02:26:59Z figure inclusion_vs_mean_quality.png
+2026-12-16T02:27:00Z figure inclusion_vs_diversity.png
+2026-12-16T02:27:00Z figure candidate_contributions.png
+2026-12-16T02:27:00Z figure shared_geometric_errors.png
+2026-12-16T02:27:00Z figure arc_versus_height.png
+2026-12-16T02:27:00Z figure sun_graph_quality.png
+2026-12-16T02:27:01Z figure infonce_membership.png
+2026-12-16T02:37:45Z figure native_loss_vs_quality.png
+2026-12-16T02:37:45Z figure native_loss_vs_quality_infonce.png
+2026-12-16T02:37:46Z figure inclusion_vs_epsilon.png
+2026-12-16T02:37:46Z figure inclusion_vs_fraction.png
+2026-12-16T02:37:47Z figure inclusion_vs_mean_quality.png
+2026-12-16T02:37:47Z figure inclusion_vs_diversity.png
+2026-12-16T02:37:48Z figure candidate_contributions.png
+2026-12-16T02:37:48Z figure shared_geometric_errors.png
+2026-12-16T02:37:48Z figure arc_versus_height.png
+2026-12-16T02:37:48Z figure sun_graph_quality.png
+2026-12-16T02:37:48Z figure infonce_membership.png
+2026-12-16T02:37:49Z figure heterogeneous_pool.png
+2026-12-16T02:37:49Z figure evidence_summary.png
+2026-12-16T02:40:15Z hetero A_all_uniform n=48 balanced=False
+2026-12-16T02:40:16Z hetero B_restricted_uniform n=27 balanced=False
+2026-12-16T02:40:16Z hetero C_all_balanced n=48 balanced=True
+2026-12-16T02:40:17Z hetero D_restricted_balanced n=27 balanced=True
+2026-12-16T02:40:28Z hetero E_lowest_native n=2 balanced=False
+2026-12-16T02:40:32Z hetero Etrust_highest_trust n=2 balanced=False
+2026-12-16T02:40:32Z hetero rows 36 objectives ['pacmap', 'umap']
+2026-12-16T02:40:38Z figure native_loss_vs_quality.png
+2026-12-16T02:40:38Z figure native_loss_vs_quality_infonce.png
+2026-12-16T02:40:39Z figure inclusion_vs_epsilon.png
+2026-12-16T02:40:39Z figure inclusion_vs_fraction.png
+2026-12-16T02:40:40Z figure inclusion_vs_mean_quality.png
+2026-12-16T02:40:40Z figure inclusion_vs_diversity.png
+2026-12-16T02:40:41Z figure candidate_contributions.png
+2026-12-16T02:40:41Z figure shared_geometric_errors.png
+2026-12-16T02:40:41Z figure arc_versus_height.png
+2026-12-16T02:40:41Z figure sun_graph_quality.png
+2026-12-16T02:40:41Z figure infonce_membership.png
+2026-12-16T02:40:41Z figure heterogeneous_pool.png
+2026-12-16T02:40:42Z figure evidence_summary.png
+2026-12-16T02:41:56Z figure native_loss_vs_quality.png
+2026-12-16T02:41:56Z figure native_loss_vs_quality_infonce.png
+2026-12-16T02:41:57Z figure inclusion_vs_epsilon.png
+2026-12-16T02:41:57Z figure inclusion_vs_fraction.png
+2026-12-16T02:41:58Z figure inclusion_vs_mean_quality.png
+2026-12-16T02:41:58Z figure inclusion_vs_diversity.png
+2026-12-16T02:41:59Z figure candidate_contributions.png
+2026-12-16T02:41:59Z figure shared_geometric_errors.png
+2026-12-16T02:41:59Z figure arc_versus_height.png
+2026-12-16T02:41:59Z figure sun_graph_quality.png
+2026-12-16T02:41:59Z figure infonce_membership.png
+2026-12-16T02:41:59Z figure heterogeneous_pool.png
+2026-12-16T02:42:00Z figure evidence_summary.png

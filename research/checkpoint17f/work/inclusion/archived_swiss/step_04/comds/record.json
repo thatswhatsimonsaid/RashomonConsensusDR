@@ -1,0 +1,5 @@
+{
+  "reused_from": "/agent/repos/RashomonConsensusDR/research/checkpoint17e/work/epsilon/outputs/comds/eps_0.02",
+  "method_applied": "comds",
+  "record_txt": "seconds 4.924\npeak VmHWM:\t  472616 kB\nwarnings 0\nstress 0.172337411798901\nniter 18\ncap_hit FALSE\nconverged TRUE\n"
+}

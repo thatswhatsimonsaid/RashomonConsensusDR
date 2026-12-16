@@ -1,0 +1,9 @@
+{
+  "method_applied": "mean_affinity_spectral_weighted",
+  "components": 1,
+  "weights": "normalized source weights",
+  "converged": 1,
+  "cap_hit": 0,
+  "seconds": 0.35671374799858313,
+  "weighting": "objective_balanced"
+}

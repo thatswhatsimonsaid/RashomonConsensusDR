@@ -1,0 +1,12 @@
+{
+  "reused_from": "/agent/repos/RashomonConsensusDR/research/checkpoint17e/work/realizations/scurve_s44003/outputs/averaged_distance_mds/rashomon",
+  "method_applied": "averaged_distance_mds",
+  "normalization": "each view divided by its mean off-diagonal distance",
+  "weights": "uniform",
+  "embedding": "double centering, negative eigenvalues clipped",
+  "seconds": 0.1316808330011554,
+  "n_members": 10,
+  "cap_hit": 0,
+  "converged": 1,
+  "cache_hit": 0
+}

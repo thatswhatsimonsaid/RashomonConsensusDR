@@ -1,0 +1,9 @@
+{
+  "method_applied": "procrustes_oneshot_weighted",
+  "reference": "highest weight",
+  "weights": "passed through redr.controlled.weighted_mean",
+  "converged": 1,
+  "cap_hit": 0,
+  "seconds": 0.0021750720043201,
+  "weighting": "objective_balanced"
+}

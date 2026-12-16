@@ -1,0 +1,13 @@
+{
+  "reused_from": "/agent/repos/RashomonConsensusDR/research/checkpoint17e/work/realizations/scurve_s44003/outputs/procrustes_oneshot/unrestricted",
+  "method_applied": "procrustes_oneshot",
+  "iterations": 1,
+  "reference": "first view, because uniform weights leave argmax at index 0",
+  "reflections": 1,
+  "scale": "display_align centers each view and divides by its root-mean-square norm",
+  "seconds": 0.002167657992686145,
+  "n_members": 24,
+  "cap_hit": 0,
+  "converged": 1,
+  "cache_hit": 0
+}

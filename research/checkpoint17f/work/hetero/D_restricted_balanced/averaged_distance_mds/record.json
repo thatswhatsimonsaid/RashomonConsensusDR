@@ -1,0 +1,8 @@
+{
+  "method_applied": "averaged_distance_mds_weighted",
+  "weights": "normalized source weights",
+  "converged": 1,
+  "cap_hit": 0,
+  "seconds": 0.29394437800510786,
+  "weighting": "objective_balanced"
+}
